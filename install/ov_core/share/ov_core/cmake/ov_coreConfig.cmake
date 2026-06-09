@@ -1,0 +1,1 @@
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/ament_cmake_core/ov_coreConfig.cmake

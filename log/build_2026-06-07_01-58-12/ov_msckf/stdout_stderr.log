@@ -1,0 +1,23 @@
+[  4%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/core/VioManager.cpp.o[0m
+[  9%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/core/VioManagerHelper.cpp.o[0m
+[ 13%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/ros/ROS2Visualizer.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/ros/ROSVisualizerHelper.cpp.o[0m
+[ 22%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/state/Propagator.cpp.o[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/state/State.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/sim/Simulator.cpp.o[0m
+[ 36%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterHelper.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/state/StateHelper.cpp.o[0m
+In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/ros/ROSVisualizerHelper.h:37[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/ros/ROSVisualizerHelper.cpp:22[m[K:
+[01m[K/home/ankit/micromamba/envs/ros2humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K-Wcpp[m[K]
+   35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  [01;35m[K^~~~~~~[m[K
+[ 45%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterMSCKF.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterZeroVelocity.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterSLAM.cpp.o[0m
+gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:135: CMakeFiles/ov_msckf_lib.dir/src/state/Propagator.cpp.o] Interrupt
+gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:233: CMakeFiles/ov_msckf_lib.dir/src/ros/ROS2Visualizer.cpp.o] Interrupt
+gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:177: CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterHelper.cpp.o] Interrupt
+gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:121: CMakeFiles/ov_msckf_lib.dir/src/state/StateHelper.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ov_msckf_lib.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

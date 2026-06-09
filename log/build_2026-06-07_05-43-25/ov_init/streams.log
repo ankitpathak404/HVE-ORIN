@@ -1,0 +1,57 @@
+[0.027s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_init': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_init -- -j8 -l8
+[0.325s] [  6%] [1m[32mLinking CXX shared library libov_init_lib.so[0m
+[0.835s] [ 62%] Built target ov_init_lib
+[0.965s] [ 68%] [1m[32mLinking CXX executable test_simulation[0m
+[1.622s] [ 75%] Built target test_simulation
+[1.898s] [ 81%] [1m[32mLinking CXX executable test_dynamic_init[0m
+[2.684s] [ 87%] Built target test_dynamic_init
+[2.810s] [ 93%] [32mBuilding CXX object CMakeFiles/test_dynamic_mle.dir/src/test_dynamic_mle.cpp.o[0m
+[31.910s] [100%] [1m[32mLinking CXX executable test_dynamic_mle[0m
+[32.769s] [100%] Built target test_dynamic_mle
+[32.825s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_init' returned '0': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_init -- -j8 -l8
+[32.826s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_init': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_init
+[32.844s] -- Install configuration: ""
+[32.845s] -- Execute custom install script
+[32.848s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/ov_init/test_simulation
+[32.850s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/ov_init/test_dynamic_mle
+[32.851s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/ov_init/test_dynamic_init
+[32.851s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/launch//display.rviz
+[32.851s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/launch//dynamic.launch
+[32.857s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/launch//mle.launch
+[32.857s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ament_index/resource_index/package_run_dependencies/ov_init
+[32.857s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ament_index/resource_index/parent_prefix_path/ov_init
+[32.857s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/ament_prefix_path.sh
+[32.861s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/ament_prefix_path.dsv
+[32.861s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/path.sh
+[32.862s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/path.dsv
+[32.872s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.bash
+[32.873s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.sh
+[32.880s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.zsh
+[32.881s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.dsv
+[32.881s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/package.dsv
+[32.902s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ament_index/resource_index/packages/ov_init
+[32.902s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ament_cmake_export_include_directories-extras.cmake
+[32.902s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ament_cmake_export_libraries-extras.cmake
+[32.902s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ov_initConfig.cmake
+[32.903s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ov_initConfig-version.cmake
+[32.903s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/package.xml
+[32.904s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/libov_init_lib.so
+[32.926s] -- Set non-toolchain portion of runtime path of "/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/libov_init_lib.so" to ""
+[32.926s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include
+[32.926s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/dynamic
+[32.926s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/dynamic/DynamicInitializer.h
+[32.926s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/sim
+[32.926s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/sim/SimulatorInit.h
+[32.927s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/utils
+[32.927s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/utils/helper.h
+[32.927s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/static
+[32.927s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/static/StaticInitializer.h
+[32.927s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres
+[32.927s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/Factor_GenericPrior.h
+[32.931s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/Factor_ImuCPIv1.h
+[32.932s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/Factor_ImageReprojCalib.h
+[32.932s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/State_JPLQuatLocal.h
+[32.932s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/init
+[32.932s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/init/InertialInitializerOptions.h
+[32.932s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/init/InertialInitializer.h
+[32.936s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_init' returned '0': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_init

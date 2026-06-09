@@ -1,0 +1,24 @@
+[0.101s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf -- -j8 -l8
+[1.729s] [  4%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/core/VioManager.cpp.o[0m
+[1.731s] [  9%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/core/VioManagerHelper.cpp.o[0m
+[1.829s] [ 13%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/ros/ROS2Visualizer.cpp.o[0m
+[1.829s] [ 18%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/ros/ROSVisualizerHelper.cpp.o[0m
+[1.838s] [ 22%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/state/Propagator.cpp.o[0m
+[1.841s] [ 27%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/state/State.cpp.o[0m
+[1.848s] [ 31%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/sim/Simulator.cpp.o[0m
+[33.866s] [ 36%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterHelper.cpp.o[0m
+[33.870s] [ 40%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/state/StateHelper.cpp.o[0m
+[89.335s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/ros/ROSVisualizerHelper.h:37[m[K,
+[89.590s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/ros/ROSVisualizerHelper.cpp:22[m[K:
+[89.706s] [01m[K/home/ankit/micromamba/envs/ros2humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K-Wcpp[m[K]
+[89.709s]    35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+[89.710s]       |  [01;35m[K^~~~~~~[m[K
+[95.472s] [ 45%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterMSCKF.cpp.o[0m
+[104.871s] [ 50%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterZeroVelocity.cpp.o[0m
+[104.900s] [ 54%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterSLAM.cpp.o[0m
+[247.017s] gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:135: CMakeFiles/ov_msckf_lib.dir/src/state/Propagator.cpp.o] Interrupt
+[247.161s] gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:233: CMakeFiles/ov_msckf_lib.dir/src/ros/ROS2Visualizer.cpp.o] Interrupt
+[247.162s] gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:177: CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterHelper.cpp.o] Interrupt
+[247.162s] gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:121: CMakeFiles/ov_msckf_lib.dir/src/state/StateHelper.cpp.o] Interrupt
+[247.210s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ov_msckf_lib.dir/all] Interrupt
+[247.249s] gmake: *** [Makefile:146: all] Interrupt

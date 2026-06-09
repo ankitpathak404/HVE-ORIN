@@ -1,0 +1,137 @@
+[0.073s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf': CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf:/home/ankit/Downloads/open_vins_ros2_node/install/ov_eval:/home/ankit/Downloads/open_vins_ros2_node/install/ov_data:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_eval/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf -- -j8 -l8
+[0.900s] [  4%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/core/VioManager.cpp.o[0m
+[52.932s] [  9%] [1m[32mLinking CXX shared library libov_msckf_lib.so[0m
+[54.036s] [ 63%] Built target ov_msckf_lib
+[54.201s] [ 68%] [1m[32mLinking CXX executable run_subscribe_msckf[0m
+[55.348s] [ 72%] Built target run_subscribe_msckf
+[55.512s] [ 77%] [1m[32mLinking CXX executable test_sim_repeat[0m
+[56.752s] [ 81%] Built target test_sim_repeat
+[56.956s] [ 86%] [1m[32mLinking CXX executable test_sim_meas[0m
+[58.577s] [ 90%] Built target test_sim_meas
+[58.770s] [ 95%] [1m[32mLinking CXX executable run_simulation[0m
+[60.337s] [100%] Built target run_simulation
+[60.384s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf' returned '0': CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf:/home/ankit/Downloads/open_vins_ros2_node/install/ov_eval:/home/ankit/Downloads/open_vins_ros2_node/install/ov_data:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_eval/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf -- -j8 -l8
+[60.385s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf': CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf:/home/ankit/Downloads/open_vins_ros2_node/install/ov_eval:/home/ankit/Downloads/open_vins_ros2_node/install/ov_data:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_eval/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf
+[60.408s] -- Install configuration: "Release"
+[60.408s] -- Execute custom install script
+[60.409s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/ov_msckf/run_subscribe_msckf
+[60.409s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/ov_msckf/run_simulation
+[60.409s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/ov_msckf/test_sim_meas
+[60.409s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/ov_msckf/test_sim_repeat
+[60.412s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//display.rviz
+[60.412s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//display_driving.rviz
+[60.412s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//display_ros2.rviz
+[60.412s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//monado_openvins.launch.py
+[60.412s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//serial.launch
+[60.412s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//simulation.launch
+[60.412s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//subscribe.launch
+[60.413s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//subscribe.launch.py
+[60.417s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//euroc_mav/estimator_config.yaml
+[60.419s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//euroc_mav/kalibr_imu_chain.yaml
+[60.419s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//euroc_mav/kalibr_imucam_chain.yaml
+[60.419s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist/estimator_config.yaml
+[60.420s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist/kalibr_imu_chain.yaml
+[60.421s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist/kalibr_imucam_chain.yaml
+[60.421s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist_vio/estimator_config.yaml
+[60.423s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist_vio/kalibr_imu_chain.yaml
+[60.426s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist_vio/kalibr_imucam_chain.yaml
+[60.427s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpi_monado/estimator_config.yaml
+[60.428s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpi_monado/kalibr_imu_chain.yaml
+[60.428s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpi_monado/kalibr_imucam_chain.yaml
+[60.429s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_aruco/estimator_config.yaml
+[60.434s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_aruco/kalibr_imu_chain.yaml
+[60.434s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_aruco/kalibr_imucam_chain.yaml
+[60.434s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/estimator_config.yaml
+[60.434s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/kalibr_imu_chain.yaml
+[60.434s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/kalibr_imucam_chain.yaml
+[60.434s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/mask_ironsides0.png
+[60.435s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/mask_ironsides0.xcf
+[60.435s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/mask_ironsides1.png
+[60.435s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/mask_ironsides1.xcf
+[60.435s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_plane/estimator_config.yaml
+[60.435s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_plane/kalibr_imu_chain.yaml
+[60.435s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_plane/kalibr_imucam_chain.yaml
+[60.435s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_sim/estimator_config.yaml
+[60.435s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_sim/kalibr_imu_chain.yaml
+[60.435s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_sim/kalibr_imucam_chain.yaml
+[60.435s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_d455/estimator_config.yaml
+[60.435s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_d455/kalibr_imu_chain.yaml
+[60.445s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_d455/kalibr_imucam_chain.yaml
+[60.445s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_d455/launch_d455.example
+[60.445s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/estimator_config.yaml
+[60.445s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/kalibr_imu_chain.yaml
+[60.446s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/kalibr_imucam_chain.yaml
+[60.446s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/launch_t265.example
+[60.446s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/mask_t265_cam0.png
+[60.446s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/mask_t265_cam0.xcf
+[60.446s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/mask_t265_cam1.png
+[60.446s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/mask_t265_cam1.xcf
+[60.448s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tugbot/estimator_config.yaml
+[60.448s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tugbot/kalibr_imu_chain.yaml
+[60.450s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tugbot/kalibr_imucam_chain.yaml
+[60.451s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/estimator_config.yaml
+[60.452s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/kalibr_imu_chain.yaml
+[60.453s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/kalibr_imucam_chain.yaml
+[60.453s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/mask_tumvi0.png
+[60.453s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/mask_tumvi0.xcf
+[60.453s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/mask_tumvi1.png
+[60.453s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/mask_tumvi1.xcf
+[60.453s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor/estimator_config.yaml
+[60.453s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor/kalibr_imu_chain.yaml
+[60.453s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor/kalibr_imucam_chain.yaml
+[60.453s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor_45/estimator_config.yaml
+[60.454s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor_45/kalibr_imu_chain.yaml
+[60.454s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor_45/kalibr_imucam_chain.yaml
+[60.454s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/estimator_config.yaml
+[60.454s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/kalibr_imu_chain.yaml
+[60.454s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/kalibr_imucam_chain.yaml
+[60.454s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/mask_uzhfpv_outdoor_mask0.png
+[60.454s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/mask_uzhfpv_outdoor_mask0.xcf
+[60.455s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/mask_uzhfpv_outdoor_mask1.png
+[60.455s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/mask_uzhfpv_outdoor_mask1.xcf
+[60.457s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor_45/estimator_config.yaml
+[60.458s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor_45/kalibr_imu_chain.yaml
+[60.458s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor_45/kalibr_imucam_chain.yaml
+[60.458s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ament_index/resource_index/package_run_dependencies/ov_msckf
+[60.458s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ament_index/resource_index/parent_prefix_path/ov_msckf
+[60.459s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/environment/ament_prefix_path.sh
+[60.462s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/environment/ament_prefix_path.dsv
+[60.463s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/environment/path.sh
+[60.463s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/environment/path.dsv
+[60.463s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/local_setup.bash
+[60.463s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/local_setup.sh
+[60.463s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/local_setup.zsh
+[60.464s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/local_setup.dsv
+[60.464s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.dsv
+[60.506s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ament_index/resource_index/packages/ov_msckf
+[60.507s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/cmake/ament_cmake_export_include_directories-extras.cmake
+[60.510s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/cmake/ament_cmake_export_libraries-extras.cmake
+[60.511s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/cmake/ov_msckfConfig.cmake
+[60.511s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/cmake/ov_msckfConfig-version.cmake
+[60.516s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.xml
+[60.517s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/libov_msckf_lib.so
+[60.532s] -- Set non-toolchain portion of runtime path of "/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/libov_msckf_lib.so" to ""
+[60.532s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include
+[60.532s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update
+[60.532s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update/UpdaterMSCKF.h
+[60.532s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update/UpdaterZeroVelocity.h
+[60.532s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update/UpdaterOptions.h
+[60.537s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update/UpdaterHelper.h
+[60.537s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update/UpdaterSLAM.h
+[60.538s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/sim
+[60.538s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/sim/Simulator.h
+[60.538s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/utils
+[60.538s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/utils/NoiseManager.h
+[60.538s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/state
+[60.538s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/state/StateHelper.h
+[60.538s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/state/State.h
+[60.538s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/state/StateOptions.h
+[60.538s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/state/Propagator.h
+[60.539s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/core
+[60.539s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/core/VioManagerOptions.h
+[60.539s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/core/VioManager.h
+[60.539s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/ros
+[60.539s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/ros/ROSVisualizerHelper.h
+[60.539s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/ros/ROS2Visualizer.h
+[60.544s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/ros/ROS1Visualizer.h
+[60.563s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf' returned '0': CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf:/home/ankit/Downloads/open_vins_ros2_node/install/ov_eval:/home/ankit/Downloads/open_vins_ros2_node/install/ov_data:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_eval/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf

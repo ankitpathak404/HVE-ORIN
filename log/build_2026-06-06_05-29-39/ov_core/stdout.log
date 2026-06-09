@@ -1,0 +1,4 @@
+[ 10%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/cpi/CpiV1.cpp.o[0m
+[  5%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/sim/BsplineSE3.cpp.o[0m
+[ 15%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/cpi/CpiV2.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackSIM.cpp.o[0m

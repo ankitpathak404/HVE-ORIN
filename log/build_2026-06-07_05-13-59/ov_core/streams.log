@@ -1,0 +1,80 @@
+[0.026s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_core -- -j8 -l8
+[0.478s] [  5%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackAruco.cpp.o[0m
+[9.178s] [ 10%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o[0m
+[21.062s] [ 21%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackDescriptor.cpp.o[0m
+[21.062s] [ 21%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackBase.cpp.o[0m
+[30.464s] [ 26%] [1m[32mLinking CXX shared library libov_core_lib.so[0m
+[30.882s] [ 78%] Built target ov_core_lib
+[31.007s] [ 84%] [1m[32mLinking CXX executable test_webcam[0m
+[31.839s] [ 89%] Built target test_webcam
+[31.931s] [ 94%] [1m[32mLinking CXX executable test_profile[0m
+[32.467s] [100%] Built target test_profile
+[32.524s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core' returned '0': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_core -- -j8 -l8
+[32.545s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_core
+[32.563s] -- Install configuration: "Release"
+[32.566s] -- Execute custom install script
+[32.570s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/ov_core/test_webcam
+[32.570s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/ov_core/test_profile
+[32.570s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ament_index/resource_index/package_run_dependencies/ov_core
+[32.570s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ament_index/resource_index/parent_prefix_path/ov_core
+[32.570s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/ament_prefix_path.sh
+[32.572s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/ament_prefix_path.dsv
+[32.572s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/path.sh
+[32.572s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/path.dsv
+[32.572s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.bash
+[32.574s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.sh
+[32.574s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.zsh
+[32.574s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.dsv
+[32.574s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/package.dsv
+[32.587s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ament_index/resource_index/packages/ov_core
+[32.587s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ament_cmake_export_include_directories-extras.cmake
+[32.594s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ament_cmake_export_libraries-extras.cmake
+[32.594s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ov_coreConfig.cmake
+[32.594s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ov_coreConfig-version.cmake
+[32.594s] -- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/package.xml
+[32.594s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/libov_core_lib.so
+[32.597s] -- Set non-toolchain portion of runtime path of "/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/libov_core_lib.so" to ""
+[32.597s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include
+[32.597s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/sim
+[32.597s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/sim/BsplineSE3.h
+[32.597s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat
+[32.597s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureDatabase.h
+[32.598s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/Feature.h
+[32.598s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureInitializerOptions.h
+[32.598s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureInitializer.h
+[32.598s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureHelper.h
+[32.598s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track
+[32.598s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackSIM.h
+[32.598s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/Grider_GRID.h
+[32.598s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackAruco.h
+[32.598s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackBase.h
+[32.599s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackKLT.h
+[32.599s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackDescriptor.h
+[32.599s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/Grider_FAST.h
+[32.599s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/plot
+[32.599s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/plot/matplotlibcpp.h
+[32.599s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils
+[32.599s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/opencv_lambda_body.h
+[32.599s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/opencv_yaml_parse.h
+[32.600s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/colors.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/quat_ops.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/print.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/sensor_data.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/dataset_reader.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam/CamRadtan.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam/CamBase.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam/CamEqui.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi/CpiV1.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi/CpiBase.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi/CpiV2.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/Landmark.h
+[32.601s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/Type.h
+[32.602s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/JPLQuat.h
+[32.602s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/IMU.h
+[32.602s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/PoseJPL.h
+[32.602s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/LandmarkRepresentation.h
+[32.602s] -- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/Vec.h
+[32.608s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core' returned '0': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_core

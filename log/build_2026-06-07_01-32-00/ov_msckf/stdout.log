@@ -1,0 +1,8 @@
+[ 63%] Built target ov_msckf_lib
+[ 68%] [32mBuilding CXX object CMakeFiles/run_subscribe_msckf.dir/src/run_subscribe_msckf.cpp.o[0m
+[ 72%] [1m[32mLinking CXX executable run_subscribe_msckf[0m
+[ 72%] Built target run_subscribe_msckf
+[ 77%] [32mBuilding CXX object CMakeFiles/test_sim_repeat.dir/src/test_sim_repeat.cpp.o[0m
+[ 81%] [1m[32mLinking CXX executable test_sim_repeat[0m
+[ 81%] Built target test_sim_repeat
+[ 86%] [32mBuilding CXX object CMakeFiles/test_sim_meas.dir/src/test_sim_meas.cpp.o[0m

@@ -1,0 +1,537 @@
+[1.910s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'build', '--symlink-install', '--packages-select', 'ov_msckf', '--parallel-workers', '1', '--cmake-args', '-DCMAKE_BUILD_TYPE=Release'][0m
+[1.910s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=1, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['ov_msckf'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=['-DCMAKE_BUILD_TYPE=Release'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7f20e0bb8470>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f20e0d33b90>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f20e0d33b90>>)[0m
+[2.353s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[2.354s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[2.354s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[2.354s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[2.354s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[2.355s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[2.355s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/home/ankit/Downloads/open_vins_ros2_node'
+[2.356s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.356s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[2.357s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[2.357s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[2.357s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[2.357s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[2.357s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[2.357s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[2.357s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[2.614s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[2.615s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[2.615s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[2.615s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[2.615s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[2.615s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.615s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[2.616s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[2.616s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.616s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[2.616s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[2.617s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.617s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[2.617s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[2.617s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extensions ['ignore', 'ignore_ament_install']
+[2.617s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extension 'ignore'
+[2.617s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extension 'ignore_ament_install'
+[2.617s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extensions ['colcon_pkg']
+[2.617s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extension 'colcon_pkg'
+[2.617s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extensions ['colcon_meta']
+[2.618s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extension 'colcon_meta'
+[2.618s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extensions ['ros']
+[2.618s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extension 'ros'
+[2.618s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extensions ['cmake', 'python']
+[2.618s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extension 'cmake'
+[2.618s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extension 'python'
+[2.618s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extensions ['python_setup_py']
+[2.618s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins) by extension 'python_setup_py'
+[2.620s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extensions ['ignore', 'ignore_ament_install']
+[2.620s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extension 'ignore'
+[2.620s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extension 'ignore_ament_install'
+[2.620s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extensions ['colcon_pkg']
+[2.620s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extension 'colcon_pkg'
+[2.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extensions ['colcon_meta']
+[2.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extension 'colcon_meta'
+[2.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extensions ['ros']
+[2.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extension 'ros'
+[2.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extensions ['cmake', 'python']
+[2.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extension 'cmake'
+[2.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extension 'python'
+[2.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extensions ['python_setup_py']
+[2.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config) by extension 'python_setup_py'
+[2.623s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extensions ['ignore', 'ignore_ament_install']
+[2.623s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extension 'ignore'
+[2.623s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extension 'ignore_ament_install'
+[2.623s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extensions ['colcon_pkg']
+[2.624s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extension 'colcon_pkg'
+[2.624s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extensions ['colcon_meta']
+[2.624s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extension 'colcon_meta'
+[2.624s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extensions ['ros']
+[2.624s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extension 'ros'
+[2.624s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extensions ['cmake', 'python']
+[2.624s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extension 'cmake'
+[2.624s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extension 'python'
+[2.624s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extensions ['python_setup_py']
+[2.624s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/euroc_mav) by extension 'python_setup_py'
+[2.629s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extensions ['ignore', 'ignore_ament_install']
+[2.630s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extension 'ignore'
+[2.630s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extension 'ignore_ament_install'
+[2.630s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extensions ['colcon_pkg']
+[2.630s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extension 'colcon_pkg'
+[2.630s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extensions ['colcon_meta']
+[2.630s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extension 'colcon_meta'
+[2.630s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extensions ['ros']
+[2.631s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extension 'ros'
+[2.631s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extensions ['cmake', 'python']
+[2.631s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extension 'cmake'
+[2.631s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extension 'python'
+[2.631s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extensions ['python_setup_py']
+[2.631s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist) by extension 'python_setup_py'
+[2.635s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extensions ['ignore', 'ignore_ament_install']
+[2.636s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extension 'ignore'
+[2.636s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extension 'ignore_ament_install'
+[2.636s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extensions ['colcon_pkg']
+[2.636s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extension 'colcon_pkg'
+[2.636s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extensions ['colcon_meta']
+[2.636s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extension 'colcon_meta'
+[2.636s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extensions ['ros']
+[2.636s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extension 'ros'
+[2.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extensions ['cmake', 'python']
+[2.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extension 'cmake'
+[2.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extension 'python'
+[2.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extensions ['python_setup_py']
+[2.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/kaist_vio) by extension 'python_setup_py'
+[2.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extensions ['ignore', 'ignore_ament_install']
+[2.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extension 'ignore'
+[2.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extension 'ignore_ament_install'
+[2.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extensions ['colcon_pkg']
+[2.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extension 'colcon_pkg'
+[2.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extensions ['colcon_meta']
+[2.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extension 'colcon_meta'
+[2.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extensions ['ros']
+[2.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extension 'ros'
+[2.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extensions ['cmake', 'python']
+[2.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extension 'cmake'
+[2.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extension 'python'
+[2.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extensions ['python_setup_py']
+[2.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpi_monado) by extension 'python_setup_py'
+[2.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extensions ['ignore', 'ignore_ament_install']
+[2.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extension 'ignore'
+[2.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extension 'ignore_ament_install'
+[2.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extensions ['colcon_pkg']
+[2.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extension 'colcon_pkg'
+[2.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extensions ['colcon_meta']
+[2.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extension 'colcon_meta'
+[2.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extensions ['ros']
+[2.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extension 'ros'
+[2.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extensions ['cmake', 'python']
+[2.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extension 'cmake'
+[2.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extension 'python'
+[2.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extensions ['python_setup_py']
+[2.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_aruco) by extension 'python_setup_py'
+[2.646s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extensions ['ignore', 'ignore_ament_install']
+[2.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extension 'ignore'
+[2.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extension 'ignore_ament_install'
+[2.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extensions ['colcon_pkg']
+[2.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extension 'colcon_pkg'
+[2.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extensions ['colcon_meta']
+[2.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extension 'colcon_meta'
+[2.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extensions ['ros']
+[2.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extension 'ros'
+[2.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extensions ['cmake', 'python']
+[2.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extension 'cmake'
+[2.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extension 'python'
+[2.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extensions ['python_setup_py']
+[2.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_ironsides) by extension 'python_setup_py'
+[2.649s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extensions ['ignore', 'ignore_ament_install']
+[2.649s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extension 'ignore'
+[2.650s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extension 'ignore_ament_install'
+[2.650s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extensions ['colcon_pkg']
+[2.650s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extension 'colcon_pkg'
+[2.650s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extensions ['colcon_meta']
+[2.650s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extension 'colcon_meta'
+[2.650s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extensions ['ros']
+[2.650s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extension 'ros'
+[2.650s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extensions ['cmake', 'python']
+[2.650s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extension 'cmake'
+[2.651s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extension 'python'
+[2.653s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extensions ['python_setup_py']
+[2.654s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_plane) by extension 'python_setup_py'
+[2.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extensions ['ignore', 'ignore_ament_install']
+[2.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extension 'ignore'
+[2.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extension 'ignore_ament_install'
+[2.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extensions ['colcon_pkg']
+[2.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extension 'colcon_pkg'
+[2.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extensions ['colcon_meta']
+[2.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extension 'colcon_meta'
+[2.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extensions ['ros']
+[2.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extension 'ros'
+[2.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extensions ['cmake', 'python']
+[2.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extension 'cmake'
+[2.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extension 'python'
+[2.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extensions ['python_setup_py']
+[2.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rpng_sim) by extension 'python_setup_py'
+[2.658s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extensions ['ignore', 'ignore_ament_install']
+[2.658s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extension 'ignore'
+[2.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extension 'ignore_ament_install'
+[2.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extensions ['colcon_pkg']
+[2.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extension 'colcon_pkg'
+[2.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extensions ['colcon_meta']
+[2.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extension 'colcon_meta'
+[2.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extensions ['ros']
+[2.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extension 'ros'
+[2.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extensions ['cmake', 'python']
+[2.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extension 'cmake'
+[2.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extension 'python'
+[2.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extensions ['python_setup_py']
+[2.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_d455) by extension 'python_setup_py'
+[2.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extensions ['ignore', 'ignore_ament_install']
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extension 'ignore'
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extension 'ignore_ament_install'
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extensions ['colcon_pkg']
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extension 'colcon_pkg'
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extensions ['colcon_meta']
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extension 'colcon_meta'
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extensions ['ros']
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extension 'ros'
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extensions ['cmake', 'python']
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extension 'cmake'
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extension 'python'
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extensions ['python_setup_py']
+[2.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/rs_t265) by extension 'python_setup_py'
+[2.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extensions ['ignore', 'ignore_ament_install']
+[2.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extension 'ignore'
+[2.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extension 'ignore_ament_install'
+[2.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extensions ['colcon_pkg']
+[2.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extension 'colcon_pkg'
+[2.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extensions ['colcon_meta']
+[2.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extension 'colcon_meta'
+[2.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extensions ['ros']
+[2.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extension 'ros'
+[2.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extensions ['cmake', 'python']
+[2.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extension 'cmake'
+[2.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extension 'python'
+[2.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extensions ['python_setup_py']
+[2.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tugbot) by extension 'python_setup_py'
+[2.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extensions ['ignore', 'ignore_ament_install']
+[2.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extension 'ignore'
+[2.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extension 'ignore_ament_install'
+[2.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extensions ['colcon_pkg']
+[2.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extension 'colcon_pkg'
+[2.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extensions ['colcon_meta']
+[2.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extension 'colcon_meta'
+[2.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extensions ['ros']
+[2.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extension 'ros'
+[2.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extensions ['cmake', 'python']
+[2.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extension 'cmake'
+[2.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extension 'python'
+[2.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extensions ['python_setup_py']
+[2.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/tum_vi) by extension 'python_setup_py'
+[2.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extensions ['ignore', 'ignore_ament_install']
+[2.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extension 'ignore'
+[2.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extension 'ignore_ament_install'
+[2.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extensions ['colcon_pkg']
+[2.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extension 'colcon_pkg'
+[2.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extensions ['colcon_meta']
+[2.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extension 'colcon_meta'
+[2.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extensions ['ros']
+[2.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extension 'ros'
+[2.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extensions ['cmake', 'python']
+[2.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extension 'cmake'
+[2.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extension 'python'
+[2.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extensions ['python_setup_py']
+[2.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor) by extension 'python_setup_py'
+[2.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extensions ['ignore', 'ignore_ament_install']
+[2.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extension 'ignore'
+[2.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extension 'ignore_ament_install'
+[2.682s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extensions ['colcon_pkg']
+[2.682s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extension 'colcon_pkg'
+[2.682s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extensions ['colcon_meta']
+[2.682s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extension 'colcon_meta'
+[2.682s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extensions ['ros']
+[2.682s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extension 'ros'
+[2.682s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extensions ['cmake', 'python']
+[2.682s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extension 'cmake'
+[2.682s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extension 'python'
+[2.682s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extensions ['python_setup_py']
+[2.682s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_indoor_45) by extension 'python_setup_py'
+[2.685s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extensions ['ignore', 'ignore_ament_install']
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extension 'ignore'
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extension 'ignore_ament_install'
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extensions ['colcon_pkg']
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extension 'colcon_pkg'
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extensions ['colcon_meta']
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extension 'colcon_meta'
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extensions ['ros']
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extension 'ros'
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extensions ['cmake', 'python']
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extension 'cmake'
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extension 'python'
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extensions ['python_setup_py']
+[2.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor) by extension 'python_setup_py'
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extensions ['ignore', 'ignore_ament_install']
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extension 'ignore'
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extension 'ignore_ament_install'
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extensions ['colcon_pkg']
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extension 'colcon_pkg'
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extensions ['colcon_meta']
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extension 'colcon_meta'
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extensions ['ros']
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extension 'ros'
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extensions ['cmake', 'python']
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extension 'cmake'
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extension 'python'
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extensions ['python_setup_py']
+[2.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/config/uzhfpv_outdoor_45) by extension 'python_setup_py'
+[2.691s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extensions ['ignore', 'ignore_ament_install']
+[2.691s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extension 'ignore'
+[2.692s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extension 'ignore_ament_install'
+[2.692s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extensions ['colcon_pkg']
+[2.692s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extension 'colcon_pkg'
+[2.692s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extensions ['colcon_meta']
+[2.692s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extension 'colcon_meta'
+[2.692s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extensions ['ros']
+[2.692s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extension 'ros'
+[2.692s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extensions ['cmake', 'python']
+[2.692s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extension 'cmake'
+[2.693s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extension 'python'
+[2.693s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extensions ['python_setup_py']
+[2.693s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs) by extension 'python_setup_py'
+[2.694s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extensions ['ignore', 'ignore_ament_install']
+[2.694s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extension 'ignore'
+[2.694s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extension 'ignore_ament_install'
+[2.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extensions ['colcon_pkg']
+[2.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extension 'colcon_pkg'
+[2.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extensions ['colcon_meta']
+[2.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extension 'colcon_meta'
+[2.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extensions ['ros']
+[2.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extension 'ros'
+[2.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extensions ['cmake', 'python']
+[2.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extension 'cmake'
+[2.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extension 'python'
+[2.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extensions ['python_setup_py']
+[2.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/bib) by extension 'python_setup_py'
+[2.698s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extensions ['ignore', 'ignore_ament_install']
+[2.700s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extension 'ignore'
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extension 'ignore_ament_install'
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extensions ['colcon_pkg']
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extension 'colcon_pkg'
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extensions ['colcon_meta']
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extension 'colcon_meta'
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extensions ['ros']
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extension 'ros'
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extensions ['cmake', 'python']
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extension 'cmake'
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extension 'python'
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extensions ['python_setup_py']
+[2.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/css) by extension 'python_setup_py'
+[2.703s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extensions ['ignore', 'ignore_ament_install']
+[2.703s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extension 'ignore'
+[2.704s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extension 'ignore_ament_install'
+[2.704s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extensions ['colcon_pkg']
+[2.704s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extension 'colcon_pkg'
+[2.704s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extensions ['colcon_meta']
+[2.704s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extension 'colcon_meta'
+[2.704s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extensions ['ros']
+[2.704s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extension 'ros'
+[2.705s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extensions ['cmake', 'python']
+[2.705s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extension 'cmake'
+[2.705s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extension 'python'
+[2.705s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extensions ['python_setup_py']
+[2.705s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img) by extension 'python_setup_py'
+[2.710s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extensions ['ignore', 'ignore_ament_install']
+[2.711s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extension 'ignore'
+[2.711s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extension 'ignore_ament_install'
+[2.712s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extensions ['colcon_pkg']
+[2.712s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extension 'colcon_pkg'
+[2.712s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extensions ['colcon_meta']
+[2.712s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extension 'colcon_meta'
+[2.712s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extensions ['ros']
+[2.712s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extension 'ros'
+[2.712s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extensions ['cmake', 'python']
+[2.712s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extension 'cmake'
+[2.712s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extension 'python'
+[2.712s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extensions ['python_setup_py']
+[2.712s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/datasets) by extension 'python_setup_py'
+[2.718s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extensions ['ignore', 'ignore_ament_install']
+[2.718s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extension 'ignore'
+[2.718s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extension 'ignore_ament_install'
+[2.718s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extensions ['colcon_pkg']
+[2.718s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extension 'colcon_pkg'
+[2.719s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extensions ['colcon_meta']
+[2.719s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extension 'colcon_meta'
+[2.719s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extensions ['ros']
+[2.719s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extension 'ros'
+[2.719s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extensions ['cmake', 'python']
+[2.719s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extension 'cmake'
+[2.719s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extension 'python'
+[2.719s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extensions ['python_setup_py']
+[2.719s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/img/eval) by extension 'python_setup_py'
+[2.728s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extensions ['ignore', 'ignore_ament_install']
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extension 'ignore'
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extension 'ignore_ament_install'
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extensions ['colcon_pkg']
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extension 'colcon_pkg'
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extensions ['colcon_meta']
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extension 'colcon_meta'
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extensions ['ros']
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extension 'ros'
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extensions ['cmake', 'python']
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extension 'cmake'
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extension 'python'
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extensions ['python_setup_py']
+[2.730s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/mcss_theme) by extension 'python_setup_py'
+[2.734s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extensions ['ignore', 'ignore_ament_install']
+[2.735s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extension 'ignore'
+[2.735s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extension 'ignore_ament_install'
+[2.735s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extensions ['colcon_pkg']
+[2.735s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extension 'colcon_pkg'
+[2.735s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extensions ['colcon_meta']
+[2.735s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extension 'colcon_meta'
+[2.735s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extensions ['ros']
+[2.736s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extension 'ros'
+[2.736s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extensions ['cmake', 'python']
+[2.736s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extension 'cmake'
+[2.736s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extension 'python'
+[2.736s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extensions ['python_setup_py']
+[2.736s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/docs/youtube) by extension 'python_setup_py'
+[2.737s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_core) by extensions ['ignore', 'ignore_ament_install']
+[2.738s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_core) by extension 'ignore'
+[2.738s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_core) by extension 'ignore_ament_install'
+[2.738s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_core) by extensions ['colcon_pkg']
+[2.738s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_core) by extension 'colcon_pkg'
+[2.738s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_core) by extensions ['colcon_meta']
+[2.738s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_core) by extension 'colcon_meta'
+[2.738s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_core) by extensions ['ros']
+[2.738s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_core) by extension 'ros'
+[2.776s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'open_vins/ov_core' with type 'ros.ament_cmake' and name 'ov_core'[0m
+[2.778s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_data) by extensions ['ignore', 'ignore_ament_install']
+[2.778s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_data) by extension 'ignore'
+[2.779s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_data) by extension 'ignore_ament_install'
+[2.779s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_data) by extensions ['colcon_pkg']
+[2.779s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_data) by extension 'colcon_pkg'
+[2.779s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_data) by extensions ['colcon_meta']
+[2.779s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_data) by extension 'colcon_meta'
+[2.779s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_data) by extensions ['ros']
+[2.779s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_data) by extension 'ros'
+[2.784s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'open_vins/ov_data' with type 'ros.ament_cmake' and name 'ov_data'[0m
+[2.791s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_eval) by extensions ['ignore', 'ignore_ament_install']
+[2.792s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_eval) by extension 'ignore'
+[2.792s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_eval) by extension 'ignore_ament_install'
+[2.792s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_eval) by extensions ['colcon_pkg']
+[2.792s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_eval) by extension 'colcon_pkg'
+[2.792s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_eval) by extensions ['colcon_meta']
+[2.792s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_eval) by extension 'colcon_meta'
+[2.792s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_eval) by extensions ['ros']
+[2.792s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_eval) by extension 'ros'
+[2.807s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'open_vins/ov_eval' with type 'ros.ament_cmake' and name 'ov_eval'[0m
+[2.813s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_init) by extensions ['ignore', 'ignore_ament_install']
+[2.814s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_init) by extension 'ignore'
+[2.814s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_init) by extension 'ignore_ament_install'
+[2.814s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_init) by extensions ['colcon_pkg']
+[2.814s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_init) by extension 'colcon_pkg'
+[2.814s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_init) by extensions ['colcon_meta']
+[2.814s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_init) by extension 'colcon_meta'
+[2.814s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_init) by extensions ['ros']
+[2.815s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_init) by extension 'ros'
+[2.827s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'open_vins/ov_init' with type 'ros.ament_cmake' and name 'ov_init'[0m
+[2.829s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_msckf) by extensions ['ignore', 'ignore_ament_install']
+[2.830s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_msckf) by extension 'ignore'
+[2.830s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_msckf) by extension 'ignore_ament_install'
+[2.830s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_msckf) by extensions ['colcon_pkg']
+[2.830s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_msckf) by extension 'colcon_pkg'
+[2.830s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_msckf) by extensions ['colcon_meta']
+[2.830s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_msckf) by extension 'colcon_meta'
+[2.830s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_msckf) by extensions ['ros']
+[2.830s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(open_vins/ov_msckf) by extension 'ros'
+[2.891s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'open_vins/ov_msckf' with type 'ros.ament_cmake' and name 'ov_msckf'[0m
+[2.892s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[2.892s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[2.892s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[2.892s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[2.892s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[2.948s] [34mcolcon.colcon_core.package_selection[0m [1;30mINFO[0m Skipping not selected package 'ov_core' in 'open_vins/ov_core'
+[2.948s] [34mcolcon.colcon_core.package_selection[0m [1;30mINFO[0m Skipping not selected package 'ov_data' in 'open_vins/ov_data'
+[2.948s] [34mcolcon.colcon_core.package_selection[0m [1;30mINFO[0m Skipping not selected package 'ov_eval' in 'open_vins/ov_eval'
+[2.948s] [34mcolcon.colcon_core.package_selection[0m [1;30mINFO[0m Skipping not selected package 'ov_init' in 'open_vins/ov_init'
+[2.949s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ov_msckf' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[2.949s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ov_msckf' build argument 'cmake_target' from command line to 'None'
+[2.949s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ov_msckf' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.949s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ov_msckf' build argument 'cmake_clean_cache' from command line to 'False'
+[2.949s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ov_msckf' build argument 'cmake_clean_first' from command line to 'False'
+[2.949s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ov_msckf' build argument 'cmake_force_configure' from command line to 'False'
+[2.949s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ov_msckf' build argument 'ament_cmake_args' from command line to 'None'
+[2.949s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ov_msckf' build argument 'catkin_cmake_args' from command line to 'None'
+[2.949s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ov_msckf' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.949s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'ov_msckf' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf', 'merge_install': False, 'path': '/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf', 'symlink_install': True, 'test_result_base': None}[0m
+[2.950s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[2.952s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[2.952s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf' with build type 'ament_cmake'
+[2.953s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf'
+[3.010s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[3.010s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.010s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[3.170s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake /home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf[0m
+[9.930s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf' returned '0': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake /home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf[0m
+[9.931s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf -- -j8 -l8[0m
+[151.601s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf' returned '0': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf -- -j8 -l8[0m
+[151.628s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf[0m
+[152.036s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(ov_msckf)
+[152.037s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf' returned '0': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf[0m
+[152.079s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf' for CMake module files
+[152.080s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf' for CMake config files
+[152.082s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('ov_msckf', 'cmake_prefix_path')
+[152.082s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/cmake_prefix_path.ps1'
+[152.089s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/cmake_prefix_path.dsv'
+[152.091s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/cmake_prefix_path.sh'
+[152.093s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib'
+[152.093s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('ov_msckf', 'ld_library_path_lib')
+[152.094s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/ld_library_path_lib.ps1'
+[152.094s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/ld_library_path_lib.dsv'
+[152.097s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/ld_library_path_lib.sh'
+[152.098s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/bin'
+[152.098s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/pkgconfig/ov_msckf.pc'
+[152.101s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/python3.12/site-packages'
+[152.103s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/bin'
+[152.103s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.ps1'
+[152.111s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.dsv'
+[152.113s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.sh'
+[152.115s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.bash'
+[152.118s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.zsh'
+[152.120s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/colcon-core/packages/ov_msckf)
+[152.125s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(ov_msckf)
+[152.125s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf' for CMake module files
+[152.127s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf' for CMake config files
+[152.129s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('ov_msckf', 'cmake_prefix_path')
+[152.129s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/cmake_prefix_path.ps1'
+[152.130s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/cmake_prefix_path.dsv'
+[152.131s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/cmake_prefix_path.sh'
+[152.132s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib'
+[152.132s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('ov_msckf', 'ld_library_path_lib')
+[152.133s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/ld_library_path_lib.ps1'
+[152.134s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/ld_library_path_lib.dsv'
+[152.135s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/hook/ld_library_path_lib.sh'
+[152.144s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/bin'
+[152.147s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/pkgconfig/ov_msckf.pc'
+[152.148s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/python3.12/site-packages'
+[152.148s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/bin'
+[152.148s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.ps1'
+[152.150s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.dsv'
+[152.152s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.sh'
+[152.153s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.bash'
+[152.153s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.zsh'
+[152.154s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/colcon-core/packages/ov_msckf)
+[152.155s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[152.155s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[152.155s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[152.156s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[152.171s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[152.173s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ankit/Downloads/open_vins_ros2_node/install/local_setup.ps1'
+[152.181s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/ankit/Downloads/open_vins_ros2_node/install/_local_setup_util_ps1.py'
+[152.186s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ankit/Downloads/open_vins_ros2_node/install/setup.ps1'
+[152.201s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ankit/Downloads/open_vins_ros2_node/install/local_setup.sh'
+[152.220s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/ankit/Downloads/open_vins_ros2_node/install/_local_setup_util_sh.py'
+[152.221s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ankit/Downloads/open_vins_ros2_node/install/setup.sh'
+[152.232s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ankit/Downloads/open_vins_ros2_node/install/local_setup.bash'
+[152.239s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ankit/Downloads/open_vins_ros2_node/install/setup.bash'
+[152.250s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ankit/Downloads/open_vins_ros2_node/install/local_setup.zsh'
+[152.254s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ankit/Downloads/open_vins_ros2_node/install/setup.zsh'

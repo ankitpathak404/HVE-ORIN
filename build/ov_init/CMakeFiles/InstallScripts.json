@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ankit/Downloads/open_vins_ros2_node/build/ov_init/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,69 @@
+-- SuiteSparse_config version: 7.10.1
+-- SuiteSparse_config include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+-- SuiteSparse_config library: /home/ankit/micromamba/envs/ros2humble/lib/libsuitesparseconfig.so.7.10.1
+-- SuiteSparse_config static:  
+-- AMD version: 3.3.3
+-- AMD include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+-- AMD library: /home/ankit/micromamba/envs/ros2humble/lib/libamd.so.3.3.3
+-- AMD static:  
+-- COLAMD version: 3.3.4
+-- COLAMD include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+-- COLAMD library: /home/ankit/micromamba/envs/ros2humble/lib/libcolamd.so.3.3.4
+-- COLAMD static:  
+-- CAMD version: 3.3.3
+-- CAMD include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+-- CAMD library: /home/ankit/micromamba/envs/ros2humble/lib/libcamd.so.3.3.3
+-- CAMD static:  
+-- CCOLAMD version: 3.3.4
+-- CCOLAMD include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+-- CCOLAMD library: /home/ankit/micromamba/envs/ros2humble/lib/libccolamd.so.3.3.4
+-- CCOLAMD static:  
+-- CHOLMOD version: 5.3.1
+-- CHOLMOD include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+-- CHOLMOD library: /home/ankit/micromamba/envs/ros2humble/lib/libcholmod.so.5.3.1
+-- CHOLMOD static:  
+-- SPQR version: 4.3.4
+-- SPQR include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+-- SPQR library: /home/ankit/micromamba/envs/ros2humble/lib/libspqr.so.4.3.4
+-- SPQR static:  
+-- Found required Ceres dependency: Eigen version 3.4.0 in /home/ankit/micromamba/envs/ros2humble/share/eigen3/cmake
+-- Found required Ceres dependency: glog
+-- Found required Ceres dependency: gflags
+-- Found Ceres version: 2.2.0 installed in: /home/ankit/micromamba/envs/ros2humble with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, SchurSpecializations]
+-- OPENCV: 4.13.0 | BOOST: 1.88.0 | CERES: 2.2.0
+-- PYTHON VERSION: 3.13.5
+-- PYTHON INCLUDE: /usr/include/python3.13
+-- PYTHON LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.13.so
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- ROS *2* version found, building ROS2.cmake
+-- Found rclcpp: 16.0.19 (/home/ankit/micromamba/envs/ros2humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/home/ankit/micromamba/envs/ros2humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/home/ankit/micromamba/envs/ros2humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found cv_bridge: 3.2.1 (/home/ankit/micromamba/envs/ros2humble/share/cv_bridge/cmake)
+-- Found ov_core: 2.7.0 (/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake)
+-- Configuring done (5.3s)
+-- Generating done (0.3s)
+-- Build files have been written to: /home/ankit/Downloads/open_vins_ros2_node/build/ov_init
+[  6%] [32mBuilding CXX object CMakeFiles/ov_init_lib.dir/src/ceres/Factor_GenericPrior.cpp.o[0m
+[ 12%] [32mBuilding CXX object CMakeFiles/ov_init_lib.dir/src/static/StaticInitializer.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/ov_init_lib.dir/src/sim/SimulatorInit.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/ov_init_lib.dir/src/init/InertialInitializer.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/ov_init_lib.dir/src/dynamic/DynamicInitializer.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/ov_init_lib.dir/src/ceres/State_JPLQuatLocal.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/ov_init_lib.dir/src/ceres/Factor_ImuCPIv1.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ov_init_lib.dir/src/ceres/Factor_ImageReprojCalib.cpp.o[0m
+[ 56%] [1m[32mLinking CXX shared library libov_init_lib.so[0m
+[ 62%] Built target ov_init_lib
+[ 68%] [32mBuilding CXX object CMakeFiles/test_simulation.dir/src/test_simulation.cpp.o[0m
+[ 75%] [1m[32mLinking CXX executable test_simulation[0m
+[ 75%] Built target test_simulation
+[ 81%] [32mBuilding CXX object CMakeFiles/test_dynamic_init.dir/src/test_dynamic_init.cpp.o[0m
+[ 87%] [1m[32mLinking CXX executable test_dynamic_init[0m
+[ 87%] Built target test_dynamic_init
+[ 93%] [32mBuilding CXX object CMakeFiles/test_dynamic_mle.dir/src/test_dynamic_mle.cpp.o[0m

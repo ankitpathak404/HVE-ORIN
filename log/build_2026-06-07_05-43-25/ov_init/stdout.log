@@ -1,0 +1,53 @@
+[  6%] [1m[32mLinking CXX shared library libov_init_lib.so[0m
+[ 62%] Built target ov_init_lib
+[ 68%] [1m[32mLinking CXX executable test_simulation[0m
+[ 75%] Built target test_simulation
+[ 81%] [1m[32mLinking CXX executable test_dynamic_init[0m
+[ 87%] Built target test_dynamic_init
+[ 93%] [32mBuilding CXX object CMakeFiles/test_dynamic_mle.dir/src/test_dynamic_mle.cpp.o[0m
+[100%] [1m[32mLinking CXX executable test_dynamic_mle[0m
+[100%] Built target test_dynamic_mle
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/ov_init/test_simulation
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/ov_init/test_dynamic_mle
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/ov_init/test_dynamic_init
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/launch//display.rviz
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/launch//dynamic.launch
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/launch//mle.launch
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ament_index/resource_index/package_run_dependencies/ov_init
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ament_index/resource_index/parent_prefix_path/ov_init
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/path.sh
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/path.dsv
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.bash
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.sh
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.zsh
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.dsv
+-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/package.dsv
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ament_index/resource_index/packages/ov_init
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ov_initConfig.cmake
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ov_initConfig-version.cmake
+-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/package.xml
+-- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/libov_init_lib.so
+-- Set non-toolchain portion of runtime path of "/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/libov_init_lib.so" to ""
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/dynamic
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/dynamic/DynamicInitializer.h
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/sim
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/sim/SimulatorInit.h
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/utils
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/utils/helper.h
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/static
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/static/StaticInitializer.h
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/Factor_GenericPrior.h
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/Factor_ImuCPIv1.h
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/Factor_ImageReprojCalib.h
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/State_JPLQuatLocal.h
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/init
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/init/InertialInitializerOptions.h
+-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/init/InertialInitializer.h

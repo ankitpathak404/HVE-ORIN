@@ -1,0 +1,61 @@
+[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+[0m
+[33mCMake Warning (dev) at CMakeLists.txt:11 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[33mCMake Warning (dev) at CMakeLists.txt:29 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[0mCMake Deprecation Warning at cmake/ROS2.cmake:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  CMakeLists.txt:62 (include)
+
+[0m
+In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:38[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.h:25[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:22[m[K:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/sensor_data.h:25:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+   25 | #include [01;31m[K<Eigen/Eigen>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~[m[K
+compilation terminated.
+In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:38[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackDescriptor.h:25[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackDescriptor.cpp:22[m[K:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/sensor_data.h:25:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+   25 | #include [01;31m[K<Eigen/Eigen>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:177: CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:163: CMakeFiles/ov_core_lib.dir/src/track/TrackDescriptor.cpp.o] Error 1
+In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:38[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackSIM.h:25[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackSIM.cpp:22[m[K:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/sensor_data.h:25:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+   25 | #include [01;31m[K<Eigen/Eigen>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:191: CMakeFiles/ov_core_lib.dir/src/track/TrackSIM.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:159: CMakeFiles/ov_core_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

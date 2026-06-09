@@ -1,0 +1,13 @@
+[0.041s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_core -- -j8 -l8
+[0.367s] [  5%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o[0m
+[5.134s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:[m[K In member function ‘[01m[Kvoid ov_core::TrackKLT::[01;32m[Kperform_detection_stereo[m[K(const std::vector<cv::Mat>&, const std::vector<cv::Mat>&, const cv::Mat&, const cv::Mat&, size_t, size_t, std::vector<cv::KeyPoint>&, std::vector<cv::KeyPoint>&, std::vector<long unsigned int>&, std::vector<long unsigned int>&)[m[K’:
+[5.134s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:629:78:[m[K [01;31m[Kerror: [m[K‘[01m[Kpts0_ext[m[K’ was not declared in this scope
+[5.134s]   629 |       Grider_GRID::perform_griding(img0pyr.at(0), mask0_updated, valid_locs, [01;31m[Kpts0_ext[m[K, num_features, grid_x, grid_y, threshold, true);
+[5.134s]       |                                                                              [01;31m[K^~~~~~~~[m[K
+[5.141s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:639:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kpts0_ext[m[K’ was not declared in this scope
+[5.141s]   639 |     for (auto &kpt : [01;31m[Kpts0_ext[m[K) {
+[5.142s]       |                      [01;31m[K^~~~~~~~[m[K
+[6.235s] gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:177: CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o] Error 1
+[6.235s] gmake[1]: *** [CMakeFiles/Makefile2:159: CMakeFiles/ov_core_lib.dir/all] Error 2
+[6.235s] gmake: *** [Makefile:146: all] Error 2
+[6.247s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core' returned '2': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_core -- -j8 -l8

@@ -1,0 +1,12 @@
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/uninstall.dir
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/ov_core_uninstall.dir
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/ov_core_lib.dir
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/test_webcam.dir
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/test_profile.dir
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/test.dir
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/edit_cache.dir
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/rebuild_cache.dir
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/list_install_components.dir
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/install.dir
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/install/local.dir
+/home/ankit/Downloads/open_vins_ros2_node/build/ov_core/CMakeFiles/install/strip.dir

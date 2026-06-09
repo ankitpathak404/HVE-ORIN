@@ -1,0 +1,167 @@
+[0.054s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake /home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core
+[0.090s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.091s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.091s]   CMake.
+[0.091s] 
+[0.091s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.091s]   to tell CMake that the project requires at least <min> but has been updated
+[0.091s]   to work with policies introduced by <max> or earlier.
+[0.091s] 
+[0.091s] [0m
+[0.892s] -- The C compiler identification is GNU 14.2.0
+[1.122s] -- The CXX compiler identification is GNU 14.2.0
+[1.147s] -- Detecting C compiler ABI info
+[1.444s] -- Detecting C compiler ABI info - done
+[1.490s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.501s] -- Detecting C compile features
+[1.503s] -- Detecting C compile features - done
+[1.584s] -- Detecting CXX compiler ABI info
+[1.926s] -- Detecting CXX compiler ABI info - done
+[1.955s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.956s] -- Detecting CXX compile features
+[1.956s] -- Detecting CXX compile features - done
+[2.046s] -- Found OpenCV: /home/ankit/micromamba/envs/ros2humble (found suitable version "4.13.0", minimum required is "4")
+[2.046s] [33mCMake Warning (dev) at CMakeLists.txt:11 (find_package):
+[2.046s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[2.046s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[2.046s]   set the policy and suppress this warning.
+[2.046s] 
+[2.047s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.047s] [0m
+[2.532s] -- Found Boost: /home/ankit/micromamba/envs/ros2humble/lib/cmake/Boost-1.88.0/BoostConfig.cmake (found version "1.88.0") found components: system filesystem thread date_time
+[2.532s] -- OPENCV: 4.13.0 | BOOST: 1.88.0
+[2.539s] [33mCMake Warning (dev) at CMakeLists.txt:29 (find_package):
+[2.540s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[2.540s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[2.540s]   the cmake_policy command to set the policy and suppress this warning.
+[2.540s] 
+[2.540s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.540s] [0m
+[2.660s] -- PYTHON VERSION: 3.13.5
+[2.660s] -- PYTHON INCLUDE: /usr/include/python3.13
+[2.660s] -- PYTHON LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.13.so
+[3.120s] -- Found Python3: /home/ankit/micromamba/envs/ros2humble/bin/python3 (found version "3.12.13") found components: Interpreter
+[3.283s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.490s] -- ROS *2* version found, building ROS2.cmake
+[3.490s] [0mCMake Deprecation Warning at cmake/ROS2.cmake:1 (cmake_minimum_required):
+[3.490s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[3.490s]   CMake.
+[3.490s] 
+[3.490s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[3.491s]   to tell CMake that the project requires at least <min> but has been updated
+[3.491s]   to work with policies introduced by <max> or earlier.
+[3.491s] Call Stack (most recent call first):
+[3.491s]   CMakeLists.txt:62 (include)
+[3.491s] 
+[3.491s] [0m
+[3.518s] -- Found rclcpp: 16.0.19 (/home/ankit/micromamba/envs/ros2humble/share/rclcpp/cmake)
+[3.762s] -- Found rosidl_generator_c: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_c/cmake)
+[3.834s] -- Found rosidl_adapter: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_adapter/cmake)
+[3.884s] -- Found rosidl_generator_cpp: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_cpp/cmake)
+[3.970s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.051s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.384s] -- Checking for module 'yaml-0.1'
+[4.804s] --   Found yaml-0.1, version 0.2.5
+[6.033s] -- Found rmw_implementation_cmake: 6.1.2 (/home/ankit/micromamba/envs/ros2humble/share/rmw_implementation_cmake/cmake)
+[6.073s] -- Found rmw_fastrtps_cpp: 6.2.10 (/home/ankit/micromamba/envs/ros2humble/share/rmw_fastrtps_cpp/cmake)
+[7.805s] -- Found OpenSSL: /home/ankit/micromamba/envs/ros2humble/lib/libcrypto.so (found version "3.6.2")
+[7.929s] -- Found FastRTPS: /home/ankit/micromamba/envs/ros2humble/include
+[8.128s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[8.159s] -- Found Threads: TRUE
+[8.411s] -- Found cv_bridge: 3.2.1 (/home/ankit/micromamba/envs/ros2humble/share/cv_bridge/cmake)
+[8.988s] -- Configuring done (8.9s)
+[9.125s] -- Generating done (0.1s)
+[9.221s] -- Build files have been written to: /home/ankit/Downloads/open_vins_ros2_node/build/ov_core
+[9.300s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake /home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core
+[9.301s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_core -- -j8 -l8
+[9.470s] [  5%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/dummy.cpp.o[0m
+[9.539s] [ 10%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o[0m
+[28.329s] [ 15%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackSIM.cpp.o[0m
+[39.218s] [ 21%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/types/Landmark.cpp.o[0m
+[43.359s] [ 26%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/feat/Feature.cpp.o[0m
+[47.030s] [ 31%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/feat/FeatureDatabase.cpp.o[0m
+[55.086s] [ 36%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/feat/FeatureInitializer.cpp.o[0m
+[99.621s] [ 42%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/utils/print.cpp.o[0m
+[100.554s] [ 47%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackDescriptor.cpp.o[0m
+[113.381s] [ 52%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackAruco.cpp.o[0m
+[125.788s] [ 57%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackBase.cpp.o[0m
+[138.387s] [ 63%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/sim/BsplineSE3.cpp.o[0m
+[151.269s] [ 68%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/cpi/CpiV2.cpp.o[0m
+[173.989s] [ 73%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/cpi/CpiV1.cpp.o[0m
+[191.490s] [ 78%] [1m[32mLinking CXX shared library libov_core_lib.so[0m
+[192.134s] [ 78%] Built target ov_core_lib
+[192.183s] [ 84%] [32mBuilding CXX object CMakeFiles/test_webcam.dir/src/test_webcam.cpp.o[0m
+[209.861s] [ 89%] [1m[32mLinking CXX executable test_webcam[0m
+[211.019s] [ 89%] Built target test_webcam
+[211.076s] [ 94%] [32mBuilding CXX object CMakeFiles/test_profile.dir/src/test_profile.cpp.o[0m
+[267.863s] [100%] [1m[32mLinking CXX executable test_profile[0m
+[268.767s] [100%] Built target test_profile
+[268.826s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_core -- -j8 -l8
+[268.850s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_core
+[268.882s] -- Install configuration: "Release"
+[268.882s] -- Execute custom install script
+[268.882s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/ov_core/test_webcam
+[268.908s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/ov_core/test_profile
+[268.944s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ament_index/resource_index/package_run_dependencies/ov_core
+[268.962s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ament_index/resource_index/parent_prefix_path/ov_core
+[268.991s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/ament_prefix_path.sh
+[269.008s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/ament_prefix_path.dsv
+[269.031s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/path.sh
+[269.078s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/path.dsv
+[269.102s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.bash
+[269.150s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.sh
+[269.172s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.zsh
+[269.197s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.dsv
+[269.229s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/package.dsv
+[269.277s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ament_index/resource_index/packages/ov_core
+[269.293s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ament_cmake_export_include_directories-extras.cmake
+[269.314s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ament_cmake_export_libraries-extras.cmake
+[269.371s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ov_coreConfig.cmake
+[269.390s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ov_coreConfig-version.cmake
+[269.417s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/package.xml
+[269.468s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/libov_core_lib.so
+[269.475s] -- Set non-toolchain portion of runtime path of "/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/libov_core_lib.so" to ""
+[269.475s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include
+[269.486s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/sim
+[269.486s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/sim/BsplineSE3.h
+[269.487s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat
+[269.487s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureDatabase.h
+[269.487s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/Feature.h
+[269.487s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureInitializerOptions.h
+[269.487s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureInitializer.h
+[269.487s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureHelper.h
+[269.487s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track
+[269.487s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackSIM.h
+[269.487s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/Grider_GRID.h
+[269.487s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackAruco.h
+[269.488s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackBase.h
+[269.488s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackKLT.h
+[269.488s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackDescriptor.h
+[269.488s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/Grider_FAST.h
+[269.488s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/plot
+[269.488s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/plot/matplotlibcpp.h
+[269.511s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils
+[269.511s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/opencv_lambda_body.h
+[269.511s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/opencv_yaml_parse.h
+[269.512s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/colors.h
+[269.512s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/quat_ops.h
+[269.513s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/print.h
+[269.513s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/sensor_data.h
+[269.513s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/dataset_reader.h
+[269.513s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam
+[269.513s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam/CamRadtan.h
+[269.514s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam/CamBase.h
+[269.514s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam/CamEqui.h
+[269.518s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi
+[269.518s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi/CpiV1.h
+[269.518s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi/CpiBase.h
+[269.519s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi/CpiV2.h
+[269.519s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types
+[269.519s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/Landmark.h
+[269.519s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/Type.h
+[269.519s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/JPLQuat.h
+[269.519s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/IMU.h
+[269.519s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/PoseJPL.h
+[269.519s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/LandmarkRepresentation.h
+[269.519s] -- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/Vec.h
+[269.520s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_core

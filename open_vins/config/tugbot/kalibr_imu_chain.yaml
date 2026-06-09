@@ -1,0 +1,40 @@
+%YAML:1.0
+
+# IMU noise parameters for Ignition Gazebo simulated IMU.
+# Simulated noise is MUCH lower than real hardware.
+# EuRoC values would prevent static initialization from triggering.
+
+imu0:
+  T_i_b:
+    - [1.0, 0.0, 0.0, 0.0]
+    - [0.0, 1.0, 0.0, 0.0]
+    - [0.0, 0.0, 1.0, 0.0]
+    - [0.0, 0.0, 0.0, 1.0]
+  accelerometer_noise_density: 1.0000e-3   # much lower than real HW
+  accelerometer_random_walk:   1.0000e-4
+  gyroscope_noise_density:     1.0000e-4
+  gyroscope_random_walk:       1.0000e-6
+  rostopic: /imu0
+  time_offset: 0.0
+  update_rate: 200.0            # Drone IMU publishes at 200 Hz
+  model: "kalibr"
+  Tw:
+    - [ 1.0, 0.0, 0.0 ]
+    - [ 0.0, 1.0, 0.0 ]
+    - [ 0.0, 0.0, 1.0 ]
+  R_IMUtoGYRO:
+    - [ 1.0, 0.0, 0.0 ]
+    - [ 0.0, 1.0, 0.0 ]
+    - [ 0.0, 0.0, 1.0 ]
+  Ta:
+    - [ 1.0, 0.0, 0.0 ]
+    - [ 0.0, 1.0, 0.0 ]
+    - [ 0.0, 0.0, 1.0 ]
+  R_IMUtoACC:
+    - [ 1.0, 0.0, 0.0 ]
+    - [ 0.0, 1.0, 0.0 ]
+    - [ 0.0, 0.0, 1.0 ]
+  Tg:
+    - [ 0.0, 0.0, 0.0 ]
+    - [ 0.0, 0.0, 0.0 ]
+    - [ 0.0, 0.0, 0.0 ]

@@ -1,0 +1,1136 @@
+[0.000000] (-) TimerEvent: {}
+[0.006287] (-) JobUnselected: {'identifier': 'ov_data'}
+[0.006458] (-) JobUnselected: {'identifier': 'ov_eval'}
+[0.006491] (ov_core) JobQueued: {'identifier': 'ov_core', 'dependencies': OrderedDict()}
+[0.006518] (ov_init) JobQueued: {'identifier': 'ov_init', 'dependencies': OrderedDict({'ov_core': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core'})}
+[0.006544] (ov_msckf) JobQueued: {'identifier': 'ov_msckf', 'dependencies': OrderedDict({'ov_core': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core', 'ov_init': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_init'})}
+[0.006566] (ov_core) JobStarted: {'identifier': 'ov_core'}
+[0.031836] (ov_core) JobProgress: {'identifier': 'ov_core', 'progress': 'cmake'}
+[0.036802] (ov_core) JobProgress: {'identifier': 'ov_core', 'progress': 'build'}
+[0.040912] (ov_core) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '--build', '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', '--', '-j8', '-l8'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib:', 'ANTIGRAVITY_CLI_ALIAS': 'agy', 'HOME': '/home/ankit', 'CHROME_DESKTOP': 'antigravity.desktop', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/ankit/Downloads/open_vins_ros2_node/open_vins', 'TERM_PROGRAM_VERSION': '1.107.0', 'DESKTOP_SESSION': 'gnome', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/antigravity.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/antigravity/antigravity', 'MANAGERPID': '1636', 'SYSTEMD_EXEC_PID': '1816', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2804', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', 'JOURNAL_STREAM': '9:11930', '_': '/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/.dotnet:/home/ankit/.local/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/1771,unix/debian:/tmp/.ICE-unix/1771', 'GDM_LANG': 'en_US.UTF-8', 'INVOCATION_ID': '5659e2b64eb2472db0a4a4277c229b33', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WWINQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-f2510fc3b0.sock', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'GJS_DEBUG_OUTPUT': 'stderr', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[0.102406] (-) TimerEvent: {}
+[0.202770] (-) TimerEvent: {}
+[0.303526] (-) TimerEvent: {}
+[0.358745] (ov_core) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackDescriptor.cpp.o\x1b[0m\n'}
+[0.410525] (-) TimerEvent: {}
+[0.511363] (-) TimerEvent: {}
+[0.613575] (-) TimerEvent: {}
+[0.726898] (-) TimerEvent: {}
+[0.829704] (-) TimerEvent: {}
+[0.932248] (-) TimerEvent: {}
+[1.044745] (-) TimerEvent: {}
+[1.153274] (-) TimerEvent: {}
+[1.253971] (-) TimerEvent: {}
+[1.354286] (-) TimerEvent: {}
+[1.457348] (-) TimerEvent: {}
+[1.557699] (-) TimerEvent: {}
+[1.658119] (-) TimerEvent: {}
+[1.760695] (-) TimerEvent: {}
+[1.877363] (-) TimerEvent: {}
+[1.982931] (-) TimerEvent: {}
+[2.083764] (-) TimerEvent: {}
+[2.191281] (-) TimerEvent: {}
+[2.291658] (-) TimerEvent: {}
+[2.405398] (-) TimerEvent: {}
+[2.510847] (-) TimerEvent: {}
+[2.615279] (-) TimerEvent: {}
+[2.720301] (-) TimerEvent: {}
+[2.820814] (-) TimerEvent: {}
+[2.921475] (-) TimerEvent: {}
+[3.029206] (-) TimerEvent: {}
+[3.130191] (-) TimerEvent: {}
+[3.236195] (-) TimerEvent: {}
+[3.338881] (-) TimerEvent: {}
+[3.456291] (-) TimerEvent: {}
+[3.559365] (-) TimerEvent: {}
+[3.675790] (-) TimerEvent: {}
+[3.786835] (-) TimerEvent: {}
+[3.893428] (-) TimerEvent: {}
+[3.997025] (-) TimerEvent: {}
+[4.099467] (-) TimerEvent: {}
+[4.200732] (-) TimerEvent: {}
+[4.303000] (-) TimerEvent: {}
+[4.414561] (-) TimerEvent: {}
+[4.516433] (-) TimerEvent: {}
+[4.619743] (-) TimerEvent: {}
+[4.720058] (-) TimerEvent: {}
+[4.820546] (-) TimerEvent: {}
+[4.920965] (-) TimerEvent: {}
+[5.022130] (-) TimerEvent: {}
+[5.122838] (-) TimerEvent: {}
+[5.224004] (-) TimerEvent: {}
+[5.325171] (-) TimerEvent: {}
+[5.636243] (-) TimerEvent: {}
+[5.737051] (-) TimerEvent: {}
+[5.847481] (-) TimerEvent: {}
+[6.049474] (-) TimerEvent: {}
+[6.153854] (-) TimerEvent: {}
+[6.257014] (-) TimerEvent: {}
+[6.357600] (-) TimerEvent: {}
+[6.460239] (-) TimerEvent: {}
+[6.561457] (-) TimerEvent: {}
+[6.666859] (-) TimerEvent: {}
+[6.814449] (-) TimerEvent: {}
+[6.921201] (-) TimerEvent: {}
+[7.022507] (-) TimerEvent: {}
+[7.131115] (-) TimerEvent: {}
+[7.234725] (-) TimerEvent: {}
+[7.335689] (-) TimerEvent: {}
+[7.458029] (-) TimerEvent: {}
+[7.568483] (-) TimerEvent: {}
+[7.669703] (-) TimerEvent: {}
+[7.770426] (-) TimerEvent: {}
+[7.875518] (-) TimerEvent: {}
+[7.985945] (-) TimerEvent: {}
+[8.095048] (-) TimerEvent: {}
+[8.197135] (-) TimerEvent: {}
+[8.297660] (-) TimerEvent: {}
+[8.403630] (-) TimerEvent: {}
+[8.505567] (-) TimerEvent: {}
+[8.606725] (-) TimerEvent: {}
+[8.707927] (-) TimerEvent: {}
+[8.808372] (-) TimerEvent: {}
+[8.909080] (-) TimerEvent: {}
+[9.019308] (-) TimerEvent: {}
+[9.123064] (-) TimerEvent: {}
+[9.223869] (-) TimerEvent: {}
+[9.325241] (-) TimerEvent: {}
+[9.426128] (-) TimerEvent: {}
+[9.536104] (-) TimerEvent: {}
+[9.662195] (-) TimerEvent: {}
+[9.762730] (-) TimerEvent: {}
+[9.870546] (-) TimerEvent: {}
+[9.971352] (-) TimerEvent: {}
+[10.072380] (-) TimerEvent: {}
+[10.176517] (-) TimerEvent: {}
+[10.279749] (-) TimerEvent: {}
+[10.559143] (-) TimerEvent: {}
+[10.717412] (-) TimerEvent: {}
+[10.821766] (-) TimerEvent: {}
+[10.916727] (ov_core) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o\x1b[0m\n'}
+[10.923360] (-) TimerEvent: {}
+[11.031888] (-) TimerEvent: {}
+[11.132446] (-) TimerEvent: {}
+[11.233684] (-) TimerEvent: {}
+[11.339241] (-) TimerEvent: {}
+[11.439837] (-) TimerEvent: {}
+[11.541696] (-) TimerEvent: {}
+[11.645776] (-) TimerEvent: {}
+[11.750241] (-) TimerEvent: {}
+[11.852384] (-) TimerEvent: {}
+[11.954239] (-) TimerEvent: {}
+[12.057773] (-) TimerEvent: {}
+[12.166561] (-) TimerEvent: {}
+[12.267298] (-) TimerEvent: {}
+[12.389228] (-) TimerEvent: {}
+[12.489544] (-) TimerEvent: {}
+[12.591741] (-) TimerEvent: {}
+[12.694596] (-) TimerEvent: {}
+[12.801349] (-) TimerEvent: {}
+[12.906013] (-) TimerEvent: {}
+[13.021625] (-) TimerEvent: {}
+[13.122113] (-) TimerEvent: {}
+[13.224159] (-) TimerEvent: {}
+[13.331468] (-) TimerEvent: {}
+[13.444333] (-) TimerEvent: {}
+[13.545500] (-) TimerEvent: {}
+[13.646378] (-) TimerEvent: {}
+[13.759799] (-) TimerEvent: {}
+[13.860300] (-) TimerEvent: {}
+[13.965948] (-) TimerEvent: {}
+[14.066601] (-) TimerEvent: {}
+[14.168047] (-) TimerEvent: {}
+[14.279535] (-) TimerEvent: {}
+[14.386073] (-) TimerEvent: {}
+[14.504171] (-) TimerEvent: {}
+[14.608878] (-) TimerEvent: {}
+[14.713983] (-) TimerEvent: {}
+[14.821997] (-) TimerEvent: {}
+[14.923540] (-) TimerEvent: {}
+[15.031564] (-) TimerEvent: {}
+[15.134145] (-) TimerEvent: {}
+[15.239658] (-) TimerEvent: {}
+[15.348963] (-) TimerEvent: {}
+[15.450555] (-) TimerEvent: {}
+[15.556411] (-) TimerEvent: {}
+[15.670482] (-) TimerEvent: {}
+[15.775764] (-) TimerEvent: {}
+[15.884177] (-) TimerEvent: {}
+[15.987167] (-) TimerEvent: {}
+[16.091751] (-) TimerEvent: {}
+[16.194142] (-) TimerEvent: {}
+[16.303789] (-) TimerEvent: {}
+[16.404586] (-) TimerEvent: {}
+[16.512172] (-) TimerEvent: {}
+[16.617002] (-) TimerEvent: {}
+[16.719868] (-) TimerEvent: {}
+[16.821481] (-) TimerEvent: {}
+[16.924547] (-) TimerEvent: {}
+[17.035231] (-) TimerEvent: {}
+[17.135472] (-) TimerEvent: {}
+[17.236022] (-) TimerEvent: {}
+[17.346547] (-) TimerEvent: {}
+[17.450177] (-) TimerEvent: {}
+[17.556025] (-) TimerEvent: {}
+[17.668370] (-) TimerEvent: {}
+[17.787510] (-) TimerEvent: {}
+[17.901988] (-) TimerEvent: {}
+[18.061663] (-) TimerEvent: {}
+[18.165888] (-) TimerEvent: {}
+[18.268019] (-) TimerEvent: {}
+[18.370557] (-) TimerEvent: {}
+[18.475487] (-) TimerEvent: {}
+[18.578070] (-) TimerEvent: {}
+[18.679742] (-) TimerEvent: {}
+[18.786721] (-) TimerEvent: {}
+[18.906755] (-) TimerEvent: {}
+[19.013548] (-) TimerEvent: {}
+[19.150248] (-) TimerEvent: {}
+[19.251098] (-) TimerEvent: {}
+[19.352770] (-) TimerEvent: {}
+[19.455946] (-) TimerEvent: {}
+[19.557207] (-) TimerEvent: {}
+[19.657597] (-) TimerEvent: {}
+[19.767981] (-) TimerEvent: {}
+[19.880185] (-) TimerEvent: {}
+[19.984144] (-) TimerEvent: {}
+[20.091193] (-) TimerEvent: {}
+[20.191645] (-) TimerEvent: {}
+[20.297410] (-) TimerEvent: {}
+[20.399007] (-) TimerEvent: {}
+[20.505041] (-) TimerEvent: {}
+[20.606165] (-) TimerEvent: {}
+[20.714238] (-) TimerEvent: {}
+[20.839078] (-) TimerEvent: {}
+[20.941940] (-) TimerEvent: {}
+[21.043673] (-) TimerEvent: {}
+[21.151005] (-) TimerEvent: {}
+[21.253861] (-) TimerEvent: {}
+[21.355066] (-) TimerEvent: {}
+[21.465086] (-) TimerEvent: {}
+[21.565482] (-) TimerEvent: {}
+[21.681681] (-) TimerEvent: {}
+[21.782346] (-) TimerEvent: {}
+[21.887853] (-) TimerEvent: {}
+[21.991889] (-) TimerEvent: {}
+[22.847050] (-) TimerEvent: {}
+[22.978866] (-) TimerEvent: {}
+[23.124995] (-) TimerEvent: {}
+[23.234114] (-) TimerEvent: {}
+[23.334723] (-) TimerEvent: {}
+[23.435023] (-) TimerEvent: {}
+[23.551893] (-) TimerEvent: {}
+[23.657457] (-) TimerEvent: {}
+[23.759614] (-) TimerEvent: {}
+[23.860388] (-) TimerEvent: {}
+[23.961713] (-) TimerEvent: {}
+[23.999206] (ov_core) StdoutLine: {'line': b'[ 15%] \x1b[1m\x1b[32mLinking CXX shared library libov_core_lib.so\x1b[0m\n'}
+[24.063259] (-) TimerEvent: {}
+[24.166642] (-) TimerEvent: {}
+[24.273554] (-) TimerEvent: {}
+[24.376067] (-) TimerEvent: {}
+[24.476636] (-) TimerEvent: {}
+[24.511556] (ov_core) StdoutLine: {'line': b'[ 78%] Built target ov_core_lib\n'}
+[24.577059] (-) TimerEvent: {}
+[24.633808] (ov_core) StdoutLine: {'line': b'[ 84%] \x1b[1m\x1b[32mLinking CXX executable test_webcam\x1b[0m\n'}
+[24.683411] (-) TimerEvent: {}
+[24.784185] (-) TimerEvent: {}
+[24.888705] (-) TimerEvent: {}
+[24.993437] (-) TimerEvent: {}
+[25.095518] (-) TimerEvent: {}
+[25.202078] (-) TimerEvent: {}
+[25.302419] (-) TimerEvent: {}
+[25.412715] (-) TimerEvent: {}
+[25.479995] (ov_core) StdoutLine: {'line': b'[ 89%] Built target test_webcam\n'}
+[25.514406] (-) TimerEvent: {}
+[25.579715] (ov_core) StdoutLine: {'line': b'[ 94%] \x1b[1m\x1b[32mLinking CXX executable test_profile\x1b[0m\n'}
+[25.614908] (-) TimerEvent: {}
+[25.727911] (-) TimerEvent: {}
+[25.832120] (-) TimerEvent: {}
+[25.933041] (-) TimerEvent: {}
+[26.075468] (-) TimerEvent: {}
+[26.149039] (ov_core) StdoutLine: {'line': b'[100%] Built target test_profile\n'}
+[26.176137] (-) TimerEvent: {}
+[26.214490] (ov_core) CommandEnded: {'returncode': 0}
+[26.215554] (ov_core) JobProgress: {'identifier': 'ov_core', 'progress': 'install'}
+[26.232541] (ov_core) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '--install', '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib:', 'ANTIGRAVITY_CLI_ALIAS': 'agy', 'HOME': '/home/ankit', 'CHROME_DESKTOP': 'antigravity.desktop', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/ankit/Downloads/open_vins_ros2_node/open_vins', 'TERM_PROGRAM_VERSION': '1.107.0', 'DESKTOP_SESSION': 'gnome', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/antigravity.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/antigravity/antigravity', 'MANAGERPID': '1636', 'SYSTEMD_EXEC_PID': '1816', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2804', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', 'JOURNAL_STREAM': '9:11930', '_': '/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/.dotnet:/home/ankit/.local/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/1771,unix/debian:/tmp/.ICE-unix/1771', 'GDM_LANG': 'en_US.UTF-8', 'INVOCATION_ID': '5659e2b64eb2472db0a4a4277c229b33', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WWINQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-f2510fc3b0.sock', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'GJS_DEBUG_OUTPUT': 'stderr', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[26.245808] (ov_core) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[26.246624] (ov_core) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[26.246769] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/ov_core/test_webcam\n'}
+[26.247251] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/ov_core/test_profile\n'}
+[26.248125] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ament_index/resource_index/package_run_dependencies/ov_core\n'}
+[26.248472] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ament_index/resource_index/parent_prefix_path/ov_core\n'}
+[26.249354] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/ament_prefix_path.sh\n'}
+[26.251019] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/ament_prefix_path.dsv\n'}
+[26.252661] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/path.sh\n'}
+[26.252796] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/environment/path.dsv\n'}
+[26.252873] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.bash\n'}
+[26.255462] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.sh\n'}
+[26.256070] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.zsh\n'}
+[26.256646] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/local_setup.dsv\n'}
+[26.260225] (ov_core) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/package.dsv\n'}
+[26.277593] (-) TimerEvent: {}
+[26.280988] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ament_index/resource_index/packages/ov_core\n'}
+[26.281739] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[26.282097] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[26.282418] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ov_coreConfig.cmake\n'}
+[26.283429] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake/ov_coreConfig-version.cmake\n'}
+[26.284403] (ov_core) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/package.xml\n'}
+[26.284802] (ov_core) StdoutLine: {'line': b'-- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/libov_core_lib.so\n'}
+[26.286653] (ov_core) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib/libov_core_lib.so" to ""\n'}
+[26.287246] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include\n'}
+[26.290902] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/sim\n'}
+[26.292005] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/sim/BsplineSE3.h\n'}
+[26.292153] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat\n'}
+[26.293146] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureDatabase.h\n'}
+[26.293257] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/Feature.h\n'}
+[26.293329] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureInitializerOptions.h\n'}
+[26.293395] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureInitializer.h\n'}
+[26.293742] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/feat/FeatureHelper.h\n'}
+[26.293864] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track\n'}
+[26.293934] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackSIM.h\n'}
+[26.296365] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/Grider_GRID.h\n'}
+[26.296611] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackAruco.h\n'}
+[26.296706] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackBase.h\n'}
+[26.296798] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackKLT.h\n'}
+[26.296899] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/TrackDescriptor.h\n'}
+[26.297020] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/track/Grider_FAST.h\n'}
+[26.297109] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/plot\n'}
+[26.297172] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/plot/matplotlibcpp.h\n'}
+[26.297232] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils\n'}
+[26.297292] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/opencv_lambda_body.h\n'}
+[26.297367] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/opencv_yaml_parse.h\n'}
+[26.300895] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/colors.h\n'}
+[26.301785] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/quat_ops.h\n'}
+[26.301875] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/print.h\n'}
+[26.301944] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/sensor_data.h\n'}
+[26.302008] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/utils/dataset_reader.h\n'}
+[26.302073] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam\n'}
+[26.302134] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam/CamRadtan.h\n'}
+[26.302334] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam/CamBase.h\n'}
+[26.302451] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cam/CamEqui.h\n'}
+[26.302520] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi\n'}
+[26.302581] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi/CpiV1.h\n'}
+[26.302643] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi/CpiBase.h\n'}
+[26.302767] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/cpi/CpiV2.h\n'}
+[26.302982] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types\n'}
+[26.303084] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/Landmark.h\n'}
+[26.311142] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/Type.h\n'}
+[26.311471] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/JPLQuat.h\n'}
+[26.311643] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/IMU.h\n'}
+[26.311724] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/PoseJPL.h\n'}
+[26.311788] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/LandmarkRepresentation.h\n'}
+[26.311853] (ov_core) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_core/include/types/Vec.h\n'}
+[26.349756] (ov_core) CommandEnded: {'returncode': 0}
+[26.379731] (-) TimerEvent: {}
+[26.409336] (ov_core) JobEnded: {'identifier': 'ov_core', 'rc': 0}
+[26.410922] (ov_init) JobStarted: {'identifier': 'ov_init'}
+[26.433097] (ov_init) JobProgress: {'identifier': 'ov_init', 'progress': 'cmake'}
+[26.435824] (ov_init) JobProgress: {'identifier': 'ov_init', 'progress': 'build'}
+[26.437304] (ov_init) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '--build', '/home/ankit/Downloads/open_vins_ros2_node/build/ov_init', '--', '-j8', '-l8'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_init', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib', 'ANTIGRAVITY_CLI_ALIAS': 'agy', 'HOME': '/home/ankit', 'CHROME_DESKTOP': 'antigravity.desktop', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/ankit/Downloads/open_vins_ros2_node/open_vins', 'TERM_PROGRAM_VERSION': '1.107.0', 'DESKTOP_SESSION': 'gnome', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/antigravity.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/antigravity/antigravity', 'MANAGERPID': '1636', 'SYSTEMD_EXEC_PID': '1816', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2804', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', 'JOURNAL_STREAM': '9:11930', '_': '/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/.dotnet:/home/ankit/.local/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/1771,unix/debian:/tmp/.ICE-unix/1771', 'GDM_LANG': 'en_US.UTF-8', 'INVOCATION_ID': '5659e2b64eb2472db0a4a4277c229b33', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WWINQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-f2510fc3b0.sock', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'GJS_DEBUG_OUTPUT': 'stderr', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_init', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[26.482312] (-) TimerEvent: {}
+[26.593034] (-) TimerEvent: {}
+[26.693842] (-) TimerEvent: {}
+[26.736072] (ov_init) StdoutLine: {'line': b'[  6%] \x1b[1m\x1b[32mLinking CXX shared library libov_init_lib.so\x1b[0m\n'}
+[26.797804] (-) TimerEvent: {}
+[26.899545] (-) TimerEvent: {}
+[27.000600] (-) TimerEvent: {}
+[27.102124] (-) TimerEvent: {}
+[27.219920] (-) TimerEvent: {}
+[27.245958] (ov_init) StdoutLine: {'line': b'[ 62%] Built target ov_init_lib\n'}
+[27.330002] (-) TimerEvent: {}
+[27.375824] (ov_init) StdoutLine: {'line': b'[ 68%] \x1b[1m\x1b[32mLinking CXX executable test_simulation\x1b[0m\n'}
+[27.430669] (-) TimerEvent: {}
+[27.541747] (-) TimerEvent: {}
+[27.650038] (-) TimerEvent: {}
+[27.768178] (-) TimerEvent: {}
+[27.870899] (-) TimerEvent: {}
+[27.972512] (-) TimerEvent: {}
+[28.032064] (ov_init) StdoutLine: {'line': b'[ 75%] Built target test_simulation\n'}
+[28.079867] (-) TimerEvent: {}
+[28.191506] (-) TimerEvent: {}
+[28.292309] (-) TimerEvent: {}
+[28.308256] (ov_init) StdoutLine: {'line': b'[ 81%] \x1b[1m\x1b[32mLinking CXX executable test_dynamic_init\x1b[0m\n'}
+[28.392723] (-) TimerEvent: {}
+[28.493864] (-) TimerEvent: {}
+[28.601822] (-) TimerEvent: {}
+[28.702690] (-) TimerEvent: {}
+[28.810247] (-) TimerEvent: {}
+[28.911516] (-) TimerEvent: {}
+[29.021763] (-) TimerEvent: {}
+[29.094833] (ov_init) StdoutLine: {'line': b'[ 87%] Built target test_dynamic_init\n'}
+[29.123118] (-) TimerEvent: {}
+[29.220429] (ov_init) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding CXX object CMakeFiles/test_dynamic_mle.dir/src/test_dynamic_mle.cpp.o\x1b[0m\n'}
+[29.227498] (-) TimerEvent: {}
+[29.328944] (-) TimerEvent: {}
+[29.437933] (-) TimerEvent: {}
+[29.538224] (-) TimerEvent: {}
+[29.646585] (-) TimerEvent: {}
+[29.749318] (-) TimerEvent: {}
+[29.856523] (-) TimerEvent: {}
+[29.964168] (-) TimerEvent: {}
+[30.071463] (-) TimerEvent: {}
+[30.175994] (-) TimerEvent: {}
+[30.277605] (-) TimerEvent: {}
+[30.394483] (-) TimerEvent: {}
+[30.501146] (-) TimerEvent: {}
+[30.602510] (-) TimerEvent: {}
+[30.707287] (-) TimerEvent: {}
+[30.810443] (-) TimerEvent: {}
+[30.913008] (-) TimerEvent: {}
+[31.014088] (-) TimerEvent: {}
+[31.119081] (-) TimerEvent: {}
+[31.219817] (-) TimerEvent: {}
+[31.344331] (-) TimerEvent: {}
+[31.448955] (-) TimerEvent: {}
+[31.564635] (-) TimerEvent: {}
+[31.682519] (-) TimerEvent: {}
+[31.783616] (-) TimerEvent: {}
+[31.915064] (-) TimerEvent: {}
+[32.015475] (-) TimerEvent: {}
+[32.120078] (-) TimerEvent: {}
+[32.221119] (-) TimerEvent: {}
+[32.322332] (-) TimerEvent: {}
+[32.426516] (-) TimerEvent: {}
+[32.527476] (-) TimerEvent: {}
+[32.628168] (-) TimerEvent: {}
+[32.732179] (-) TimerEvent: {}
+[32.834534] (-) TimerEvent: {}
+[32.935195] (-) TimerEvent: {}
+[33.042916] (-) TimerEvent: {}
+[33.144399] (-) TimerEvent: {}
+[33.245252] (-) TimerEvent: {}
+[33.375944] (-) TimerEvent: {}
+[33.477403] (-) TimerEvent: {}
+[33.582150] (-) TimerEvent: {}
+[33.689625] (-) TimerEvent: {}
+[33.799093] (-) TimerEvent: {}
+[33.900705] (-) TimerEvent: {}
+[34.004218] (-) TimerEvent: {}
+[34.105249] (-) TimerEvent: {}
+[34.205816] (-) TimerEvent: {}
+[34.319796] (-) TimerEvent: {}
+[34.421771] (-) TimerEvent: {}
+[34.532059] (-) TimerEvent: {}
+[34.632849] (-) TimerEvent: {}
+[34.735241] (-) TimerEvent: {}
+[34.836437] (-) TimerEvent: {}
+[34.937651] (-) TimerEvent: {}
+[35.040895] (-) TimerEvent: {}
+[35.143639] (-) TimerEvent: {}
+[35.267109] (-) TimerEvent: {}
+[35.379943] (-) TimerEvent: {}
+[35.481854] (-) TimerEvent: {}
+[35.588609] (-) TimerEvent: {}
+[35.691265] (-) TimerEvent: {}
+[35.793619] (-) TimerEvent: {}
+[35.922815] (-) TimerEvent: {}
+[36.024224] (-) TimerEvent: {}
+[36.124687] (-) TimerEvent: {}
+[36.226290] (-) TimerEvent: {}
+[36.331535] (-) TimerEvent: {}
+[36.433084] (-) TimerEvent: {}
+[36.537221] (-) TimerEvent: {}
+[36.640007] (-) TimerEvent: {}
+[36.741601] (-) TimerEvent: {}
+[36.846170] (-) TimerEvent: {}
+[36.952076] (-) TimerEvent: {}
+[37.055006] (-) TimerEvent: {}
+[37.160972] (-) TimerEvent: {}
+[37.262393] (-) TimerEvent: {}
+[37.363836] (-) TimerEvent: {}
+[37.464853] (-) TimerEvent: {}
+[37.566138] (-) TimerEvent: {}
+[37.668144] (-) TimerEvent: {}
+[37.772776] (-) TimerEvent: {}
+[37.890584] (-) TimerEvent: {}
+[37.993046] (-) TimerEvent: {}
+[38.100562] (-) TimerEvent: {}
+[38.201536] (-) TimerEvent: {}
+[38.312914] (-) TimerEvent: {}
+[38.414312] (-) TimerEvent: {}
+[38.514714] (-) TimerEvent: {}
+[38.631649] (-) TimerEvent: {}
+[38.732930] (-) TimerEvent: {}
+[38.835891] (-) TimerEvent: {}
+[38.936894] (-) TimerEvent: {}
+[39.049348] (-) TimerEvent: {}
+[39.150831] (-) TimerEvent: {}
+[39.255360] (-) TimerEvent: {}
+[39.368877] (-) TimerEvent: {}
+[39.473140] (-) TimerEvent: {}
+[39.576265] (-) TimerEvent: {}
+[39.681990] (-) TimerEvent: {}
+[39.796383] (-) TimerEvent: {}
+[39.898773] (-) TimerEvent: {}
+[40.039190] (-) TimerEvent: {}
+[40.165228] (-) TimerEvent: {}
+[40.286659] (-) TimerEvent: {}
+[40.400076] (-) TimerEvent: {}
+[40.504134] (-) TimerEvent: {}
+[40.625623] (-) TimerEvent: {}
+[40.733050] (-) TimerEvent: {}
+[40.834542] (-) TimerEvent: {}
+[40.947784] (-) TimerEvent: {}
+[41.057017] (-) TimerEvent: {}
+[41.157901] (-) TimerEvent: {}
+[41.258383] (-) TimerEvent: {}
+[41.362514] (-) TimerEvent: {}
+[41.466096] (-) TimerEvent: {}
+[41.576574] (-) TimerEvent: {}
+[41.691161] (-) TimerEvent: {}
+[41.802106] (-) TimerEvent: {}
+[41.910003] (-) TimerEvent: {}
+[42.019739] (-) TimerEvent: {}
+[42.123721] (-) TimerEvent: {}
+[42.227876] (-) TimerEvent: {}
+[42.336224] (-) TimerEvent: {}
+[42.444317] (-) TimerEvent: {}
+[42.545676] (-) TimerEvent: {}
+[42.647849] (-) TimerEvent: {}
+[42.758024] (-) TimerEvent: {}
+[42.858990] (-) TimerEvent: {}
+[42.965697] (-) TimerEvent: {}
+[43.073436] (-) TimerEvent: {}
+[43.174503] (-) TimerEvent: {}
+[43.275872] (-) TimerEvent: {}
+[43.388883] (-) TimerEvent: {}
+[43.490646] (-) TimerEvent: {}
+[43.600639] (-) TimerEvent: {}
+[43.701884] (-) TimerEvent: {}
+[43.807926] (-) TimerEvent: {}
+[43.908745] (-) TimerEvent: {}
+[44.009880] (-) TimerEvent: {}
+[44.111033] (-) TimerEvent: {}
+[44.216513] (-) TimerEvent: {}
+[44.318028] (-) TimerEvent: {}
+[44.421778] (-) TimerEvent: {}
+[44.522462] (-) TimerEvent: {}
+[44.627197] (-) TimerEvent: {}
+[44.730011] (-) TimerEvent: {}
+[44.830486] (-) TimerEvent: {}
+[44.931504] (-) TimerEvent: {}
+[45.032989] (-) TimerEvent: {}
+[45.134028] (-) TimerEvent: {}
+[45.234469] (-) TimerEvent: {}
+[45.336488] (-) TimerEvent: {}
+[45.440067] (-) TimerEvent: {}
+[45.540828] (-) TimerEvent: {}
+[45.641717] (-) TimerEvent: {}
+[45.852549] (-) TimerEvent: {}
+[45.954852] (-) TimerEvent: {}
+[46.887295] (-) TimerEvent: {}
+[46.990621] (-) TimerEvent: {}
+[47.104916] (-) TimerEvent: {}
+[47.845087] (-) TimerEvent: {}
+[47.949702] (-) TimerEvent: {}
+[48.070348] (-) TimerEvent: {}
+[48.190653] (-) TimerEvent: {}
+[48.296233] (-) TimerEvent: {}
+[48.396820] (-) TimerEvent: {}
+[48.498115] (-) TimerEvent: {}
+[48.601964] (-) TimerEvent: {}
+[48.702539] (-) TimerEvent: {}
+[48.808325] (-) TimerEvent: {}
+[48.913956] (-) TimerEvent: {}
+[49.014270] (-) TimerEvent: {}
+[49.121279] (-) TimerEvent: {}
+[49.222384] (-) TimerEvent: {}
+[49.324723] (-) TimerEvent: {}
+[49.425058] (-) TimerEvent: {}
+[49.561281] (-) TimerEvent: {}
+[49.661761] (-) TimerEvent: {}
+[49.763368] (-) TimerEvent: {}
+[49.874265] (-) TimerEvent: {}
+[49.984467] (-) TimerEvent: {}
+[50.087178] (-) TimerEvent: {}
+[50.188515] (-) TimerEvent: {}
+[50.292473] (-) TimerEvent: {}
+[50.393683] (-) TimerEvent: {}
+[50.504547] (-) TimerEvent: {}
+[50.605944] (-) TimerEvent: {}
+[50.707098] (-) TimerEvent: {}
+[50.819837] (-) TimerEvent: {}
+[50.930329] (-) TimerEvent: {}
+[51.030662] (-) TimerEvent: {}
+[51.149846] (-) TimerEvent: {}
+[51.254469] (-) TimerEvent: {}
+[51.356697] (-) TimerEvent: {}
+[51.457697] (-) TimerEvent: {}
+[51.558902] (-) TimerEvent: {}
+[51.662674] (-) TimerEvent: {}
+[51.764988] (-) TimerEvent: {}
+[51.865682] (-) TimerEvent: {}
+[51.977759] (-) TimerEvent: {}
+[52.079774] (-) TimerEvent: {}
+[52.180813] (-) TimerEvent: {}
+[52.291330] (-) TimerEvent: {}
+[52.398717] (-) TimerEvent: {}
+[52.500110] (-) TimerEvent: {}
+[52.607137] (-) TimerEvent: {}
+[52.708317] (-) TimerEvent: {}
+[52.809543] (-) TimerEvent: {}
+[52.910386] (-) TimerEvent: {}
+[53.012157] (-) TimerEvent: {}
+[53.116121] (-) TimerEvent: {}
+[53.220219] (-) TimerEvent: {}
+[53.320477] (-) TimerEvent: {}
+[53.421188] (-) TimerEvent: {}
+[53.531812] (-) TimerEvent: {}
+[53.632544] (-) TimerEvent: {}
+[53.737112] (-) TimerEvent: {}
+[53.844645] (-) TimerEvent: {}
+[53.947469] (-) TimerEvent: {}
+[54.048532] (-) TimerEvent: {}
+[54.152473] (-) TimerEvent: {}
+[54.256461] (-) TimerEvent: {}
+[54.363831] (-) TimerEvent: {}
+[54.469017] (-) TimerEvent: {}
+[54.571537] (-) TimerEvent: {}
+[54.674461] (-) TimerEvent: {}
+[54.775993] (-) TimerEvent: {}
+[54.877614] (-) TimerEvent: {}
+[54.978774] (-) TimerEvent: {}
+[55.093236] (-) TimerEvent: {}
+[55.193831] (-) TimerEvent: {}
+[55.294346] (-) TimerEvent: {}
+[55.395840] (-) TimerEvent: {}
+[55.497776] (-) TimerEvent: {}
+[55.598428] (-) TimerEvent: {}
+[55.700675] (-) TimerEvent: {}
+[55.801103] (-) TimerEvent: {}
+[55.903688] (-) TimerEvent: {}
+[56.008841] (-) TimerEvent: {}
+[56.109747] (-) TimerEvent: {}
+[56.210371] (-) TimerEvent: {}
+[56.321281] (-) TimerEvent: {}
+[56.422037] (-) TimerEvent: {}
+[56.423051] (<colcon_parallel_executor.executor.parallel.ParallelExecutorExtension object at 0x7f028b4fdbe0>) ParallelStatus: {'processing': ('ov_init',)}
+[56.525771] (-) TimerEvent: {}
+[56.626501] (-) TimerEvent: {}
+[56.729723] (-) TimerEvent: {}
+[56.830249] (-) TimerEvent: {}
+[56.930536] (-) TimerEvent: {}
+[57.033627] (-) TimerEvent: {}
+[57.136979] (-) TimerEvent: {}
+[57.241517] (-) TimerEvent: {}
+[57.345864] (-) TimerEvent: {}
+[57.469119] (-) TimerEvent: {}
+[57.569540] (-) TimerEvent: {}
+[57.670298] (-) TimerEvent: {}
+[57.784792] (-) TimerEvent: {}
+[57.887920] (-) TimerEvent: {}
+[57.989384] (-) TimerEvent: {}
+[58.091890] (-) TimerEvent: {}
+[58.192892] (-) TimerEvent: {}
+[58.293876] (-) TimerEvent: {}
+[58.320589] (ov_init) StdoutLine: {'line': b'[100%] \x1b[1m\x1b[32mLinking CXX executable test_dynamic_mle\x1b[0m\n'}
+[58.394180] (-) TimerEvent: {}
+[58.500164] (-) TimerEvent: {}
+[58.615234] (-) TimerEvent: {}
+[58.716526] (-) TimerEvent: {}
+[58.818437] (-) TimerEvent: {}
+[58.924113] (-) TimerEvent: {}
+[59.025562] (-) TimerEvent: {}
+[59.127624] (-) TimerEvent: {}
+[59.179489] (ov_init) StdoutLine: {'line': b'[100%] Built target test_dynamic_mle\n'}
+[59.227775] (-) TimerEvent: {}
+[59.235667] (ov_init) CommandEnded: {'returncode': 0}
+[59.236524] (ov_init) JobProgress: {'identifier': 'ov_init', 'progress': 'install'}
+[59.236558] (ov_init) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '--install', '/home/ankit/Downloads/open_vins_ros2_node/build/ov_init'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_init', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib', 'ANTIGRAVITY_CLI_ALIAS': 'agy', 'HOME': '/home/ankit', 'CHROME_DESKTOP': 'antigravity.desktop', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/ankit/Downloads/open_vins_ros2_node/open_vins', 'TERM_PROGRAM_VERSION': '1.107.0', 'DESKTOP_SESSION': 'gnome', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/antigravity.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/antigravity/antigravity', 'MANAGERPID': '1636', 'SYSTEMD_EXEC_PID': '1816', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2804', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', 'JOURNAL_STREAM': '9:11930', '_': '/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/.dotnet:/home/ankit/.local/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/1771,unix/debian:/tmp/.ICE-unix/1771', 'GDM_LANG': 'en_US.UTF-8', 'INVOCATION_ID': '5659e2b64eb2472db0a4a4277c229b33', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WWINQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-f2510fc3b0.sock', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'GJS_DEBUG_OUTPUT': 'stderr', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_init', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[59.254655] (ov_init) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[59.255320] (ov_init) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[59.258442] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/ov_init/test_simulation\n'}
+[59.260584] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/ov_init/test_dynamic_mle\n'}
+[59.260895] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/ov_init/test_dynamic_init\n'}
+[59.261951] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/launch//display.rviz\n'}
+[59.262037] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/launch//dynamic.launch\n'}
+[59.267563] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/launch//mle.launch\n'}
+[59.268036] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ament_index/resource_index/package_run_dependencies/ov_init\n'}
+[59.268153] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ament_index/resource_index/parent_prefix_path/ov_init\n'}
+[59.268331] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/ament_prefix_path.sh\n'}
+[59.271895] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/ament_prefix_path.dsv\n'}
+[59.272362] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/path.sh\n'}
+[59.272982] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/environment/path.dsv\n'}
+[59.283042] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.bash\n'}
+[59.283359] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.sh\n'}
+[59.291178] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.zsh\n'}
+[59.291467] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/local_setup.dsv\n'}
+[59.291820] (ov_init) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/package.dsv\n'}
+[59.312319] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ament_index/resource_index/packages/ov_init\n'}
+[59.312674] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[59.312761] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[59.312827] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ov_initConfig.cmake\n'}
+[59.313592] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake/ov_initConfig-version.cmake\n'}
+[59.314185] (ov_init) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/package.xml\n'}
+[59.315264] (ov_init) StdoutLine: {'line': b'-- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/libov_init_lib.so\n'}
+[59.326614] (ov_init) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib/libov_init_lib.so" to ""\n'}
+[59.336842] (-) TimerEvent: {}
+[59.336878] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include\n'}
+[59.336971] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/dynamic\n'}
+[59.337091] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/dynamic/DynamicInitializer.h\n'}
+[59.337198] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/sim\n'}
+[59.337298] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/sim/SimulatorInit.h\n'}
+[59.337403] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/utils\n'}
+[59.337636] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/utils/helper.h\n'}
+[59.337705] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/static\n'}
+[59.337778] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/static/StaticInitializer.h\n'}
+[59.337877] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres\n'}
+[59.337955] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/Factor_GenericPrior.h\n'}
+[59.338048] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/Factor_ImuCPIv1.h\n'}
+[59.342465] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/Factor_ImageReprojCalib.h\n'}
+[59.342997] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/ceres/State_JPLQuatLocal.h\n'}
+[59.343077] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/init\n'}
+[59.343140] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/init/InertialInitializerOptions.h\n'}
+[59.343254] (ov_init) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_init/include/init/InertialInitializer.h\n'}
+[59.344417] (ov_init) CommandEnded: {'returncode': 0}
+[59.416752] (ov_init) JobEnded: {'identifier': 'ov_init', 'rc': 0}
+[59.417694] (ov_msckf) JobStarted: {'identifier': 'ov_msckf'}
+[59.432445] (ov_msckf) JobProgress: {'identifier': 'ov_msckf', 'progress': 'cmake'}
+[59.434612] (ov_msckf) JobProgress: {'identifier': 'ov_msckf', 'progress': 'build'}
+[59.435565] (ov_msckf) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '--build', '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf', '--', '-j8', '-l8'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib', 'ANTIGRAVITY_CLI_ALIAS': 'agy', 'HOME': '/home/ankit', 'CHROME_DESKTOP': 'antigravity.desktop', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/ankit/Downloads/open_vins_ros2_node/open_vins', 'TERM_PROGRAM_VERSION': '1.107.0', 'DESKTOP_SESSION': 'gnome', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/antigravity.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/antigravity/antigravity', 'MANAGERPID': '1636', 'SYSTEMD_EXEC_PID': '1816', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2804', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', 'JOURNAL_STREAM': '9:11930', '_': '/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/.dotnet:/home/ankit/.local/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/1771,unix/debian:/tmp/.ICE-unix/1771', 'GDM_LANG': 'en_US.UTF-8', 'INVOCATION_ID': '5659e2b64eb2472db0a4a4277c229b33', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WWINQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-f2510fc3b0.sock', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'GJS_DEBUG_OUTPUT': 'stderr', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[59.437125] (-) TimerEvent: {}
+[59.544181] (-) TimerEvent: {}
+[59.650948] (-) TimerEvent: {}
+[59.756343] (-) TimerEvent: {}
+[59.858881] (-) TimerEvent: {}
+[59.960821] (-) TimerEvent: {}
+[59.980101] (ov_msckf) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/core/VioManagerHelper.cpp.o\x1b[0m\n'}
+[60.087448] (-) TimerEvent: {}
+[60.187721] (-) TimerEvent: {}
+[60.293997] (-) TimerEvent: {}
+[60.407990] (-) TimerEvent: {}
+[60.508802] (-) TimerEvent: {}
+[60.613865] (-) TimerEvent: {}
+[60.715253] (-) TimerEvent: {}
+[60.816359] (-) TimerEvent: {}
+[60.921920] (-) TimerEvent: {}
+[61.023885] (-) TimerEvent: {}
+[61.126933] (-) TimerEvent: {}
+[61.237614] (-) TimerEvent: {}
+[61.343918] (-) TimerEvent: {}
+[61.468995] (-) TimerEvent: {}
+[61.569305] (-) TimerEvent: {}
+[61.680209] (-) TimerEvent: {}
+[61.782269] (-) TimerEvent: {}
+[61.888307] (-) TimerEvent: {}
+[61.989461] (-) TimerEvent: {}
+[62.094638] (-) TimerEvent: {}
+[62.195351] (-) TimerEvent: {}
+[62.295864] (-) TimerEvent: {}
+[62.396355] (-) TimerEvent: {}
+[62.498610] (-) TimerEvent: {}
+[62.600078] (-) TimerEvent: {}
+[62.700564] (-) TimerEvent: {}
+[62.800853] (-) TimerEvent: {}
+[62.904186] (-) TimerEvent: {}
+[63.008377] (-) TimerEvent: {}
+[63.108991] (-) TimerEvent: {}
+[63.209487] (-) TimerEvent: {}
+[63.313137] (-) TimerEvent: {}
+[63.413694] (-) TimerEvent: {}
+[63.514571] (-) TimerEvent: {}
+[63.617421] (-) TimerEvent: {}
+[63.719896] (-) TimerEvent: {}
+[63.820673] (-) TimerEvent: {}
+[63.922437] (-) TimerEvent: {}
+[64.026560] (-) TimerEvent: {}
+[64.131119] (-) TimerEvent: {}
+[64.234292] (-) TimerEvent: {}
+[64.336845] (-) TimerEvent: {}
+[64.438801] (-) TimerEvent: {}
+[64.546609] (-) TimerEvent: {}
+[64.648876] (-) TimerEvent: {}
+[64.848003] (-) TimerEvent: {}
+[64.948831] (-) TimerEvent: {}
+[65.860661] (-) TimerEvent: {}
+[65.974029] (-) TimerEvent: {}
+[66.075943] (-) TimerEvent: {}
+[66.176421] (-) TimerEvent: {}
+[66.276786] (-) TimerEvent: {}
+[66.380102] (-) TimerEvent: {}
+[66.483253] (-) TimerEvent: {}
+[66.583819] (-) TimerEvent: {}
+[66.691171] (-) TimerEvent: {}
+[66.792825] (-) TimerEvent: {}
+[66.893446] (-) TimerEvent: {}
+[67.016571] (-) TimerEvent: {}
+[67.119210] (-) TimerEvent: {}
+[67.229375] (-) TimerEvent: {}
+[67.329908] (-) TimerEvent: {}
+[67.432028] (-) TimerEvent: {}
+[67.545313] (-) TimerEvent: {}
+[67.646991] (-) TimerEvent: {}
+[67.748573] (-) TimerEvent: {}
+[67.862158] (-) TimerEvent: {}
+[67.966001] (-) TimerEvent: {}
+[68.067066] (-) TimerEvent: {}
+[68.168739] (-) TimerEvent: {}
+[68.275150] (-) TimerEvent: {}
+[68.383981] (-) TimerEvent: {}
+[68.508460] (-) TimerEvent: {}
+[68.609646] (-) TimerEvent: {}
+[68.715229] (-) TimerEvent: {}
+[68.815921] (-) TimerEvent: {}
+[68.938778] (-) TimerEvent: {}
+[69.043427] (-) TimerEvent: {}
+[69.144254] (-) TimerEvent: {}
+[69.246011] (-) TimerEvent: {}
+[69.348927] (-) TimerEvent: {}
+[69.452891] (-) TimerEvent: {}
+[69.553500] (-) TimerEvent: {}
+[69.653852] (-) TimerEvent: {}
+[69.755022] (-) TimerEvent: {}
+[69.857821] (-) TimerEvent: {}
+[69.958175] (-) TimerEvent: {}
+[70.058750] (-) TimerEvent: {}
+[70.173089] (-) TimerEvent: {}
+[70.844366] (-) TimerEvent: {}
+[70.946144] (-) TimerEvent: {}
+[71.047087] (-) TimerEvent: {}
+[71.159685] (-) TimerEvent: {}
+[71.260652] (-) TimerEvent: {}
+[71.364837] (-) TimerEvent: {}
+[71.469016] (-) TimerEvent: {}
+[71.569344] (-) TimerEvent: {}
+[71.670086] (-) TimerEvent: {}
+[71.770904] (-) TimerEvent: {}
+[71.877438] (-) TimerEvent: {}
+[71.980276] (-) TimerEvent: {}
+[72.082678] (-) TimerEvent: {}
+[72.187082] (-) TimerEvent: {}
+[72.297561] (-) TimerEvent: {}
+[72.398105] (-) TimerEvent: {}
+[72.500294] (-) TimerEvent: {}
+[72.609158] (-) TimerEvent: {}
+[72.714164] (-) TimerEvent: {}
+[72.814482] (-) TimerEvent: {}
+[72.915601] (-) TimerEvent: {}
+[73.017585] (-) TimerEvent: {}
+[73.123480] (-) TimerEvent: {}
+[73.223845] (-) TimerEvent: {}
+[73.328264] (-) TimerEvent: {}
+[73.433444] (-) TimerEvent: {}
+[73.538630] (-) TimerEvent: {}
+[73.641675] (-) TimerEvent: {}
+[73.752037] (-) TimerEvent: {}
+[73.853204] (-) TimerEvent: {}
+[73.988779] (-) TimerEvent: {}
+[74.091758] (-) TimerEvent: {}
+[74.192300] (-) TimerEvent: {}
+[74.323873] (-) TimerEvent: {}
+[74.425304] (-) TimerEvent: {}
+[74.526271] (-) TimerEvent: {}
+[74.628066] (-) TimerEvent: {}
+[74.733502] (-) TimerEvent: {}
+[74.858386] (-) TimerEvent: {}
+[74.961285] (-) TimerEvent: {}
+[75.074268] (-) TimerEvent: {}
+[75.175056] (-) TimerEvent: {}
+[75.286813] (-) TimerEvent: {}
+[75.388114] (-) TimerEvent: {}
+[75.498801] (-) TimerEvent: {}
+[75.624491] (-) TimerEvent: {}
+[75.729983] (-) TimerEvent: {}
+[75.837843] (-) TimerEvent: {}
+[75.943539] (-) TimerEvent: {}
+[76.044865] (-) TimerEvent: {}
+[76.146277] (-) TimerEvent: {}
+[76.251943] (-) TimerEvent: {}
+[76.366880] (-) TimerEvent: {}
+[76.467187] (-) TimerEvent: {}
+[76.568347] (-) TimerEvent: {}
+[76.669376] (-) TimerEvent: {}
+[76.771635] (-) TimerEvent: {}
+[76.875443] (-) TimerEvent: {}
+[76.982316] (-) TimerEvent: {}
+[77.083505] (-) TimerEvent: {}
+[77.190442] (-) TimerEvent: {}
+[77.292780] (-) TimerEvent: {}
+[77.399614] (-) TimerEvent: {}
+[77.507863] (-) TimerEvent: {}
+[77.627787] (-) TimerEvent: {}
+[77.729422] (-) TimerEvent: {}
+[77.831657] (-) TimerEvent: {}
+[77.934918] (-) TimerEvent: {}
+[78.055508] (-) TimerEvent: {}
+[78.156232] (-) TimerEvent: {}
+[78.256729] (-) TimerEvent: {}
+[78.358234] (-) TimerEvent: {}
+[78.461659] (-) TimerEvent: {}
+[78.579901] (-) TimerEvent: {}
+[78.681042] (-) TimerEvent: {}
+[78.785002] (-) TimerEvent: {}
+[78.886388] (-) TimerEvent: {}
+[78.991535] (-) TimerEvent: {}
+[79.099478] (-) TimerEvent: {}
+[79.199902] (-) TimerEvent: {}
+[79.304246] (-) TimerEvent: {}
+[79.411676] (-) TimerEvent: {}
+[79.512844] (-) TimerEvent: {}
+[79.614363] (-) TimerEvent: {}
+[79.714804] (-) TimerEvent: {}
+[79.819859] (-) TimerEvent: {}
+[79.921691] (-) TimerEvent: {}
+[80.022047] (-) TimerEvent: {}
+[80.122985] (-) TimerEvent: {}
+[80.240744] (-) TimerEvent: {}
+[80.342261] (-) TimerEvent: {}
+[80.447620] (-) TimerEvent: {}
+[80.548741] (-) TimerEvent: {}
+[80.659018] (-) TimerEvent: {}
+[80.760727] (-) TimerEvent: {}
+[80.864592] (-) TimerEvent: {}
+[80.965036] (-) TimerEvent: {}
+[81.065743] (-) TimerEvent: {}
+[81.167026] (-) TimerEvent: {}
+[81.268718] (-) TimerEvent: {}
+[81.371203] (-) TimerEvent: {}
+[81.472001] (-) TimerEvent: {}
+[81.573009] (-) TimerEvent: {}
+[81.679208] (-) TimerEvent: {}
+[81.781361] (-) TimerEvent: {}
+[81.882148] (-) TimerEvent: {}
+[81.990210] (-) TimerEvent: {}
+[82.094288] (-) TimerEvent: {}
+[82.199414] (-) TimerEvent: {}
+[82.303838] (-) TimerEvent: {}
+[82.408857] (-) TimerEvent: {}
+[82.509165] (-) TimerEvent: {}
+[82.611649] (-) TimerEvent: {}
+[82.712910] (-) TimerEvent: {}
+[82.814607] (-) TimerEvent: {}
+[82.918546] (-) TimerEvent: {}
+[83.018961] (-) TimerEvent: {}
+[83.121852] (-) TimerEvent: {}
+[83.222514] (-) TimerEvent: {}
+[83.326531] (-) TimerEvent: {}
+[83.427440] (-) TimerEvent: {}
+[83.533040] (-) TimerEvent: {}
+[83.633877] (-) TimerEvent: {}
+[83.735547] (-) TimerEvent: {}
+[83.838411] (-) TimerEvent: {}
+[83.959463] (-) TimerEvent: {}
+[84.059861] (-) TimerEvent: {}
+[84.160395] (-) TimerEvent: {}
+[84.260854] (-) TimerEvent: {}
+[84.361418] (-) TimerEvent: {}
+[84.461979] (-) TimerEvent: {}
+[84.563805] (-) TimerEvent: {}
+[84.666077] (-) TimerEvent: {}
+[84.766648] (-) TimerEvent: {}
+[84.884293] (-) TimerEvent: {}
+[84.990500] (-) TimerEvent: {}
+[85.092906] (-) TimerEvent: {}
+[85.193278] (-) TimerEvent: {}
+[85.295130] (-) TimerEvent: {}
+[85.396020] (-) TimerEvent: {}
+[85.497248] (-) TimerEvent: {}
+[85.603039] (-) TimerEvent: {}
+[85.704839] (-) TimerEvent: {}
+[85.816082] (-) TimerEvent: {}
+[85.919488] (-) TimerEvent: {}
+[86.021236] (-) TimerEvent: {}
+[86.122524] (-) TimerEvent: {}
+[86.223334] (-) TimerEvent: {}
+[86.323989] (-) TimerEvent: {}
+[86.425789] (-) TimerEvent: {}
+[86.526388] (-) TimerEvent: {}
+[86.628239] (-) TimerEvent: {}
+[86.729670] (-) TimerEvent: {}
+[86.833878] (-) TimerEvent: {}
+[86.936509] (-) TimerEvent: {}
+[87.038702] (-) TimerEvent: {}
+[87.140714] (-) TimerEvent: {}
+[87.244525] (-) TimerEvent: {}
+[87.345760] (-) TimerEvent: {}
+[87.452785] (-) TimerEvent: {}
+[87.553117] (-) TimerEvent: {}
+[87.653818] (-) TimerEvent: {}
+[87.757736] (-) TimerEvent: {}
+[87.859736] (-) TimerEvent: {}
+[87.960372] (-) TimerEvent: {}
+[88.061990] (-) TimerEvent: {}
+[88.163056] (-) TimerEvent: {}
+[88.266424] (-) TimerEvent: {}
+[88.367554] (-) TimerEvent: {}
+[88.478619] (-) TimerEvent: {}
+[88.579233] (-) TimerEvent: {}
+[88.680131] (-) TimerEvent: {}
+[88.780575] (-) TimerEvent: {}
+[88.882342] (-) TimerEvent: {}
+[88.893368] (ov_msckf) StdoutLine: {'line': b'[  9%] \x1b[1m\x1b[32mLinking CXX shared library libov_msckf_lib.so\x1b[0m\n'}
+[88.989426] (-) TimerEvent: {}
+[89.093047] (-) TimerEvent: {}
+[89.194392] (-) TimerEvent: {}
+[89.306839] (-) TimerEvent: {}
+[89.409064] (-) TimerEvent: {}
+[89.439953] (<colcon_parallel_executor.executor.parallel.ParallelExecutorExtension object at 0x7f028b4fdbe0>) ParallelStatus: {'processing': ('ov_msckf',)}
+[89.514283] (-) TimerEvent: {}
+[89.615756] (-) TimerEvent: {}
+[89.717101] (-) TimerEvent: {}
+[89.744280] (ov_msckf) StdoutLine: {'line': b'[ 63%] Built target ov_msckf_lib\n'}
+[89.838807] (ov_msckf) StdoutLine: {'line': b'[ 68%] \x1b[1m\x1b[32mLinking CXX executable run_subscribe_msckf\x1b[0m\n'}
+[89.839063] (-) TimerEvent: {}
+[89.944569] (-) TimerEvent: {}
+[90.045476] (-) TimerEvent: {}
+[90.148145] (-) TimerEvent: {}
+[90.250081] (-) TimerEvent: {}
+[90.353562] (-) TimerEvent: {}
+[90.463410] (-) TimerEvent: {}
+[90.566495] (-) TimerEvent: {}
+[90.658400] (ov_msckf) StdoutLine: {'line': b'[ 72%] Built target run_subscribe_msckf\n'}
+[90.669766] (-) TimerEvent: {}
+[90.750406] (ov_msckf) StdoutLine: {'line': b'[ 77%] \x1b[1m\x1b[32mLinking CXX executable test_sim_repeat\x1b[0m\n'}
+[90.775619] (ov_msckf) StdoutLine: {'line': b'[ 81%] \x1b[1m\x1b[32mLinking CXX executable test_sim_meas\x1b[0m\n'}
+[90.775956] (-) TimerEvent: {}
+[90.882371] (-) TimerEvent: {}
+[90.982706] (-) TimerEvent: {}
+[91.100803] (-) TimerEvent: {}
+[91.201760] (-) TimerEvent: {}
+[91.312710] (-) TimerEvent: {}
+[91.433254] (-) TimerEvent: {}
+[91.534522] (-) TimerEvent: {}
+[91.539944] (ov_msckf) StdoutLine: {'line': b'[ 86%] Built target test_sim_meas\n'}
+[91.632320] (ov_msckf) StdoutLine: {'line': b'[ 90%] Built target test_sim_repeat\n'}
+[91.635912] (-) TimerEvent: {}
+[91.736601] (-) TimerEvent: {}
+[91.759824] (ov_msckf) StdoutLine: {'line': b'[ 95%] \x1b[1m\x1b[32mLinking CXX executable run_simulation\x1b[0m\n'}
+[91.836817] (-) TimerEvent: {}
+[91.937819] (-) TimerEvent: {}
+[92.040810] (-) TimerEvent: {}
+[92.141461] (-) TimerEvent: {}
+[92.248553] (-) TimerEvent: {}
+[92.349403] (-) TimerEvent: {}
+[92.450094] (-) TimerEvent: {}
+[92.526976] (ov_msckf) StdoutLine: {'line': b'[100%] Built target run_simulation\n'}
+[92.544237] (ov_msckf) CommandEnded: {'returncode': 0}
+[92.557359] (-) TimerEvent: {}
+[92.558196] (ov_msckf) JobProgress: {'identifier': 'ov_msckf', 'progress': 'install'}
+[92.558847] (ov_msckf) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '--install', '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib', 'ANTIGRAVITY_CLI_ALIAS': 'agy', 'HOME': '/home/ankit', 'CHROME_DESKTOP': 'antigravity.desktop', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/ankit/Downloads/open_vins_ros2_node/open_vins', 'TERM_PROGRAM_VERSION': '1.107.0', 'DESKTOP_SESSION': 'gnome', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/antigravity.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/antigravity/antigravity', 'MANAGERPID': '1636', 'SYSTEMD_EXEC_PID': '1816', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2804', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', 'JOURNAL_STREAM': '9:11930', '_': '/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/.dotnet:/home/ankit/.local/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/1771,unix/debian:/tmp/.ICE-unix/1771', 'GDM_LANG': 'en_US.UTF-8', 'INVOCATION_ID': '5659e2b64eb2472db0a4a4277c229b33', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WWINQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-f2510fc3b0.sock', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'GJS_DEBUG_OUTPUT': 'stderr', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[92.579978] (ov_msckf) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[92.582104] (ov_msckf) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[92.582557] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/ov_msckf/run_subscribe_msckf\n'}
+[92.582930] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/ov_msckf/run_simulation\n'}
+[92.583289] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/ov_msckf/test_sim_meas\n'}
+[92.583710] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/ov_msckf/test_sim_repeat\n'}
+[92.595090] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//display.rviz\n'}
+[92.597342] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//display_driving.rviz\n'}
+[92.599993] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//display_ros2.rviz\n'}
+[92.600075] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//monado_openvins.launch.py\n'}
+[92.600142] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//serial.launch\n'}
+[92.600204] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//simulation.launch\n'}
+[92.600267] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//subscribe.launch\n'}
+[92.600327] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/launch//subscribe.launch.py\n'}
+[92.600421] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//euroc_mav/estimator_config.yaml\n'}
+[92.600499] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//euroc_mav/kalibr_imu_chain.yaml\n'}
+[92.600562] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//euroc_mav/kalibr_imucam_chain.yaml\n'}
+[92.600621] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist/estimator_config.yaml\n'}
+[92.600679] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist/kalibr_imu_chain.yaml\n'}
+[92.600736] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist/kalibr_imucam_chain.yaml\n'}
+[92.600792] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist_vio/estimator_config.yaml\n'}
+[92.600848] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist_vio/kalibr_imu_chain.yaml\n'}
+[92.600905] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//kaist_vio/kalibr_imucam_chain.yaml\n'}
+[92.600962] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpi_monado/estimator_config.yaml\n'}
+[92.601018] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpi_monado/kalibr_imu_chain.yaml\n'}
+[92.601075] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpi_monado/kalibr_imucam_chain.yaml\n'}
+[92.601131] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_aruco/estimator_config.yaml\n'}
+[92.601185] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_aruco/kalibr_imu_chain.yaml\n'}
+[92.601239] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_aruco/kalibr_imucam_chain.yaml\n'}
+[92.601818] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/estimator_config.yaml\n'}
+[92.601974] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/kalibr_imu_chain.yaml\n'}
+[92.602440] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/kalibr_imucam_chain.yaml\n'}
+[92.602574] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/mask_ironsides0.png\n'}
+[92.602873] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/mask_ironsides0.xcf\n'}
+[92.602973] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/mask_ironsides1.png\n'}
+[92.603038] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_ironsides/mask_ironsides1.xcf\n'}
+[92.604654] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_plane/estimator_config.yaml\n'}
+[92.604725] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_plane/kalibr_imu_chain.yaml\n'}
+[92.604792] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_plane/kalibr_imucam_chain.yaml\n'}
+[92.604936] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_sim/estimator_config.yaml\n'}
+[92.605103] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_sim/kalibr_imu_chain.yaml\n'}
+[92.605172] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rpng_sim/kalibr_imucam_chain.yaml\n'}
+[92.605229] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_d455/estimator_config.yaml\n'}
+[92.605729] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_d455/kalibr_imu_chain.yaml\n'}
+[92.605838] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_d455/kalibr_imucam_chain.yaml\n'}
+[92.605910] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_d455/launch_d455.example\n'}
+[92.605972] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/estimator_config.yaml\n'}
+[92.606042] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/kalibr_imu_chain.yaml\n'}
+[92.606110] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/kalibr_imucam_chain.yaml\n'}
+[92.606167] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/launch_t265.example\n'}
+[92.606222] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/mask_t265_cam0.png\n'}
+[92.606684] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/mask_t265_cam0.xcf\n'}
+[92.606928] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/mask_t265_cam1.png\n'}
+[92.607163] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//rs_t265/mask_t265_cam1.xcf\n'}
+[92.607249] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tugbot/estimator_config.yaml\n'}
+[92.607311] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tugbot/kalibr_imu_chain.yaml\n'}
+[92.607741] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tugbot/kalibr_imucam_chain.yaml\n'}
+[92.607938] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/estimator_config.yaml\n'}
+[92.608133] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/kalibr_imu_chain.yaml\n'}
+[92.608238] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/kalibr_imucam_chain.yaml\n'}
+[92.608435] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/mask_tumvi0.png\n'}
+[92.609058] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/mask_tumvi0.xcf\n'}
+[92.609128] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/mask_tumvi1.png\n'}
+[92.609188] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//tum_vi/mask_tumvi1.xcf\n'}
+[92.609246] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor/estimator_config.yaml\n'}
+[92.609358] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor/kalibr_imu_chain.yaml\n'}
+[92.609421] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor/kalibr_imucam_chain.yaml\n'}
+[92.609480] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor_45/estimator_config.yaml\n'}
+[92.609535] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor_45/kalibr_imu_chain.yaml\n'}
+[92.609589] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_indoor_45/kalibr_imucam_chain.yaml\n'}
+[92.609643] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/estimator_config.yaml\n'}
+[92.612441] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/kalibr_imu_chain.yaml\n'}
+[92.612713] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/kalibr_imucam_chain.yaml\n'}
+[92.612812] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/mask_uzhfpv_outdoor_mask0.png\n'}
+[92.612895] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/mask_uzhfpv_outdoor_mask0.xcf\n'}
+[92.612975] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/mask_uzhfpv_outdoor_mask1.png\n'}
+[92.613053] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor/mask_uzhfpv_outdoor_mask1.xcf\n'}
+[92.613130] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor_45/estimator_config.yaml\n'}
+[92.613212] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor_45/kalibr_imu_chain.yaml\n'}
+[92.613288] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/config//uzhfpv_outdoor_45/kalibr_imucam_chain.yaml\n'}
+[92.613426] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ament_index/resource_index/package_run_dependencies/ov_msckf\n'}
+[92.613517] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ament_index/resource_index/parent_prefix_path/ov_msckf\n'}
+[92.613612] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/environment/ament_prefix_path.sh\n'}
+[92.613691] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/environment/ament_prefix_path.dsv\n'}
+[92.613768] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/environment/path.sh\n'}
+[92.613857] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/environment/path.dsv\n'}
+[92.613951] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/local_setup.bash\n'}
+[92.614044] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/local_setup.sh\n'}
+[92.614142] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/local_setup.zsh\n'}
+[92.614265] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/local_setup.dsv\n'}
+[92.614372] (ov_msckf) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.dsv\n'}
+[92.625606] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ament_index/resource_index/packages/ov_msckf\n'}
+[92.626157] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[92.626549] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[92.626786] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/cmake/ov_msckfConfig.cmake\n'}
+[92.626880] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/cmake/ov_msckfConfig-version.cmake\n'}
+[92.626979] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/share/ov_msckf/package.xml\n'}
+[92.627312] (ov_msckf) StdoutLine: {'line': b'-- Installing: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/libov_msckf_lib.so\n'}
+[92.642947] (ov_msckf) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/lib/libov_msckf_lib.so" to ""\n'}
+[92.643548] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include\n'}
+[92.643774] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update\n'}
+[92.643883] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update/UpdaterMSCKF.h\n'}
+[92.643974] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update/UpdaterZeroVelocity.h\n'}
+[92.644086] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update/UpdaterOptions.h\n'}
+[92.644167] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update/UpdaterHelper.h\n'}
+[92.644243] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/update/UpdaterSLAM.h\n'}
+[92.644318] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/sim\n'}
+[92.644392] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/sim/Simulator.h\n'}
+[92.644466] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/utils\n'}
+[92.644544] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/utils/NoiseManager.h\n'}
+[92.644617] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/state\n'}
+[92.644689] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/state/StateHelper.h\n'}
+[92.644761] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/state/State.h\n'}
+[92.644832] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/state/StateOptions.h\n'}
+[92.644902] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/state/Propagator.h\n'}
+[92.645011] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/core\n'}
+[92.645141] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/core/VioManagerOptions.h\n'}
+[92.645213] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/core/VioManager.h\n'}
+[92.645275] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/ros\n'}
+[92.645336] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/ros/ROSVisualizerHelper.h\n'}
+[92.645393] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/ros/ROS2Visualizer.h\n'}
+[92.645451] (ov_msckf) StdoutLine: {'line': b'-- Up-to-date: /home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf/include/ros/ROS1Visualizer.h\n'}
+[92.651078] (ov_msckf) CommandEnded: {'returncode': 0}
+[92.681491] (-) TimerEvent: {}
+[92.686537] (ov_msckf) JobEnded: {'identifier': 'ov_msckf', 'rc': 0}
+[92.688870] (-) EventReactorShutdown: {}

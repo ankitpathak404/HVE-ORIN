@@ -1,0 +1,118 @@
+%YAML:1.0 # need to specify the file type at the top!
+
+verbosity: "INFO" # ALL, DEBUG, INFO, WARNING, ERROR, SILENT
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Core VIO Settings — tuned for low-power RPi / embedded VR use
+# ──────────────────────────────────────────────────────────────────────────────
+
+use_fej: true                  # First-Estimate Jacobians (consistency)
+integration: "rk4"             # rk4 is best for MPU6050 at 200 Hz
+use_stereo: true               # Use both cameras for stereo constraints
+max_cameras: 2                 # 2 = stereo pair
+
+# Online calibration — enable all since our calibration is approximate
+calib_cam_extrinsics: true
+calib_cam_intrinsics: true
+calib_cam_timeoffset: true
+calib_imu_intrinsics: false    # Keep off until basic tracking works
+calib_imu_g_sensitivity: false # Keep off for now
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Low-power sliding window sizes
+# Smaller = less compute, less accuracy. 11 clones is a good RPi sweet spot.
+# ──────────────────────────────────────────────────────────────────────────────
+max_clones: 11
+max_slam: 20                   # SLAM landmarks in state (low = less RAM/CPU)
+max_slam_in_update: 10
+max_msckf_in_update: 10        # Limit EKF update size per frame
+dt_slam_delay: 2
+
+gravity_mag: 9.81
+
+feat_rep_msckf: "GLOBAL_3D"
+feat_rep_slam: "GLOBAL_3D"
+feat_rep_aruco: "GLOBAL_3D"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Zero Velocity Update (ZUPT) — helps when user is still, saves compute
+# ──────────────────────────────────────────────────────────────────────────────
+try_zupt: true
+zupt_chi2_multipler: 1
+zupt_max_velocity: 0.05        # m/s — if slower than this, use ZUPT
+zupt_noise_multiplier: 1
+zupt_max_disparity: 0          # IMU-based only
+zupt_only_at_beginning: false
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Initialization
+# ──────────────────────────────────────────────────────────────────────────────
+init_window_time: 2.0
+init_imu_thresh: 1.0
+init_max_disparity: 1.5
+init_max_features: 15
+
+init_dyn_use: true
+init_dyn_mle_opt_calib: false
+init_dyn_mle_max_iter: 50
+init_dyn_mle_max_time: 0.5
+init_dyn_mle_max_threads: 2   # Limit threads to avoid starving compositor
+init_dyn_num_pose: 6
+init_dyn_min_deg: 15.0
+
+init_dyn_inflation_ori: 10
+init_dyn_inflation_vel: 100
+init_dyn_inflation_bg: 10
+init_dyn_inflation_ba: 100
+init_dyn_min_rec_cond: 1e-15
+
+init_dyn_bias_g: [0.0, 0.0, 0.0]
+init_dyn_bias_a: [0.0, 0.0, 0.0]
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Output / recording
+# ──────────────────────────────────────────────────────────────────────────────
+record_timing_information: false
+record_timing_filepath: "/tmp/ov_timing.txt"
+
+save_total_state: false
+filepath_est: "/tmp/ov_estimate.txt"
+filepath_std: "/tmp/ov_estimate_std.txt"
+filepath_gt:  "/tmp/ov_groundtruth.txt"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Front-end feature tracking — tuned for low-power (fewer features, lower freq)
+# ──────────────────────────────────────────────────────────────────────────────
+use_klt: true
+num_pts: 100                   # Max features to track (low = less CPU)
+fast_threshold: 20
+grid_x: 10                     # Feature grid divisions (less = faster)
+grid_y: 10
+min_px_dist: 20
+knn_ratio: 0.70
+track_frequency: 20.0          # Match camera fps from mp.py (20 FPS)
+downsample_cameras: false
+num_opencv_threads: 2          # Limit OpenCV threads to save power
+histogram_method: "HISTOGRAM"  # Light contrast enhancement
+
+use_aruco: false               # No ArUco markers needed
+num_aruco: 1024
+downsize_aruco: true
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Measurement noise
+# ──────────────────────────────────────────────────────────────────────────────
+up_msckf_sigma_px: 1
+up_msckf_chi2_multipler: 1
+up_slam_sigma_px: 1
+up_slam_chi2_multipler: 1
+up_aruco_sigma_px: 1
+up_aruco_chi2_multipler: 1
+
+use_mask: false
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Sensor config files (relative to this file's directory)
+# ──────────────────────────────────────────────────────────────────────────────
+relative_config_imu:    "kalibr_imu_chain.yaml"
+relative_config_imucam: "kalibr_imucam_chain.yaml"

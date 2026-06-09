@@ -1,0 +1,10 @@
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:[m[K In member function ‘[01m[Kvoid ov_core::TrackKLT::[01;32m[Kperform_detection_stereo[m[K(const std::vector<cv::Mat>&, const std::vector<cv::Mat>&, const cv::Mat&, const cv::Mat&, size_t, size_t, std::vector<cv::KeyPoint>&, std::vector<cv::KeyPoint>&, std::vector<long unsigned int>&, std::vector<long unsigned int>&)[m[K’:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:629:78:[m[K [01;31m[Kerror: [m[K‘[01m[Kpts0_ext[m[K’ was not declared in this scope
+  629 |       Grider_GRID::perform_griding(img0pyr.at(0), mask0_updated, valid_locs, [01;31m[Kpts0_ext[m[K, num_features, grid_x, grid_y, threshold, true);
+      |                                                                              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:639:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kpts0_ext[m[K’ was not declared in this scope
+  639 |     for (auto &kpt : [01;31m[Kpts0_ext[m[K) {
+      |                      [01;31m[K^~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:177: CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:159: CMakeFiles/ov_core_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

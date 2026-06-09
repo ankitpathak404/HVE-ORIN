@@ -1,0 +1,4 @@
+[  4%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/core/VioManager.cpp.o[0m
+gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:149: CMakeFiles/ov_msckf_lib.dir/src/core/VioManager.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ov_msckf_lib.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

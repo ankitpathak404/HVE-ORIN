@@ -1,0 +1,28 @@
+[  5%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackDescriptor.cpp.o[0m
+[ 10%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o[0m
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:[m[K In member function ‘[01m[Kvoid ov_core::TrackKLT::[01;32m[Kperform_matching[m[K(const std::vector<cv::Mat>&, const std::vector<cv::Mat>&, std::vector<cv::KeyPoint>&, std::vector<cv::KeyPoint>&, size_t, size_t, std::vector<unsigned char>&)[m[K’:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:870:60:[m[K [01;31m[Kerror: [m[K‘[01m[Kmask_klt[m[K’ was not declared in this scope; did you mean ‘[01m[Kmask_out[m[K’?
+  870 |     cv::calcOpticalFlowPyrLK(img0pyr, img1pyr, pts0, pts1, [01;31m[Kmask_klt[m[K, error, win_size, pyr_levels, term_crit, cv::OPTFLOW_USE_INITIAL_FLOW);
+      |                                                            [01;31m[K^~~~~~~~[m[K
+      |                                                            [32m[Kmask_out[m[K
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:870:70:[m[K [01;31m[Kerror: [m[K‘[01m[Kerror[m[K’ was not declared in this scope; did you mean ‘[01m[Kcv::error[m[K’?
+  870 |     cv::calcOpticalFlowPyrLK(img0pyr, img1pyr, pts0, pts1, mask_klt, [01;31m[Kerror[m[K, win_size, pyr_levels, term_crit, cv::OPTFLOW_USE_INITIAL_FLOW);
+      |                                                                      [01;31m[K^~~~~[m[K
+      |                                                                      [32m[Kcv::error[m[K
+In file included from [01m[K/home/ankit/micromamba/envs/ros2humble/include/opencv4/opencv2/core/core.hpp:48[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:32[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.h:25[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:22[m[K:
+[01m[K/home/ankit/micromamba/envs/ros2humble/include/opencv4/opencv2/core.hpp:156:29:[m[K [01;36m[Knote: [m[K‘[01m[Kcv::error[m[K’ declared here
+  156 | CV_EXPORTS CV_NORETURN void [01;36m[Kerror[m[K(const Exception& exc);
+      |                             [01;36m[K^~~~~[m[K
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:870:99:[m[K [01;31m[Kerror: [m[K‘[01m[Kterm_crit[m[K’ was not declared in this scope
+  870 |     cv::calcOpticalFlowPyrLK(img0pyr, img1pyr, pts0, pts1, mask_klt, error, win_size, pyr_levels, [01;31m[Kterm_crit[m[K, cv::OPTFLOW_USE_INITIAL_FLOW);
+      |                                                                                                   [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:899:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kmask_klt[m[K’ was not declared in this scope; did you mean ‘[01m[Kmask_out[m[K’?
+  899 |   for (size_t i = 0; i < [01;31m[Kmask_klt[m[K.size(); i++) {
+      |                          [01;31m[K^~~~~~~~[m[K
+      |                          [32m[Kmask_out[m[K
+gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:177: CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:159: CMakeFiles/ov_core_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

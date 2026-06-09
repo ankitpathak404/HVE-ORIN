@@ -1,0 +1,39 @@
+[0.093s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_core -- -j8 -l8
+[0.935s] [ 10%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/cpi/CpiV1.cpp.o[0m
+[0.935s] [  5%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/sim/BsplineSE3.cpp.o[0m
+[0.936s] [ 15%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/cpi/CpiV2.cpp.o[0m
+[0.976s] [ 21%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackSIM.cpp.o[0m
+[1.264s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/sim/BsplineSE3.cpp:22[m[K:
+[1.267s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/sim/BsplineSE3.h:25:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+[1.267s]    25 | #include [01;31m[K<Eigen/Eigen>[m[K
+[1.269s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[1.269s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiBase.h:29[m[K,
+[1.269s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV2.h:29[m[K,
+[1.269s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV2.cpp:27[m[K:
+[1.269s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/quat_ops.h:65:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+[1.269s]    65 | #include [01;31m[K<Eigen/Eigen>[m[K
+[1.269s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[1.269s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiBase.h:29[m[K,
+[1.269s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV1.h:29[m[K,
+[1.269s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV1.cpp:27[m[K:
+[1.269s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/quat_ops.h:65:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+[1.269s]    65 | #include [01;31m[K<Eigen/Eigen>[m[K
+[1.269s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[1.270s] compilation terminated.
+[1.270s] compilation terminated.
+[1.270s] compilation terminated.
+[1.290s] gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:121: CMakeFiles/ov_core_lib.dir/src/sim/BsplineSE3.cpp.o] Error 1
+[1.290s] gmake[2]: *** Waiting for unfinished jobs....
+[1.290s] gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:107: CMakeFiles/ov_core_lib.dir/src/cpi/CpiV2.cpp.o] Error 1
+[1.290s] gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:93: CMakeFiles/ov_core_lib.dir/src/cpi/CpiV1.cpp.o] Error 1
+[4.997s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:38[m[K,
+[4.997s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackSIM.h:25[m[K,
+[4.997s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackSIM.cpp:22[m[K:
+[4.997s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/sensor_data.h:25:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+[4.997s]    25 | #include [01;31m[K<Eigen/Eigen>[m[K
+[4.998s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[4.998s] compilation terminated.
+[5.007s] gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:191: CMakeFiles/ov_core_lib.dir/src/track/TrackSIM.cpp.o] Error 1
+[5.009s] gmake[1]: *** [CMakeFiles/Makefile2:159: CMakeFiles/ov_core_lib.dir/all] Error 2
+[5.009s] gmake: *** [Makefile:146: all] Error 2
+[5.037s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core' returned '2': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_core -- -j8 -l8

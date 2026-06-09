@@ -1,0 +1,33 @@
+%YAML:1.0
+# X3 Quadcopter VIO Configuration
+# Camera resolution: 640x480, FOV: 1.4 rad (80.2 deg)
+# Baseline: 0.1 m (left y=+0.05, right y=-0.05)
+# Both cameras face forward (+x body), mounted at x=0.1m from IMU
+
+cam0:
+  T_imu_cam:
+    - [ 0.0,  0.0,  1.0,  0.1]
+    - [-1.0,  0.0,  0.0,  0.05]
+    - [ 0.0, -1.0,  0.0,  0.0]
+    - [ 0.0,  0.0,  0.0,  1.0]
+  cam_overlaps: [1]
+  camera_model: pinhole
+  distortion_coeffs: [0.0, 0.0, 0.0, 0.0]
+  distortion_model: radtan
+  intrinsics: [379.917, 379.917, 320.0, 240.0]
+  resolution: [640, 480]
+  rostopic: /left/image_raw
+
+cam1:
+  T_imu_cam:
+    - [ 0.0,  0.0,  1.0,  0.1]
+    - [-1.0,  0.0,  0.0, -0.05]
+    - [ 0.0, -1.0,  0.0,  0.0]
+    - [ 0.0,  0.0,  0.0,  1.0]
+  cam_overlaps: [0]
+  camera_model: pinhole
+  distortion_coeffs: [0.0, 0.0, 0.0, 0.0]
+  distortion_model: radtan
+  intrinsics: [379.917, 379.917, 320.0, 240.0]
+  resolution: [640, 480]
+  rostopic: /right/image_raw

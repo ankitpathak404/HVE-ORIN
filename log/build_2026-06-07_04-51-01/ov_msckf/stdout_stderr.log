@@ -1,0 +1,13 @@
+[  4%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/core/VioManager.cpp.o[0m
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:[m[K In member function ‘[01m[Kvoid ov_msckf::VioManager::[01;32m[Kfeed_measurement_simulation[m[K(double, const std::vector<int>&, const std::vector<std::vector<std::pair<long unsigned int, Eigen::Matrix<float, -1, 1> > > >&)[m[K’:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:206:78:[m[K [01;31m[Kerror: [m[K‘[01m[Khighlighted_ids[m[K’ was not declared in this scope
+  206 | 55, 255, 0, 255, 255, 255, [01;31m[Khighlighted_ids[m[K, overlay);
+      |                            [01;31m[K^~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:206:95:[m[K [01;31m[Kerror: [m[K‘[01m[Koverlay[m[K’ was not declared in this scope
+  206 | , 255, 255, highlighted_ids, [01;31m[Koverlay[m[K);
+      |                              [01;31m[K^~~~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:149: CMakeFiles/ov_msckf_lib.dir/src/core/VioManager.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ov_msckf_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,317 @@
+[0.000000] (-) TimerEvent: {}
+[0.000115] (ov_core) JobQueued: {'identifier': 'ov_core', 'dependencies': OrderedDict()}
+[0.000151] (ov_data) JobQueued: {'identifier': 'ov_data', 'dependencies': OrderedDict()}
+[0.000168] (ov_eval) JobQueued: {'identifier': 'ov_eval', 'dependencies': OrderedDict({'ov_core': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core'})}
+[0.000189] (ov_init) JobQueued: {'identifier': 'ov_init', 'dependencies': OrderedDict({'ov_core': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core'})}
+[0.000203] (ov_msckf) JobQueued: {'identifier': 'ov_msckf', 'dependencies': OrderedDict({'ov_core': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core', 'ov_init': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_init'})}
+[0.000219] (ov_core) JobStarted: {'identifier': 'ov_core'}
+[0.006965] (ov_data) JobStarted: {'identifier': 'ov_data'}
+[0.017369] (ov_core) JobProgress: {'identifier': 'ov_core', 'progress': 'cmake'}
+[0.018990] (ov_core) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', 'env': OrderedDict({'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib', 'HOME': '/home/ankit', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/ankit/Downloads/open_vins_ros2_node', 'DESKTOP_SESSION': 'gnome', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '9027', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', '_': '/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/home/ankit/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/8981,unix/debian:/tmp/.ICE-unix/8981', 'GDM_LANG': 'en_US.UTF-8', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0f40b057_0c99_42e2_96a8_e88e63ff2f6b', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.MUTIQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8001', 'CMAKE_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[0.068569] (ov_data) JobProgress: {'identifier': 'ov_data', 'progress': 'cmake'}
+[0.075184] (ov_data) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_data', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_data'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data', 'env': OrderedDict({'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib', 'HOME': '/home/ankit', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/ankit/Downloads/open_vins_ros2_node', 'DESKTOP_SESSION': 'gnome', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '9027', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', '_': '/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/home/ankit/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/8981,unix/debian:/tmp/.ICE-unix/8981', 'GDM_LANG': 'en_US.UTF-8', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0f40b057_0c99_42e2_96a8_e88e63ff2f6b', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.MUTIQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8001', 'CMAKE_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[0.092532] (-) TimerEvent: {}
+[0.203115] (-) TimerEvent: {}
+[0.305419] (-) TimerEvent: {}
+[0.408365] (-) TimerEvent: {}
+[0.420374] (ov_core) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[0.420938] (ov_core) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.421025] (ov_core) StderrLine: {'line': b'  CMake.\n'}
+[0.421278] (ov_core) StderrLine: {'line': b'\n'}
+[0.421347] (ov_core) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.421410] (ov_core) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.421535] (ov_core) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.421752] (ov_core) StderrLine: {'line': b'\n'}
+[0.421817] (ov_core) StderrLine: {'line': b'\x1b[0m\n'}
+[0.421878] (ov_data) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[0.421979] (ov_data) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.422041] (ov_data) StderrLine: {'line': b'  CMake.\n'}
+[0.422097] (ov_data) StderrLine: {'line': b'\n'}
+[0.422151] (ov_data) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.422205] (ov_data) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.422257] (ov_data) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.422309] (ov_data) StderrLine: {'line': b'\n'}
+[0.422362] (ov_data) StderrLine: {'line': b'\x1b[0m\n'}
+[0.509603] (-) TimerEvent: {}
+[0.610186] (-) TimerEvent: {}
+[0.711936] (-) TimerEvent: {}
+[0.812472] (-) TimerEvent: {}
+[0.913235] (-) TimerEvent: {}
+[1.023397] (-) TimerEvent: {}
+[1.125219] (-) TimerEvent: {}
+[1.229036] (-) TimerEvent: {}
+[1.332793] (-) TimerEvent: {}
+[1.433890] (-) TimerEvent: {}
+[1.536243] (-) TimerEvent: {}
+[1.642793] (-) TimerEvent: {}
+[1.743364] (-) TimerEvent: {}
+[1.773349] (ov_core) StdoutLine: {'line': b'-- The C compiler identification is GNU 14.2.0\n'}
+[1.780468] (ov_data) StdoutLine: {'line': b'-- The C compiler identification is GNU 14.2.0\n'}
+[1.844039] (-) TimerEvent: {}
+[1.947099] (-) TimerEvent: {}
+[2.052190] (-) TimerEvent: {}
+[2.188745] (-) TimerEvent: {}
+[2.289935] (-) TimerEvent: {}
+[2.395591] (-) TimerEvent: {}
+[2.498341] (-) TimerEvent: {}
+[2.598787] (-) TimerEvent: {}
+[2.701554] (-) TimerEvent: {}
+[2.808668] (-) TimerEvent: {}
+[2.910828] (-) TimerEvent: {}
+[2.932796] (ov_data) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 14.2.0\n'}
+[2.937540] (ov_core) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 14.2.0\n'}
+[3.013238] (-) TimerEvent: {}
+[3.021526] (ov_data) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.023511] (ov_core) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.113745] (-) TimerEvent: {}
+[3.217110] (-) TimerEvent: {}
+[3.326076] (-) TimerEvent: {}
+[3.388527] (ov_core) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.393360] (ov_data) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.426494] (-) TimerEvent: {}
+[3.438715] (ov_data) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.439260] (ov_data) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.440333] (ov_data) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.477385] (ov_core) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.477621] (ov_core) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.477695] (ov_core) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.530121] (-) TimerEvent: {}
+[3.537783] (ov_data) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.538392] (ov_core) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.631097] (-) TimerEvent: {}
+[3.741307] (-) TimerEvent: {}
+[3.842389] (-) TimerEvent: {}
+[3.864250] (ov_core) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.864886] (ov_data) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.882958] (ov_data) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.883665] (ov_data) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.885623] (ov_data) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.894167] (ov_core) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.894441] (ov_core) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.894510] (ov_core) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.942764] (-) TimerEvent: {}
+[4.045493] (-) TimerEvent: {}
+[4.103745] (ov_core) StdoutLine: {'line': b'-- Found OpenCV: /home/ankit/micromamba/envs/ros2humble (found suitable version "4.13.0", minimum required is "4")\n'}
+[4.107879] (ov_core) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:11 (find_package):\n'}
+[4.108126] (ov_core) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[4.108202] (ov_core) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[4.108265] (ov_core) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[4.108327] (ov_core) StderrLine: {'line': b'\n'}
+[4.108390] (ov_core) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[4.108454] (ov_core) StderrLine: {'line': b'\x1b[0m\n'}
+[4.155091] (-) TimerEvent: {}
+[4.258718] (-) TimerEvent: {}
+[4.361653] (-) TimerEvent: {}
+[4.394626] (ov_data) StdoutLine: {'line': b'-- Found Python3: /home/ankit/micromamba/envs/ros2humble/bin/python3 (found version "3.12.13") found components: Interpreter\n'}
+[4.470791] (-) TimerEvent: {}
+[4.567841] (ov_data) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[4.570082] (ov_core) StdoutLine: {'line': b'-- Found Boost: /home/ankit/micromamba/envs/ros2humble/lib/cmake/Boost-1.88.0/BoostConfig.cmake (found version "1.88.0") found components: system filesystem thread date_time\n'}
+[4.572448] (-) TimerEvent: {}
+[4.578174] (ov_core) StdoutLine: {'line': b'-- OPENCV: 4.13.0 | BOOST: 1.88.0\n'}
+[4.580852] (ov_core) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:29 (find_package):\n'}
+[4.581057] (ov_core) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[4.581133] (ov_core) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[4.581193] (ov_core) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[4.581248] (ov_core) StderrLine: {'line': b'\n'}
+[4.581302] (ov_core) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[4.581352] (ov_core) StderrLine: {'line': b'\x1b[0m\n'}
+[4.672752] (-) TimerEvent: {}
+[4.707237] (ov_core) StdoutLine: {'line': b'-- PYTHON VERSION: 3.13.5\n'}
+[4.711978] (ov_core) StdoutLine: {'line': b'-- PYTHON INCLUDE: /usr/include/python3.13\n'}
+[4.712069] (ov_core) StdoutLine: {'line': b'-- PYTHON LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.13.so\n'}
+[4.732744] (ov_data) StdoutLine: {'line': b'-- ROS *2* version found\n'}
+[4.773309] (-) TimerEvent: {}
+[4.874143] (-) TimerEvent: {}
+[4.974955] (-) TimerEvent: {}
+[4.991118] (ov_data) StdoutLine: {'line': b'-- Configuring done (4.6s)\n'}
+[5.002921] (ov_data) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[5.009600] (ov_data) StdoutLine: {'line': b'-- Build files have been written to: /home/ankit/Downloads/open_vins_ros2_node/build/ov_data\n'}
+[5.025502] (ov_data) CommandEnded: {'returncode': 0}
+[5.025914] (ov_data) JobProgress: {'identifier': 'ov_data', 'progress': 'build'}
+[5.025935] (ov_data) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '--build', '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data', '--', '-j8', '-l8'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data', 'env': OrderedDict({'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib', 'HOME': '/home/ankit', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/ankit/Downloads/open_vins_ros2_node', 'DESKTOP_SESSION': 'gnome', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '9027', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', '_': '/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/home/ankit/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/8981,unix/debian:/tmp/.ICE-unix/8981', 'GDM_LANG': 'en_US.UTF-8', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0f40b057_0c99_42e2_96a8_e88e63ff2f6b', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.MUTIQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8001', 'CMAKE_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[5.044718] (ov_core) StdoutLine: {'line': b'-- Found Python3: /home/ankit/micromamba/envs/ros2humble/bin/python3 (found version "3.12.13") found components: Interpreter\n'}
+[5.077517] (-) TimerEvent: {}
+[5.112879] (ov_data) CommandEnded: {'returncode': 0}
+[5.119315] (ov_data) JobProgress: {'identifier': 'ov_data', 'progress': 'install'}
+[5.141227] (ov_data) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '--install', '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data', 'env': OrderedDict({'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib', 'HOME': '/home/ankit', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/ankit/Downloads/open_vins_ros2_node', 'DESKTOP_SESSION': 'gnome', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '9027', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', '_': '/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/home/ankit/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/8981,unix/debian:/tmp/.ICE-unix/8981', 'GDM_LANG': 'en_US.UTF-8', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0f40b057_0c99_42e2_96a8_e88e63ff2f6b', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.MUTIQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8001', 'CMAKE_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[5.167449] (ov_data) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.167684] (ov_data) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[5.178718] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ament_index/resource_index/package_run_dependencies/ov_data\n'}
+[5.178962] (-) TimerEvent: {}
+[5.195353] (ov_core) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[5.203172] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ament_index/resource_index/parent_prefix_path/ov_data\n'}
+[5.229974] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/environment/ament_prefix_path.sh\n'}
+[5.243077] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/environment/ament_prefix_path.dsv\n'}
+[5.253891] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/environment/path.sh\n'}
+[5.282146] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/environment/path.dsv\n'}
+[5.282817] (-) TimerEvent: {}
+[5.314223] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/local_setup.bash\n'}
+[5.341128] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/local_setup.sh\n'}
+[5.341952] (ov_core) StdoutLine: {'line': b'-- ROS *2* version found, building ROS2.cmake\n'}
+[5.348647] (ov_core) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at cmake/ROS2.cmake:1 (cmake_minimum_required):\n'}
+[5.349033] (ov_core) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[5.349159] (ov_core) StderrLine: {'line': b'  CMake.\n'}
+[5.349253] (ov_core) StderrLine: {'line': b'\n'}
+[5.349339] (ov_core) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[5.349426] (ov_core) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[5.349569] (ov_core) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[5.349665] (ov_core) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[5.349751] (ov_core) StderrLine: {'line': b'  CMakeLists.txt:62 (include)\n'}
+[5.349842] (ov_core) StderrLine: {'line': b'\n'}
+[5.349932] (ov_core) StderrLine: {'line': b'\x1b[0m\n'}
+[5.355750] (ov_core) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/home/ankit/micromamba/envs/ros2humble/share/rclcpp/cmake)\n'}
+[5.356984] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/local_setup.zsh\n'}
+[5.375249] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/local_setup.dsv\n'}
+[5.384280] (-) TimerEvent: {}
+[5.402044] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/package.dsv\n'}
+[5.412666] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ament_index/resource_index/packages/ov_data\n'}
+[5.431354] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/cmake/ov_dataConfig.cmake\n'}
+[5.444862] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/cmake/ov_dataConfig-version.cmake\n'}
+[5.461976] (ov_data) StdoutLine: {'line': b'-- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/package.xml\n'}
+[5.485792] (-) TimerEvent: {}
+[5.495892] (ov_data) CommandEnded: {'returncode': 0}
+[5.512546] (ov_core) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_c/cmake)\n'}
+[5.536866] (ov_core) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_adapter/cmake)\n'}
+[5.556984] (ov_core) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_cpp/cmake)\n'}
+[5.572623] (ov_data) JobEnded: {'identifier': 'ov_data', 'rc': 0}
+[5.593557] (-) TimerEvent: {}
+[5.610935] (ov_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.661620] (ov_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.693965] (-) TimerEvent: {}
+[5.794768] (-) TimerEvent: {}
+[5.896673] (-) TimerEvent: {}
+[5.947917] (ov_core) StdoutLine: {'line': b"-- Checking for module 'yaml-0.1'\n"}
+[5.997959] (-) TimerEvent: {}
+[6.115981] (-) TimerEvent: {}
+[6.216345] (-) TimerEvent: {}
+[6.300618] (ov_core) StdoutLine: {'line': b'--   Found yaml-0.1, version 0.2.5\n'}
+[6.317112] (-) TimerEvent: {}
+[6.420024] (-) TimerEvent: {}
+[6.523993] (-) TimerEvent: {}
+[6.624559] (-) TimerEvent: {}
+[6.727362] (-) TimerEvent: {}
+[6.837898] (-) TimerEvent: {}
+[6.953870] (-) TimerEvent: {}
+[7.063312] (-) TimerEvent: {}
+[7.167725] (-) TimerEvent: {}
+[7.279451] (-) TimerEvent: {}
+[7.334358] (ov_core) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/home/ankit/micromamba/envs/ros2humble/share/rmw_implementation_cmake/cmake)\n'}
+[7.363400] (ov_core) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/home/ankit/micromamba/envs/ros2humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[7.379636] (-) TimerEvent: {}
+[7.480626] (-) TimerEvent: {}
+[7.581170] (-) TimerEvent: {}
+[7.681940] (-) TimerEvent: {}
+[7.785507] (-) TimerEvent: {}
+[7.895559] (-) TimerEvent: {}
+[8.009906] (-) TimerEvent: {}
+[8.110447] (-) TimerEvent: {}
+[8.213841] (-) TimerEvent: {}
+[8.317107] (-) TimerEvent: {}
+[8.417602] (-) TimerEvent: {}
+[8.520931] (-) TimerEvent: {}
+[8.621768] (-) TimerEvent: {}
+[8.724355] (-) TimerEvent: {}
+[8.825147] (-) TimerEvent: {}
+[8.929542] (-) TimerEvent: {}
+[9.074972] (-) TimerEvent: {}
+[9.467676] (-) TimerEvent: {}
+[9.588710] (-) TimerEvent: {}
+[9.690266] (-) TimerEvent: {}
+[9.799631] (-) TimerEvent: {}
+[9.904574] (ov_core) StdoutLine: {'line': b'-- Found OpenSSL: /home/ankit/micromamba/envs/ros2humble/lib/libcrypto.so (found version "3.6.2")\n'}
+[9.904845] (-) TimerEvent: {}
+[10.005230] (-) TimerEvent: {}
+[10.046215] (ov_core) StdoutLine: {'line': b'-- Found FastRTPS: /home/ankit/micromamba/envs/ros2humble/include\n'}
+[10.106565] (-) TimerEvent: {}
+[10.208869] (-) TimerEvent: {}
+[10.235397] (ov_core) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[10.296518] (ov_core) StdoutLine: {'line': b'-- Found Threads: TRUE\n'}
+[10.309342] (-) TimerEvent: {}
+[10.410836] (-) TimerEvent: {}
+[10.442220] (ov_core) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/home/ankit/micromamba/envs/ros2humble/share/cv_bridge/cmake)\n'}
+[10.513984] (-) TimerEvent: {}
+[10.619607] (-) TimerEvent: {}
+[10.721217] (-) TimerEvent: {}
+[10.822426] (-) TimerEvent: {}
+[10.899872] (ov_core) StdoutLine: {'line': b'-- Configuring done (10.5s)\n'}
+[10.923123] (-) TimerEvent: {}
+[11.025392] (-) TimerEvent: {}
+[11.088125] (ov_core) StdoutLine: {'line': b'-- Generating done (0.2s)\n'}
+[11.125642] (-) TimerEvent: {}
+[11.191364] (ov_core) StdoutLine: {'line': b'-- Build files have been written to: /home/ankit/Downloads/open_vins_ros2_node/build/ov_core\n'}
+[11.226690] (-) TimerEvent: {}
+[11.238243] (ov_core) CommandEnded: {'returncode': 0}
+[11.239567] (ov_core) JobProgress: {'identifier': 'ov_core', 'progress': 'build'}
+[11.239596] (ov_core) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '--build', '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', '--', '-j8', '-l8'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', 'env': OrderedDict({'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib', 'HOME': '/home/ankit', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/ankit/Downloads/open_vins_ros2_node', 'DESKTOP_SESSION': 'gnome', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '9027', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', '_': '/home/ankit/micromamba/envs/ros2humble/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/home/ankit/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/8981,unix/debian:/tmp/.ICE-unix/8981', 'GDM_LANG': 'en_US.UTF-8', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0f40b057_0c99_42e2_96a8_e88e63ff2f6b', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.MUTIQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8001', 'CMAKE_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[11.332029] (-) TimerEvent: {}
+[11.352966] (ov_core) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/dummy.cpp.o\x1b[0m\n'}
+[11.367756] (ov_core) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o\x1b[0m\n'}
+[11.368664] (ov_core) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackDescriptor.cpp.o\x1b[0m\n'}
+[11.437441] (-) TimerEvent: {}
+[11.538546] (-) TimerEvent: {}
+[11.639242] (-) TimerEvent: {}
+[11.744575] (-) TimerEvent: {}
+[11.847441] (-) TimerEvent: {}
+[11.957150] (-) TimerEvent: {}
+[12.058573] (-) TimerEvent: {}
+[12.162454] (-) TimerEvent: {}
+[12.285981] (-) TimerEvent: {}
+[12.389479] (-) TimerEvent: {}
+[12.434152] (ov_core) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackSIM.cpp.o\x1b[0m\n'}
+[12.490122] (-) TimerEvent: {}
+[12.591832] (-) TimerEvent: {}
+[12.692249] (-) TimerEvent: {}
+[12.801866] (-) TimerEvent: {}
+[13.015157] (-) TimerEvent: {}
+[13.166222] (-) TimerEvent: {}
+[13.272772] (-) TimerEvent: {}
+[13.373268] (-) TimerEvent: {}
+[13.559724] (-) TimerEvent: {}
+[13.660806] (-) TimerEvent: {}
+[13.772599] (-) TimerEvent: {}
+[13.877823] (-) TimerEvent: {}
+[13.984499] (-) TimerEvent: {}
+[14.085313] (-) TimerEvent: {}
+[14.186572] (-) TimerEvent: {}
+[14.299529] (-) TimerEvent: {}
+[14.403894] (-) TimerEvent: {}
+[14.554639] (-) TimerEvent: {}
+[14.657311] (-) TimerEvent: {}
+[14.760491] (-) TimerEvent: {}
+[14.861235] (-) TimerEvent: {}
+[14.993088] (-) TimerEvent: {}
+[15.063202] (ov_core) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:38\x1b[m\x1b[K,\n'}
+[15.063530] (ov_core) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.h:25\x1b[m\x1b[K,\n'}
+[15.063648] (ov_core) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:22\x1b[m\x1b[K:\n'}
+[15.063756] (ov_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/sensor_data.h:25:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kfatal error: \x1b[m\x1b[KEigen/Eigen: No such file or directory\n'}
+[15.063890] (ov_core) StderrLine: {'line': b'   25 | #include \x1b[01;31m\x1b[K<Eigen/Eigen>\x1b[m\x1b[K\n'}
+[15.063965] (ov_core) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.064026] (ov_core) StderrLine: {'line': b'compilation terminated.\n'}
+[15.073566] (ov_core) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:38\x1b[m\x1b[K,\n'}
+[15.073839] (ov_core) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackDescriptor.h:25\x1b[m\x1b[K,\n'}
+[15.073907] (ov_core) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackDescriptor.cpp:22\x1b[m\x1b[K:\n'}
+[15.073967] (ov_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/sensor_data.h:25:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kfatal error: \x1b[m\x1b[KEigen/Eigen: No such file or directory\n'}
+[15.074025] (ov_core) StderrLine: {'line': b'   25 | #include \x1b[01;31m\x1b[K<Eigen/Eigen>\x1b[m\x1b[K\n'}
+[15.074079] (ov_core) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.074150] (ov_core) StderrLine: {'line': b'compilation terminated.\n'}
+[15.079578] (ov_core) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:177: CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o] Error 1\n'}
+[15.079970] (ov_core) StderrLine: {'line': b'gmake[2]: *** Waiting for unfinished jobs....\n'}
+[15.084946] (ov_core) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:163: CMakeFiles/ov_core_lib.dir/src/track/TrackDescriptor.cpp.o] Error 1\n'}
+[15.094429] (-) TimerEvent: {}
+[15.107071] (ov_core) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:38\x1b[m\x1b[K,\n'}
+[15.107522] (ov_core) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackSIM.h:25\x1b[m\x1b[K,\n'}
+[15.111751] (ov_core) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackSIM.cpp:22\x1b[m\x1b[K:\n'}
+[15.111875] (ov_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/sensor_data.h:25:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kfatal error: \x1b[m\x1b[KEigen/Eigen: No such file or directory\n'}
+[15.111947] (ov_core) StderrLine: {'line': b'   25 | #include \x1b[01;31m\x1b[K<Eigen/Eigen>\x1b[m\x1b[K\n'}
+[15.112047] (ov_core) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.115872] (ov_core) StderrLine: {'line': b'compilation terminated.\n'}
+[15.125623] (ov_core) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:191: CMakeFiles/ov_core_lib.dir/src/track/TrackSIM.cpp.o] Error 1\n'}
+[15.128607] (ov_core) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:159: CMakeFiles/ov_core_lib.dir/all] Error 2\n'}
+[15.128807] (ov_core) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[15.144547] (ov_core) CommandEnded: {'returncode': 2}
+[15.189874] (ov_core) JobEnded: {'identifier': 'ov_core', 'rc': 2}
+[15.193846] (ov_eval) JobSkipped: {'identifier': 'ov_eval'}
+[15.193990] (ov_init) JobSkipped: {'identifier': 'ov_init'}
+[15.194343] (ov_msckf) JobSkipped: {'identifier': 'ov_msckf'}
+[15.194432] (-) TimerEvent: {}
+[15.194463] (-) EventReactorShutdown: {}

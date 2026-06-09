@@ -1,0 +1,108 @@
+[0.019s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake /home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core
+[0.421s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.421s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.421s]   CMake.
+[0.421s] 
+[0.421s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.421s]   to tell CMake that the project requires at least <min> but has been updated
+[0.422s]   to work with policies introduced by <max> or earlier.
+[0.422s] 
+[0.422s] [0m
+[1.773s] -- The C compiler identification is GNU 14.2.0
+[2.937s] -- The CXX compiler identification is GNU 14.2.0
+[3.023s] -- Detecting C compiler ABI info
+[3.389s] -- Detecting C compiler ABI info - done
+[3.477s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.477s] -- Detecting C compile features
+[3.478s] -- Detecting C compile features - done
+[3.538s] -- Detecting CXX compiler ABI info
+[3.864s] -- Detecting CXX compiler ABI info - done
+[3.894s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.894s] -- Detecting CXX compile features
+[3.894s] -- Detecting CXX compile features - done
+[4.104s] -- Found OpenCV: /home/ankit/micromamba/envs/ros2humble (found suitable version "4.13.0", minimum required is "4")
+[4.108s] [33mCMake Warning (dev) at CMakeLists.txt:11 (find_package):
+[4.108s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[4.108s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[4.108s]   set the policy and suppress this warning.
+[4.108s] 
+[4.108s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.108s] [0m
+[4.570s] -- Found Boost: /home/ankit/micromamba/envs/ros2humble/lib/cmake/Boost-1.88.0/BoostConfig.cmake (found version "1.88.0") found components: system filesystem thread date_time
+[4.578s] -- OPENCV: 4.13.0 | BOOST: 1.88.0
+[4.581s] [33mCMake Warning (dev) at CMakeLists.txt:29 (find_package):
+[4.581s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[4.581s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[4.581s]   the cmake_policy command to set the policy and suppress this warning.
+[4.581s] 
+[4.581s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.581s] [0m
+[4.712s] -- PYTHON VERSION: 3.13.5
+[4.712s] -- PYTHON INCLUDE: /usr/include/python3.13
+[4.712s] -- PYTHON LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.13.so
+[5.045s] -- Found Python3: /home/ankit/micromamba/envs/ros2humble/bin/python3 (found version "3.12.13") found components: Interpreter
+[5.195s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[5.342s] -- ROS *2* version found, building ROS2.cmake
+[5.349s] [0mCMake Deprecation Warning at cmake/ROS2.cmake:1 (cmake_minimum_required):
+[5.349s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[5.349s]   CMake.
+[5.349s] 
+[5.349s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[5.349s]   to tell CMake that the project requires at least <min> but has been updated
+[5.349s]   to work with policies introduced by <max> or earlier.
+[5.350s] Call Stack (most recent call first):
+[5.350s]   CMakeLists.txt:62 (include)
+[5.350s] 
+[5.350s] [0m
+[5.356s] -- Found rclcpp: 16.0.18 (/home/ankit/micromamba/envs/ros2humble/share/rclcpp/cmake)
+[5.512s] -- Found rosidl_generator_c: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_c/cmake)
+[5.537s] -- Found rosidl_adapter: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_adapter/cmake)
+[5.557s] -- Found rosidl_generator_cpp: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_cpp/cmake)
+[5.611s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.662s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.948s] -- Checking for module 'yaml-0.1'
+[6.309s] --   Found yaml-0.1, version 0.2.5
+[7.334s] -- Found rmw_implementation_cmake: 6.1.2 (/home/ankit/micromamba/envs/ros2humble/share/rmw_implementation_cmake/cmake)
+[7.363s] -- Found rmw_fastrtps_cpp: 6.2.10 (/home/ankit/micromamba/envs/ros2humble/share/rmw_fastrtps_cpp/cmake)
+[9.905s] -- Found OpenSSL: /home/ankit/micromamba/envs/ros2humble/lib/libcrypto.so (found version "3.6.2")
+[10.046s] -- Found FastRTPS: /home/ankit/micromamba/envs/ros2humble/include
+[10.235s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[10.297s] -- Found Threads: TRUE
+[10.442s] -- Found cv_bridge: 3.2.1 (/home/ankit/micromamba/envs/ros2humble/share/cv_bridge/cmake)
+[10.900s] -- Configuring done (10.5s)
+[11.088s] -- Generating done (0.2s)
+[11.191s] -- Build files have been written to: /home/ankit/Downloads/open_vins_ros2_node/build/ov_core
+[11.239s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core' returned '0': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake /home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_core
+[11.240s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_core -- -j8 -l8
+[11.353s] [  5%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/dummy.cpp.o[0m
+[11.368s] [ 10%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o[0m
+[11.369s] [ 15%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackDescriptor.cpp.o[0m
+[12.434s] [ 21%] [32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/track/TrackSIM.cpp.o[0m
+[15.063s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:38[m[K,
+[15.063s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.h:25[m[K,
+[15.064s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackKLT.cpp:22[m[K:
+[15.064s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/sensor_data.h:25:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+[15.064s]    25 | #include [01;31m[K<Eigen/Eigen>[m[K
+[15.064s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[15.064s] compilation terminated.
+[15.074s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:38[m[K,
+[15.074s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackDescriptor.h:25[m[K,
+[15.074s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackDescriptor.cpp:22[m[K:
+[15.074s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/sensor_data.h:25:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+[15.074s]    25 | #include [01;31m[K<Eigen/Eigen>[m[K
+[15.074s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[15.074s] compilation terminated.
+[15.080s] gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:177: CMakeFiles/ov_core_lib.dir/src/track/TrackKLT.cpp.o] Error 1
+[15.081s] gmake[2]: *** Waiting for unfinished jobs....
+[15.085s] gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:163: CMakeFiles/ov_core_lib.dir/src/track/TrackDescriptor.cpp.o] Error 1
+[15.107s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:38[m[K,
+[15.111s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackSIM.h:25[m[K,
+[15.112s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackSIM.cpp:22[m[K:
+[15.112s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/sensor_data.h:25:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+[15.112s]    25 | #include [01;31m[K<Eigen/Eigen>[m[K
+[15.112s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[15.116s] compilation terminated.
+[15.126s] gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:191: CMakeFiles/ov_core_lib.dir/src/track/TrackSIM.cpp.o] Error 1
+[15.129s] gmake[1]: *** [CMakeFiles/Makefile2:159: CMakeFiles/ov_core_lib.dir/all] Error 2
+[15.129s] gmake: *** [Makefile:146: all] Error 2
+[15.152s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core' returned '2': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_core -- -j8 -l8

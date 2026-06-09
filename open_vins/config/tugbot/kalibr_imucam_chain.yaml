@@ -1,0 +1,49 @@
+%YAML:1.0
+
+# Camera intrinsics and extrinsics for Tugbot in Ignition Gazebo Fortress.
+#
+# Intrinsics are taken directly from the SDF <lens><intrinsics> block.
+# Resolution: 848 x 480 (NOT EuRoC's 752x480)
+#
+# Extrinsics (T_imu_cam = R_CtoI, p_CinI):
+#   Derived from SDF poses relative to base_link:
+#     IMU    : xyz=[0.14, 0.02, 0.25]  rpy=[0, 0, -1.5708]
+#     cam0   : xyz=[0.0553+0, 0+0.0325, 0.4323+0.0125] = [0.0553, 0.0325, 0.4448] rpy=[0,0,0]
+#     cam1   : xyz=[-0.241, 0.0325, 0.2428]  rpy=[0, 0, 3.14159]
+#
+# In the IMU frame (rotated -90° around Z):
+#   p_cam0_in_IMU = R_I(-90°) * (p_cam0_world - p_imu_world)
+#
+# Both cameras have no distortion (simulation generates ideal pinhole images).
+# Distortion coefficients are set to zero.
+
+cam0:
+  T_imu_cam: # R_CtoI | p_CinI
+    # Derived for Drone X3_VIO:
+    # Camera Left is at [0.1, 0.05, 0] relative to IMU. R_CtoI transforms Z_c to X_i.
+    - [ 0.0,  0.0,  1.0,  0.10 ]
+    - [-1.0,  0.0,  0.0,  0.05 ]
+    - [ 0.0, -1.0,  0.0,  0.00 ]
+    - [ 0.0,  0.0,  0.0,  1.0  ]
+  cam_overlaps: [1]
+  camera_model: pinhole
+  distortion_coeffs: [0.0, 0.0, 0.0, 0.0]
+  distortion_model: radtan
+  intrinsics: [380.0, 380.0, 320.0, 240.0]  # f=320/tan(0.7), cx=320, cy=240
+  resolution: [640, 480]
+  rostopic: /cam0/image_raw
+
+cam1:
+  T_imu_cam: # R_CtoI | p_CinI
+    # Camera Right is at [0.1, -0.05, 0] relative to IMU
+    - [ 0.0,  0.0,  1.0,  0.10 ]
+    - [-1.0,  0.0,  0.0, -0.05 ]
+    - [ 0.0, -1.0,  0.0,  0.00 ]
+    - [ 0.0,  0.0,  0.0,  1.0  ]
+  cam_overlaps: [0]
+  camera_model: pinhole
+  distortion_coeffs: [0.0, 0.0, 0.0, 0.0]
+  distortion_model: radtan
+  intrinsics: [380.0, 380.0, 320.0, 240.0]
+  resolution: [640, 480]
+  rostopic: /cam1/image_raw

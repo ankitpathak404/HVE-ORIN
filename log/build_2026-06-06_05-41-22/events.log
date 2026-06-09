@@ -1,0 +1,148 @@
+[0.000000] (-) TimerEvent: {}
+[0.006396] (-) JobUnselected: {'identifier': 'ov_data'}
+[0.006476] (ov_core) JobQueued: {'identifier': 'ov_core', 'dependencies': OrderedDict()}
+[0.006499] (ov_eval) JobQueued: {'identifier': 'ov_eval', 'dependencies': OrderedDict({'ov_core': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core'})}
+[0.006522] (ov_init) JobQueued: {'identifier': 'ov_init', 'dependencies': OrderedDict({'ov_core': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core'})}
+[0.006537] (ov_msckf) JobQueued: {'identifier': 'ov_msckf', 'dependencies': OrderedDict({'ov_core': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_core', 'ov_init': '/home/ankit/Downloads/open_vins_ros2_node/install/ov_init'})}
+[0.006554] (ov_core) JobStarted: {'identifier': 'ov_core'}
+[0.097879] (ov_core) JobProgress: {'identifier': 'ov_core', 'progress': 'cmake'}
+[0.098999] (-) TimerEvent: {}
+[0.109391] (ov_core) JobProgress: {'identifier': 'ov_core', 'progress': 'build'}
+[0.116093] (ov_core) Command: {'cmd': ['/home/ankit/micromamba/envs/ros2humble/bin/cmake', '--build', '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', '--', '-j8', '-l8'], 'cwd': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'CONDA_PROMPT_MODIFIER': '(ros2humble)', 'USER': 'ankit', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh', 'ROS_ETC_DIR': '/home/ankit/micromamba/envs/ros2humble/etc/ros', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib', 'ANTIGRAVITY_CLI_ALIAS': 'agy', 'HOME': '/home/ankit', 'CHROME_DESKTOP': 'antigravity.desktop', 'CONDA_SHLVL': '1', 'TERM_PROGRAM_VERSION': '1.107.0', 'DESKTOP_SESSION': 'gnome', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/antigravity.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/antigravity/antigravity', 'MANAGERPID': '8848', 'SYSTEMD_EXEC_PID': '9027', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '14962', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ankit', 'JOURNAL_STREAM': '9:65270', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ankit', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'DOTNET_ROOT': '/home/ankit/.dotnet', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'OGRE_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE', 'PATH': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/bin:/home/ankit/micromamba/envs/ros2humble/bin:/home/ankit/.dotnet:/home/ankit/.local/bin:/home/ankit/micromamba/condabin:/home/ankit/.dotnet:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/ankit/.dotnet/tools', 'SESSION_MANAGER': 'local/debian:@/tmp/.ICE-unix/8981,unix/debian:/tmp/.ICE-unix/8981', 'GDM_LANG': 'en_US.UTF-8', 'INVOCATION_ID': '583bb39d411744cd94d983f4e11560c4', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'MAMBA_ROOT_PREFIX': '/home/ankit/micromamba', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'gnome', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.MUTIQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-f2510fc3b0.sock', 'IGN_RENDERING_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/share/ignition/ignition-rendering6', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/ankit/micromamba/envs/ros2humble/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/ankit/micromamba/envs/ros2humble/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GEM_HOME': '/home/ankit/micromamba/envs/ros2humble/share/rubygems/', 'CONDA_DEFAULT_ENV': 'ros2humble', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'OGRE2_RESOURCE_PATH': '/home/ankit/micromamba/envs/ros2humble/lib/OGRE-Next', 'GJS_DEBUG_OUTPUT': 'stderr', 'MAMBA_EXE': '/home/ankit/.local/bin/micromamba', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ankit/Downloads/open_vins_ros2_node/build/ov_core', 'LC_ALL': 'C.UTF-8', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/ankit/micromamba/envs/ros2humble/lib/python312/site-packages:/home/ankit/micromamba/envs/ros2humble/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/ankit/micromamba/envs/ros2humble', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/ankit/micromamba/envs/ros2humble'}), 'shell': False}
+[0.201255] (-) TimerEvent: {}
+[0.305482] (-) TimerEvent: {}
+[0.406832] (-) TimerEvent: {}
+[0.509767] (-) TimerEvent: {}
+[0.548512] (ov_core) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[0.552070] (ov_core) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.552175] (ov_core) StderrLine: {'line': b'  CMake.\n'}
+[0.552247] (ov_core) StderrLine: {'line': b'\n'}
+[0.552314] (ov_core) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.552380] (ov_core) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.552444] (ov_core) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.552505] (ov_core) StderrLine: {'line': b'\n'}
+[0.552567] (ov_core) StderrLine: {'line': b'\x1b[0m\n'}
+[0.610699] (-) TimerEvent: {}
+[0.711980] (-) TimerEvent: {}
+[0.776360] (ov_core) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:11 (find_package):\n'}
+[0.778382] (ov_core) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[0.779715] (ov_core) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[0.779878] (ov_core) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[0.779953] (ov_core) StderrLine: {'line': b'\n'}
+[0.780018] (ov_core) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[0.780083] (ov_core) StderrLine: {'line': b'\x1b[0m\n'}
+[0.813637] (-) TimerEvent: {}
+[0.878430] (ov_core) StdoutLine: {'line': b'-- OPENCV: 4.13.0 | BOOST: 1.88.0\n'}
+[0.878805] (ov_core) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:29 (find_package):\n'}
+[0.878892] (ov_core) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[0.878963] (ov_core) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[0.879027] (ov_core) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[0.879086] (ov_core) StderrLine: {'line': b'\n'}
+[0.879148] (ov_core) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[0.879210] (ov_core) StderrLine: {'line': b'\x1b[0m\n'}
+[0.896605] (ov_core) StdoutLine: {'line': b'-- PYTHON VERSION: 3.13.5\n'}
+[0.896946] (ov_core) StdoutLine: {'line': b'-- PYTHON INCLUDE: /usr/include/python3.13\n'}
+[0.897026] (ov_core) StdoutLine: {'line': b'-- PYTHON LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.13.so\n'}
+[0.914441] (-) TimerEvent: {}
+[1.024401] (-) TimerEvent: {}
+[1.125310] (-) TimerEvent: {}
+[1.226395] (-) TimerEvent: {}
+[1.330172] (-) TimerEvent: {}
+[1.430683] (-) TimerEvent: {}
+[1.531806] (-) TimerEvent: {}
+[1.603695] (ov_core) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.633401] (-) TimerEvent: {}
+[1.734282] (-) TimerEvent: {}
+[1.836120] (-) TimerEvent: {}
+[1.875508] (ov_core) StdoutLine: {'line': b'-- ROS *2* version found, building ROS2.cmake\n'}
+[1.876059] (ov_core) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at cmake/ROS2.cmake:1 (cmake_minimum_required):\n'}
+[1.876171] (ov_core) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[1.876240] (ov_core) StderrLine: {'line': b'  CMake.\n'}
+[1.876324] (ov_core) StderrLine: {'line': b'\n'}
+[1.876391] (ov_core) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[1.876452] (ov_core) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[1.876512] (ov_core) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[1.876571] (ov_core) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.876627] (ov_core) StderrLine: {'line': b'  CMakeLists.txt:62 (include)\n'}
+[1.876685] (ov_core) StderrLine: {'line': b'\n'}
+[1.876743] (ov_core) StderrLine: {'line': b'\x1b[0m\n'}
+[1.877402] (ov_core) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/home/ankit/micromamba/envs/ros2humble/share/rclcpp/cmake)\n'}
+[1.945165] (-) TimerEvent: {}
+[2.047584] (-) TimerEvent: {}
+[2.155926] (-) TimerEvent: {}
+[2.233480] (ov_core) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_c/cmake)\n'}
+[2.255157] (ov_core) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_adapter/cmake)\n'}
+[2.255715] (-) TimerEvent: {}
+[2.329683] (ov_core) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.361865] (-) TimerEvent: {}
+[2.410396] (ov_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.462558] (-) TimerEvent: {}
+[2.526678] (ov_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.564549] (-) TimerEvent: {}
+[2.668233] (-) TimerEvent: {}
+[2.769973] (-) TimerEvent: {}
+[2.871420] (-) TimerEvent: {}
+[2.971928] (-) TimerEvent: {}
+[3.077158] (ov_core) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/home/ankit/micromamba/envs/ros2humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.077838] (-) TimerEvent: {}
+[3.106027] (ov_core) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/home/ankit/micromamba/envs/ros2humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.180649] (-) TimerEvent: {}
+[3.284594] (-) TimerEvent: {}
+[3.388542] (-) TimerEvent: {}
+[3.489252] (-) TimerEvent: {}
+[3.591811] (-) TimerEvent: {}
+[3.699704] (-) TimerEvent: {}
+[3.801302] (ov_core) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.801642] (-) TimerEvent: {}
+[3.904801] (-) TimerEvent: {}
+[4.006670] (-) TimerEvent: {}
+[4.109173] (ov_core) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/home/ankit/micromamba/envs/ros2humble/share/cv_bridge/cmake)\n'}
+[4.109576] (-) TimerEvent: {}
+[4.209875] (-) TimerEvent: {}
+[4.314015] (-) TimerEvent: {}
+[4.415960] (-) TimerEvent: {}
+[4.520650] (-) TimerEvent: {}
+[4.622138] (-) TimerEvent: {}
+[4.723261] (-) TimerEvent: {}
+[4.812427] (ov_core) StdoutLine: {'line': b'-- Configuring done (4.3s)\n'}
+[4.823549] (-) TimerEvent: {}
+[4.924038] (-) TimerEvent: {}
+[5.024979] (-) TimerEvent: {}
+[5.126347] (-) TimerEvent: {}
+[5.223775] (ov_core) StdoutLine: {'line': b'-- Generating done (0.4s)\n'}
+[5.228315] (-) TimerEvent: {}
+[5.331832] (-) TimerEvent: {}
+[5.389713] (ov_core) StdoutLine: {'line': b'-- Build files have been written to: /home/ankit/Downloads/open_vins_ros2_node/build/ov_core\n'}
+[5.435005] (-) TimerEvent: {}
+[5.538533] (-) TimerEvent: {}
+[5.640800] (-) TimerEvent: {}
+[5.659740] (ov_core) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/cpi/CpiV1.cpp.o\x1b[0m\n'}
+[5.666322] (ov_core) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_lib.dir/src/cpi/CpiV2.cpp.o\x1b[0m\n'}
+[5.744614] (-) TimerEvent: {}
+[5.843616] (ov_core) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiBase.h:29\x1b[m\x1b[K,\n'}
+[5.844181] (ov_core) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV1.h:29\x1b[m\x1b[K,\n'}
+[5.844314] (ov_core) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV1.cpp:27\x1b[m\x1b[K:\n'}
+[5.844392] (ov_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/quat_ops.h:65:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kfatal error: \x1b[m\x1b[KEigen/Eigen: No such file or directory\n'}
+[5.844469] (ov_core) StderrLine: {'line': b'   65 | #include \x1b[01;31m\x1b[K<Eigen/Eigen>\x1b[m\x1b[K\n'}
+[5.844535] (ov_core) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.844598] (-) TimerEvent: {}
+[5.844613] (ov_core) StderrLine: {'line': b'compilation terminated.\n'}
+[5.844681] (ov_core) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiBase.h:29\x1b[m\x1b[K,\n'}
+[5.844743] (ov_core) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV2.h:29\x1b[m\x1b[K,\n'}
+[5.844804] (ov_core) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV2.cpp:27\x1b[m\x1b[K:\n'}
+[5.844881] (ov_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/quat_ops.h:65:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kfatal error: \x1b[m\x1b[KEigen/Eigen: No such file or directory\n'}
+[5.844946] (ov_core) StderrLine: {'line': b'   65 | #include \x1b[01;31m\x1b[K<Eigen/Eigen>\x1b[m\x1b[K\n'}
+[5.845006] (ov_core) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.845065] (ov_core) StderrLine: {'line': b'compilation terminated.\n'}
+[5.849272] (ov_core) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:93: CMakeFiles/ov_core_lib.dir/src/cpi/CpiV1.cpp.o] Error 1\n'}
+[5.849469] (ov_core) StderrLine: {'line': b'gmake[2]: *** Waiting for unfinished jobs....\n'}
+[5.849548] (ov_core) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:107: CMakeFiles/ov_core_lib.dir/src/cpi/CpiV2.cpp.o] Error 1\n'}
+[5.853587] (ov_core) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:159: CMakeFiles/ov_core_lib.dir/all] Error 2\n'}
+[5.854306] (ov_core) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[5.868079] (ov_core) CommandEnded: {'returncode': 2}
+[5.945271] (-) TimerEvent: {}
+[5.965683] (ov_core) JobEnded: {'identifier': 'ov_core', 'rc': 2}
+[5.975221] (ov_eval) JobSkipped: {'identifier': 'ov_eval'}
+[5.975383] (ov_init) JobSkipped: {'identifier': 'ov_init'}
+[5.975406] (ov_msckf) JobSkipped: {'identifier': 'ov_msckf'}
+[5.975420] (-) EventReactorShutdown: {}

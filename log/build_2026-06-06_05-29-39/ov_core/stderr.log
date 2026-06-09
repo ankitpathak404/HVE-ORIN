@@ -1,0 +1,33 @@
+In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/sim/BsplineSE3.cpp:22[m[K:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/sim/BsplineSE3.h:25:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+   25 | #include [01;31m[K<Eigen/Eigen>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiBase.h:29[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV2.h:29[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV2.cpp:27[m[K:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/quat_ops.h:65:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+   65 | #include [01;31m[K<Eigen/Eigen>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiBase.h:29[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV1.h:29[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/cpi/CpiV1.cpp:27[m[K:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/quat_ops.h:65:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+   65 | #include [01;31m[K<Eigen/Eigen>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~[m[K
+compilation terminated.
+compilation terminated.
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:121: CMakeFiles/ov_core_lib.dir/src/sim/BsplineSE3.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:107: CMakeFiles/ov_core_lib.dir/src/cpi/CpiV2.cpp.o] Error 1
+gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:93: CMakeFiles/ov_core_lib.dir/src/cpi/CpiV1.cpp.o] Error 1
+In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackBase.h:38[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackSIM.h:25[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/track/TrackSIM.cpp:22[m[K:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_core/src/utils/sensor_data.h:25:10:[m[K [01;31m[Kfatal error: [m[KEigen/Eigen: No such file or directory
+   25 | #include [01;31m[K<Eigen/Eigen>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ov_core_lib.dir/build.make:191: CMakeFiles/ov_core_lib.dir/src/track/TrackSIM.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:159: CMakeFiles/ov_core_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,34 @@
+[0.053s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf -- -j8 -l8
+[0.309s] [  4%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/core/VioManager.cpp.o[0m
+[9.843s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:[m[K In member function ‘[01m[Kvoid ov_msckf::VioManager::[01;32m[Kdo_feature_propagate_update[m[K(const ov_core::CameraData&)[m[K’:
+[9.844s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:604:19:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ was not declared in this scope
+[9.844s]   604 |   std::shared_ptr<[01;31m[KFeatureTracker[m[K> tracker = std::dynamic_pointer_cast<FeatureTracker>(trackFEATS);
+[9.844s]       |                   [01;31m[K^~~~~~~~~~~~~~[m[K
+[9.845s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:604:33:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[9.845s]   604 |   std::shared_ptr<FeatureTracker[01;31m[K>[m[K tracker = std::dynamic_pointer_cast<FeatureTracker>(trackFEATS);
+[9.845s]       |                                 [01;31m[K^[m[K
+[9.845s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:604:86:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kdynamic_pointer_cast<FeatureTracker>(std::shared_ptr<ov_core::TrackBase>&)[m[K’
+[9.845s]   604 |   std::shared_ptr<FeatureTracker> tracker = [01;31m[Kstd::dynamic_pointer_cast<FeatureTracker>(trackFEATS)[m[K;
+[9.845s]       |                                             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[9.845s] In file included from [01m[K/usr/include/c++/14/bits/shared_ptr.h:53[m[K,
+[9.846s]                  from [01m[K/usr/include/c++/14/memory:80[m[K,
+[9.846s]                  from [01m[K/home/ankit/micromamba/envs/ros2humble/include/boost/iterator/iterator_facade.hpp:11[m[K,
+[9.846s]                  from [01m[K/home/ankit/micromamba/envs/ros2humble/include/boost/filesystem/path.hpp:30[m[K,
+[9.846s]                  from [01m[K/home/ankit/micromamba/envs/ros2humble/include/boost/filesystem.hpp:16[m[K,
+[9.846s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.h:28[m[K,
+[9.846s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:22[m[K:
+[9.846s] [01m[K/usr/include/c++/14/bits/shared_ptr_base.h:1959:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Tp1, __gnu_cxx::_Lock_policy _Lp> std::__shared_ptr<_Tp1, _Lp> std::[01;32m[Kdynamic_pointer_cast[m[K(const __shared_ptr<_Tp2, _Lp>&)[m[K’
+[9.846s]  1959 |     [01;36m[Kdynamic_pointer_cast[m[K(const __shared_ptr<_Tp1, _Lp>& __r) noexcept
+[9.846s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[9.846s] [01m[K/usr/include/c++/14/bits/shared_ptr_base.h:1959:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[9.846s] [01m[K/usr/include/c++/14/bits/shared_ptr.h:717:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Up> std::shared_ptr<_Tp> std::[01;32m[Kdynamic_pointer_cast[m[K(const shared_ptr<_Tp>&)[m[K’
+[9.847s]   717 |     [01;36m[Kdynamic_pointer_cast[m[K(const shared_ptr<_Up>& __r) noexcept
+[9.847s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[9.847s] [01m[K/usr/include/c++/14/bits/shared_ptr.h:717:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[9.847s] [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:612:12:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ is not a pointer
+[9.847s]   612 |     tracker[01;31m[K->[m[Kdisplay_history(img_history_new, 255, 255, 0, 255, 255, 255, highlighted_ids, overlay);
+[9.847s]       |            [01;31m[K^~[m[K
+[18.715s] gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:149: CMakeFiles/ov_msckf_lib.dir/src/core/VioManager.cpp.o] Error 1
+[18.717s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ov_msckf_lib.dir/all] Error 2
+[18.717s] gmake: *** [Makefile:146: all] Error 2
+[18.739s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf' returned '2': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf -- -j8 -l8

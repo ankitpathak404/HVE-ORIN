@@ -1,0 +1,50 @@
+[0.070s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake /home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_data -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_data
+[0.415s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.415s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.415s]   CMake.
+[0.415s] 
+[0.415s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.415s]   to tell CMake that the project requires at least <min> but has been updated
+[0.415s]   to work with policies introduced by <max> or earlier.
+[0.415s] 
+[0.415s] [0m
+[1.774s] -- The C compiler identification is GNU 14.2.0
+[2.930s] -- The CXX compiler identification is GNU 14.2.0
+[3.015s] -- Detecting C compiler ABI info
+[3.387s] -- Detecting C compiler ABI info - done
+[3.432s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.433s] -- Detecting C compile features
+[3.433s] -- Detecting C compile features - done
+[3.531s] -- Detecting CXX compiler ABI info
+[3.858s] -- Detecting CXX compiler ABI info - done
+[3.876s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.877s] -- Detecting CXX compile features
+[3.879s] -- Detecting CXX compile features - done
+[4.388s] -- Found Python3: /home/ankit/micromamba/envs/ros2humble/bin/python3 (found version "3.12.13") found components: Interpreter
+[4.561s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.726s] -- ROS *2* version found
+[4.984s] -- Configuring done (4.6s)
+[4.996s] -- Generating done (0.0s)
+[5.003s] -- Build files have been written to: /home/ankit/Downloads/open_vins_ros2_node/build/ov_data
+[5.019s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data' returned '0': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake /home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_data -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_data
+[5.019s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_data -- -j8 -l8
+[5.106s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data' returned '0': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_data -- -j8 -l8
+[5.135s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_data
+[5.161s] -- Install configuration: ""
+[5.161s] -- Execute custom install script
+[5.172s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ament_index/resource_index/package_run_dependencies/ov_data
+[5.196s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ament_index/resource_index/parent_prefix_path/ov_data
+[5.223s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/environment/ament_prefix_path.sh
+[5.236s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/environment/ament_prefix_path.dsv
+[5.247s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/environment/path.sh
+[5.276s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/environment/path.dsv
+[5.307s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/local_setup.bash
+[5.335s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/local_setup.sh
+[5.350s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/local_setup.zsh
+[5.369s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/local_setup.dsv
+[5.395s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/package.dsv
+[5.406s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ament_index/resource_index/packages/ov_data
+[5.425s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/cmake/ov_dataConfig.cmake
+[5.438s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/cmake/ov_dataConfig-version.cmake
+[5.455s] -- Symlinking: /home/ankit/Downloads/open_vins_ros2_node/install/ov_data/share/ov_data/package.xml
+[5.489s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_data' returned '0': CMAKE_PREFIX_PATH=/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) /home/ankit/micromamba/envs/ros2humble/bin/cmake --install /home/ankit/Downloads/open_vins_ros2_node/build/ov_data

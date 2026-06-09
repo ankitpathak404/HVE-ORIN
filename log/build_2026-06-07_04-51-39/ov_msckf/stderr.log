@@ -1,0 +1,39 @@
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:[m[K In member function ‘[01m[Kvoid ov_msckf::VioManager::[01;32m[Kdo_feature_propagate_update[m[K(const ov_core::CameraData&)[m[K’:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:604:19:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ was not declared in this scope
+  604 |   std::shared_ptr<[01;31m[KFeatureTracker[m[K> tracker = std::dynamic_pointer_cast<FeatureTracker>(trackFEATS);
+      |                   [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:604:33:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  604 | ::shared_ptr<FeatureTracker[01;31m[K>[m[K tracker = std::dynamic_pointer_cast<FeatureTracker>(trackFEATS);
+      |                            [01;31m[K^[m[K
+
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:604:86:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kdynamic_pointer_cast<FeatureTracker>(std::shared_ptr<ov_core::TrackBase>&)[m[K’
+  604 | [01;31m[Kointer_cast<FeatureTracker>(trackFEATS)[m[K;
+      | [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+
+In file included from [01m[K/usr/include/c++/14/bits/shared_ptr.h:53[m[K,
+                 from [01m[K/usr/include/c++/14/memory:80[m[K,
+                 from [01m[K/home/ankit/micromamba/envs/ros2humble/include/boost/iterator/iterator_facade.hpp:11[m[K,
+                 from [01m[K/home/ankit/micromamba/envs/ros2humble/include/boost/filesystem/path.hpp:30[m[K,
+                 from [01m[K/home/ankit/micromamba/envs/ros2humble/include/boost/filesystem.hpp:16[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.h:28[m[K,
+                 from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:22[m[K:
+[01m[K/usr/include/c++/14/bits/shared_ptr_base.h:1959:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Tp1, __gnu_cxx::_Lock_policy _Lp> std::__shared_ptr<_Tp1, _Lp> std::[01;32m[Kdynamic_pointer_cast[m[K(const __shared_ptr<_Tp2, _Lp>&)[m[K’
+ 1959 |     [01;36m[Kdynamic_pointer_cast[m[K(const __shared_ptr<_Tp1, _Lp>& __r) noexcept
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/14/bits/shared_ptr_base.h:1959:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/usr/include/c++/14/bits/shared_ptr.h:717:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Up> std::shared_ptr<_Tp> std::[01;32m[Kdynamic_pointer_cast[m[K(const shared_ptr<_Tp>&)[m[K’
+  717 |     [01;36m[Kdynamic_pointer_cast[m[K(const shared_ptr<_Up>& __r) noexcept
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/14/bits/shared_ptr.h:717:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:606:12:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ is not a pointer
+  606 |     std::ve[01;31m[Kct[m[Kor<size_t> highlighted_ids;
+      |            [01;31m[K^~[m[K
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:606:75:[m[K [01;31m[Kerror: [m[K‘[01m[Khighlighted_ids[m[K’ was not declared in this scope
+  606 |     std::vector<size_t> highlighted_ids;
+      |                                                                           [01;31m[K^[m[K              
+[01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/core/VioManager.cpp:606:92:[m[K [01;31m[Kerror: [m[K‘[01m[Koverlay[m[K’ was not declared in this scope
+  606 |     std::vector<size_t> highlighted_ids;
+      |                                                                                            [01;31m[K^[m[K      
+gmake[2]: *** [CMakeFiles/ov_msckf_lib.dir/build.make:149: CMakeFiles/ov_msckf_lib.dir/src/core/VioManager.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ov_msckf_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

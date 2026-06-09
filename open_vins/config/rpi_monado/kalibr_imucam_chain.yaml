@@ -1,0 +1,44 @@
+%YAML:1.0
+
+# RPi Camera calibration from rpi_cam_imu.yaml (LARVIO setup).
+# Intrinsics are approximate – replace with kalibr output once you run calibration.
+# Resolution: 1280x960 (full sensor), but we publish at 1280x960 grayscale.
+#
+# Camera-to-IMU extrinsics:
+#   The MPU6050 is mounted with the sensor OpenXR frame:
+#     OpenXR X = +Y_physical (pitch), OpenXR Y = -X_physical (yaw), OpenXR Z = +Z_physical (roll)
+#   The rotation from camera frame (Z-forward, Y-down) to IMU is:
+#     R_CtoI = [ 1  0  0 ]
+#              [ 0 -1  0 ]
+#              [ 0  0 -1 ]
+#   Position of camera in IMU frame is approximately zero (cameras are near IMU).
+
+cam0:
+  T_imu_cam:
+    - [ 1.0,  0.0,  0.0,  0.0 ]
+    - [ 0.0, -1.0,  0.0,  0.0 ]
+    - [ 0.0,  0.0, -1.0,  0.0 ]
+    - [ 0.0,  0.0,  0.0,  1.0 ]
+  cam_overlaps: [1]
+  camera_model: pinhole
+  distortion_model: radtan
+  distortion_coeffs: [0.0, 0.0, 0.0, 0.0]
+  intrinsics: [1000.0, 1000.0, 640.0, 480.0]  # fx, fy, cx, cy
+  resolution: [1280, 960]
+  # Topic published by monado_ros2_bridge.py from the left rpicam
+  rostopic: /camera/left/image_raw
+
+cam1:
+  T_imu_cam:
+    - [ 1.0,  0.0,  0.0,  0.06 ]  # ~6cm baseline between cameras (adjust if known)
+    - [ 0.0, -1.0,  0.0,  0.0  ]
+    - [ 0.0,  0.0, -1.0,  0.0  ]
+    - [ 0.0,  0.0,  0.0,  1.0  ]
+  cam_overlaps: [0]
+  camera_model: pinhole
+  distortion_model: radtan
+  distortion_coeffs: [0.0, 0.0, 0.0, 0.0]
+  intrinsics: [1000.0, 1000.0, 640.0, 480.0]
+  resolution: [1280, 960]
+  # Topic published by monado_ros2_bridge.py from the right rpicam
+  rostopic: /camera/right/image_raw

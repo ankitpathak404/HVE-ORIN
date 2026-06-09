@@ -1,0 +1,132 @@
+[0.140s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake /home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf
+[0.513s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.513s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.513s]   CMake.
+[0.513s] 
+[0.514s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.514s]   to tell CMake that the project requires at least <min> but has been updated
+[0.514s]   to work with policies introduced by <max> or earlier.
+[0.514s] 
+[0.514s] [0m
+[0.909s] [33mCMake Warning (dev) at CMakeLists.txt:11 (find_package):
+[0.909s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[0.909s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[0.909s]   set the policy and suppress this warning.
+[0.909s] 
+[0.909s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.909s] [0m
+[1.034s] -- SuiteSparse_config version: 7.10.1
+[1.034s] -- SuiteSparse_config include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+[1.037s] -- SuiteSparse_config library: /home/ankit/micromamba/envs/ros2humble/lib/libsuitesparseconfig.so.7.10.1
+[1.040s] -- SuiteSparse_config static:  
+[1.045s] -- AMD version: 3.3.3
+[1.045s] -- AMD include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+[1.045s] -- AMD library: /home/ankit/micromamba/envs/ros2humble/lib/libamd.so.3.3.3
+[1.045s] -- AMD static:  
+[1.062s] -- COLAMD version: 3.3.4
+[1.062s] -- COLAMD include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+[1.062s] -- COLAMD library: /home/ankit/micromamba/envs/ros2humble/lib/libcolamd.so.3.3.4
+[1.062s] -- COLAMD static:  
+[1.074s] -- CAMD version: 3.3.3
+[1.074s] -- CAMD include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+[1.074s] -- CAMD library: /home/ankit/micromamba/envs/ros2humble/lib/libcamd.so.3.3.3
+[1.074s] -- CAMD static:  
+[1.090s] -- CCOLAMD version: 3.3.4
+[1.090s] -- CCOLAMD include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+[1.090s] -- CCOLAMD library: /home/ankit/micromamba/envs/ros2humble/lib/libccolamd.so.3.3.4
+[1.090s] -- CCOLAMD static:  
+[1.090s] -- CHOLMOD version: 5.3.1
+[1.090s] -- CHOLMOD include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+[1.090s] -- CHOLMOD library: /home/ankit/micromamba/envs/ros2humble/lib/libcholmod.so.5.3.1
+[1.090s] -- CHOLMOD static:  
+[1.119s] -- SPQR version: 4.3.4
+[1.119s] -- SPQR include: /home/ankit/micromamba/envs/ros2humble/include/suitesparse
+[1.119s] -- SPQR library: /home/ankit/micromamba/envs/ros2humble/lib/libspqr.so.4.3.4
+[1.119s] -- SPQR static:  
+[1.119s] -- Found required Ceres dependency: Eigen version 3.4.0 in /home/ankit/micromamba/envs/ros2humble/share/eigen3/cmake
+[1.143s] -- Found required Ceres dependency: glog
+[1.144s] -- Found required Ceres dependency: gflags
+[1.151s] -- Found Ceres version: 2.2.0 installed in: /home/ankit/micromamba/envs/ros2humble with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, SchurSpecializations]
+[1.152s] -- OPENCV: 4.13.0 | BOOST: 1.88.0 | CERES: 2.2.0
+[1.864s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.097s] -- ROS *2* version found, building ROS2.cmake
+[2.109s] [0mCMake Deprecation Warning at cmake/ROS2.cmake:1 (cmake_minimum_required):
+[2.109s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[2.109s]   CMake.
+[2.109s] 
+[2.110s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[2.110s]   to tell CMake that the project requires at least <min> but has been updated
+[2.110s]   to work with policies introduced by <max> or earlier.
+[2.110s] Call Stack (most recent call first):
+[2.110s]   CMakeLists.txt:49 (include)
+[2.110s] 
+[2.110s] [0m
+[2.123s] -- Found rclcpp: 16.0.19 (/home/ankit/micromamba/envs/ros2humble/share/rclcpp/cmake)
+[2.456s] -- Found rosidl_generator_c: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_c/cmake)
+[2.467s] -- Found rosidl_adapter: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_adapter/cmake)
+[2.523s] -- Found rosidl_generator_cpp: 3.1.8 (/home/ankit/micromamba/envs/ros2humble/share/rosidl_generator_cpp/cmake)
+[2.616s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.709s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.125s] -- Found rmw_implementation_cmake: 6.1.2 (/home/ankit/micromamba/envs/ros2humble/share/rmw_implementation_cmake/cmake)
+[3.141s] -- Found rmw_fastrtps_cpp: 6.2.10 (/home/ankit/micromamba/envs/ros2humble/share/rmw_fastrtps_cpp/cmake)
+[3.694s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.004s] -- Found tf2_ros: 0.25.20 (/home/ankit/micromamba/envs/ros2humble/share/tf2_ros/cmake)
+[4.949s] -- Found tf2_geometry_msgs: 0.25.20 (/home/ankit/micromamba/envs/ros2humble/share/tf2_geometry_msgs/cmake)
+[4.975s] -- Found eigen3_cmake_module: 0.1.1 (/home/ankit/micromamba/envs/ros2humble/share/eigen3_cmake_module/cmake)
+[4.978s] -- Found Eigen3: TRUE (found version "3.4.0")
+[4.978s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[4.987s] -- Found sensor_msgs: 4.9.1 (/home/ankit/micromamba/envs/ros2humble/share/sensor_msgs/cmake)
+[5.098s] -- Found nav_msgs: 4.9.1 (/home/ankit/micromamba/envs/ros2humble/share/nav_msgs/cmake)
+[5.195s] -- Found cv_bridge: 3.2.1 (/home/ankit/micromamba/envs/ros2humble/share/cv_bridge/cmake)
+[5.216s] -- Found image_transport: 3.1.12 (/home/ankit/micromamba/envs/ros2humble/share/image_transport/cmake)
+[5.274s] -- Found ov_core: 2.7.0 (/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/share/ov_core/cmake)
+[5.302s] -- Found ov_init: 2.7.0 (/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/share/ov_init/cmake)
+[5.693s] -- Configuring done (5.2s)
+[6.159s] -- Generating done (0.5s)
+[6.370s] -- Build files have been written to: /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf
+[6.416s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf' returned '0': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake /home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ankit/Downloads/open_vins_ros2_node/install/ov_msckf
+[6.417s] Invoking command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf -- -j8 -l8
+[7.306s] [  4%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/core/VioManager.cpp.o[0m
+[12.470s] [  9%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/state/StateHelper.cpp.o[0m
+[128.245s] [ 13%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterHelper.cpp.o[0m
+[159.105s] [ 18%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterMSCKF.cpp.o[0m
+[163.182s] [ 22%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/state/State.cpp.o[0m
+[212.051s] [ 31%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterSLAM.cpp.o[0m
+[212.051s] [ 31%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/update/UpdaterZeroVelocity.cpp.o[0m
+[282.381s] [ 36%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/state/Propagator.cpp.o[0m
+[471.548s] [ 40%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/sim/Simulator.cpp.o[0m
+[769.733s] [ 45%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/ros/ROSVisualizerHelper.cpp.o[0m
+[777.836s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/ros/ROSVisualizerHelper.h:37[m[K,
+[777.836s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/ros/ROSVisualizerHelper.cpp:22[m[K:
+[777.837s] [01m[K/home/ankit/micromamba/envs/ros2humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+[777.837s]    35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+[777.837s]       |  [01;35m[K^~~~~~~[m[K
+[994.690s] [ 50%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/ros/ROS2Visualizer.cpp.o[0m
+[1005.098s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/ros/ROS2Visualizer.h:45[m[K,
+[1005.099s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/ros/ROS2Visualizer.cpp:22[m[K:
+[1005.102s] [01m[K/home/ankit/micromamba/envs/ros2humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+[1005.106s]    35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+[1005.107s]       |  [01;35m[K^~~~~~~[m[K
+[1020.856s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/ros/ROS2Visualizer.h:28[m[K:
+[1020.891s] [01m[K/home/ankit/micromamba/envs/ros2humble/include/image_transport/image_transport/image_transport.h:32:89:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Warning: This header is deprecated. Use 'image_transport.hpp' instead[m[K’
+[1020.891s]    32 | #pragma message ("Warning: This header is deprecated. Use 'image_transport.hpp' instead"[01;36m[K)[m[K
+[1020.892s]       |                                                                                         [01;36m[K^[m[K
+[1410.680s] [ 54%] [32mBuilding CXX object CMakeFiles/ov_msckf_lib.dir/src/core/VioManagerHelper.cpp.o[0m
+[1491.237s] [ 59%] [1m[32mLinking CXX shared library libov_msckf_lib.so[0m
+[1496.820s] [ 63%] Built target ov_msckf_lib
+[1497.353s] [ 68%] [32mBuilding CXX object CMakeFiles/run_subscribe_msckf.dir/src/run_subscribe_msckf.cpp.o[0m
+[1501.723s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/ros/ROS2Visualizer.h:45[m[K,
+[1501.723s]                  from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/run_subscribe_msckf.cpp:32[m[K:
+[1501.724s] [01m[K/home/ankit/micromamba/envs/ros2humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-14.2.0/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+[1501.724s]    35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+[1501.724s]       |  [01;35m[K^~~~~~~[m[K
+[1516.431s] In file included from [01m[K/home/ankit/Downloads/open_vins_ros2_node/open_vins/ov_msckf/src/ros/ROS2Visualizer.h:28[m[K:
+[1516.431s] [01m[K/home/ankit/micromamba/envs/ros2humble/include/image_transport/image_transport/image_transport.h:32:89:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Warning: This header is deprecated. Use 'image_transport.hpp' instead[m[K’
+[1516.432s]    32 | #pragma message ("Warning: This header is deprecated. Use 'image_transport.hpp' instead"[01;36m[K)[m[K
+[1516.432s]       |                                                                                         [01;36m[K^[m[K
+[1565.490s] gmake[2]: *** wait: No child processes.  Stop.
+[1565.491s] gmake[2]: *** Waiting for unfinished jobs....
+[1565.491s] gmake[2]: *** wait: No child processes.  Stop.
+[1565.546s] gmake[1]: *** [CMakeFiles/Makefile2:197: CMakeFiles/run_subscribe_msckf.dir/all] Error 2
+[1565.586s] gmake: *** [Makefile:146: all] Interrupt
+[1566.392s] Invoked command in '/home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf' returned '-2': AMENT_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core:/home/ankit/micromamba/envs/ros2humble CONDA_PROMPT_MODIFIER=(ros2humble) LD_LIBRARY_PATH=/home/ankit/Downloads/open_vins_ros2_node/install/ov_init/lib:/home/ankit/Downloads/open_vins_ros2_node/install/ov_core/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/lib:/home/ankit/micromamba/envs/ros2humble/opt/rviz_ogre_vendor/lib:/home/ankit/micromamba/envs/ros2humble/lib /home/ankit/micromamba/envs/ros2humble/bin/cmake --build /home/ankit/Downloads/open_vins_ros2_node/build/ov_msckf -- -j8 -l8
